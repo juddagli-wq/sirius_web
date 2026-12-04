@@ -41,10 +41,12 @@ const translations = {
         
         // Mega Panel 1 - Talents
         mega_t_col1_title: "Almanya'da Çalışmak",
-        mega_t_col1_1: "Doktorluk",
-        mega_t_col1_2: "Hemşirelik, Ergoterapist, Fizyoterapist",
-        mega_t_col1_3: "Ausbildung (Hemşire Yardımcılığı ve Hemşirelik)",
-        mega_t_col1_4: "TIR Sürücüsü",
+        mega_t_col1_1: "Hekim ve Diş Hekimi",
+        mega_t_col1_2: "Hemşire, Ergoterapist, Fizyoterapist ve Ebe",
+        mega_t_col1_3: "Ausbildung (Hemşire Yardımcısı ve Hemşire)",
+        mega_t_col1_4: "Almanya'da TIR Şoförlüğü (Berufskraftfahrer)",
+        mega_t_col1_5: "MTA, MTL, ATA, OTA",
+        mega_t_col1_6: "Almanca B2 Kursu ve Mesleki Almanca",
         mega_t_col2_title: "Hizmetler ve Bilgiler",
         mega_t_col2_1: "Sirius Global Programı",
         mega_t_col2_2: "Almanca Dil Okullarımız",
@@ -60,7 +62,7 @@ const translations = {
         mega_t_sidebar_link: "Profesyoneller İçin Bilgiler",
         
         // Mega Panel 2 - Employers
-        mega_e_col1_title: "Sağlık & Bakım Hizmetleri",
+        mega_e_col1_title: "Profesyoneller İçin Bilgiler",
         mega_e_col1_1: "Akut Bakım Hemşireleri",
         mega_e_col1_2: "Ameliyathane & Anestezi (OTA/ATA)",
         mega_e_col1_3: "Radyoloji & MTR Teknikeri",
@@ -885,11 +887,19 @@ function switchLanguage(lang, notify = true) {
         if (cols[2]) cols[2].textContent = dict.mega_t_col3_title;
         // Column 1 links
         if (links[0]) {
-            const items = links[0].querySelectorAll('a');
-            if (items[0]) items[0].textContent = dict.mega_t_col1_1;
-            if (items[1]) items[1].textContent = dict.mega_t_col1_2;
-            if (items[2]) items[2].textContent = dict.mega_t_col1_3;
-            if (items[3]) items[3].textContent = dict.mega_t_col1_4;
+            // Bağlantıya göre çevir (2026-12-04: menü 6 kaleme çıktı, sıra yerine href kullanılıyor)
+            const col1Keys = {
+                'sirius-doktorluk.html': 'mega_t_col1_1',
+                'sirius-hemsirelik.html': 'mega_t_col1_2',
+                'sirius-hemsirelik.html#mta': 'mega_t_col1_5',
+                'ausbildung.html': 'mega_t_col1_3',
+                'tir-surucusu.html': 'mega_t_col1_4',
+                'almanca-kursu.html': 'mega_t_col1_6'
+            };
+            links[0].querySelectorAll('a').forEach(a => {
+                const key = col1Keys[a.getAttribute('href')];
+                if (key && dict[key]) a.textContent = dict[key];
+            });
         }
         // Column 2 links (Custom structure, removed dynamic translation for now)
         if (links[1]) {

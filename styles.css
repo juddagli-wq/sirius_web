@@ -1896,3 +1896,33 @@ h1, h2, h3, h4, h5, h6 {
     border-color: #0571C3;
     color: #FFFFFF;
 }
+
+/* ===== İçerik sayfaları (generate_content_pages.py) — 2026-12-04 ===== */
+.content-page { background: var(--bg-white); }
+.content-page .cp-narrow { max-width: 880px; }
+.content-page .cp-hero { padding: 72px 0 48px; background: var(--gradient-hero-badge); text-align: left; }
+.content-page .cp-hero .section-tag { margin-bottom: 16px; }
+.content-page .cp-hero .hero-title { font-size: clamp(2rem, 4vw, 2.8rem); line-height: 1.15; margin-bottom: 20px; }
+.content-page .cp-hero h3 { font-size: 1.3rem; color: var(--brand-orange-dark); margin: 0 0 16px; }
+.content-page .cp-hero p { font-size: 1.08rem; line-height: 1.8; color: var(--text-secondary); margin-bottom: 16px; }
+.content-page .cp-section { padding: 56px 0; }
+.content-page .cp-section.cp-alt { background: var(--bg-light); }
+.content-page h2 { font-family: var(--font-heading); font-size: clamp(1.5rem, 3vw, 2rem); color: var(--text-primary); margin: 0 0 20px; }
+.content-page .cp-section h3 { font-family: var(--font-heading); font-size: 1.2rem; color: var(--text-primary); margin: 28px 0 10px; }
+.content-page .cp-section h2 + h3 { margin-top: 0; }
+.content-page p { font-size: 1rem; line-height: 1.8; color: var(--text-secondary); margin: 0 0 14px; }
+.content-page .cp-list { list-style: none; padding: 0; margin: 8px 0 18px; display: grid; gap: 12px; }
+.content-page .cp-list li { position: relative; padding-left: 32px; line-height: 1.7; color: var(--text-secondary); }
+.content-page .cp-list li::before { content: "\f058"; font-family: "Font Awesome 6 Free"; font-weight: 900; position: absolute; left: 0; top: 1px; color: var(--brand-orange); }
+.content-page .cp-list li strong { color: var(--text-primary); }
+.content-page .cp-cta { margin-top: 24px; }
+.content-page .cp-contact { margin-top: 16px; font-size: 0.95rem; }
+.content-page .cp-contact a { color: #0571C3; text-decoration: none; font-weight: 600; }
+.content-page .cp-note { font-size: 0.85rem; color: var(--text-muted); }
+.content-page .cp-table-wrap { overflow-x: auto; margin: 8px 0 12px; }
+.content-page .cp-table { border-collapse: collapse; min-width: 320px; background: var(--bg-white); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow-sm); }
+.content-page .cp-table th, .content-page .cp-table td { padding: 12px 24px; text-align: left; border-bottom: 1px solid var(--border-color); }
+.content-page .cp-table th { background: #0571C3; color: #fff; font-weight: 600; }
+.content-page .cp-table td:last-child, .content-page .cp-table th:last-child { text-align: right; }
+.content-page .cp-table .cp-total td { font-weight: 700; color: var(--text-primary); }
+@media (max-width: 640px) { .content-page .cp-hero { padding: 48px 0 32px; } .content-page .cp-section { padding: 40px 0; } }
