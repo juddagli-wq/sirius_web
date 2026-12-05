@@ -1334,7 +1334,7 @@ function showWizardResult() {
 
     wizardBody.innerHTML = `
         <div style="text-align: center; padding: 20px 0;">
-            <div style="width: 70px; height: 70px; background: rgba(255, 93, 5, 0.1); color: var(--brand-orange); border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 2.2rem; margin-bottom: 20px;">✓</div>
+            <div style="width: 70px; height: 70px; background: rgba(0, 176, 234, 0.1); color: var(--brand-orange); border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 2.2rem; margin-bottom: 20px;">✓</div>
             <h3 style="font-size: 1.8rem; margin-bottom: 12px; color: var(--text-primary);">${recTitle}</h3>
             <p style="color: var(--text-secondary); font-size: 1.1rem; max-width: 600px; margin: 0 auto 30px;">${recDesc}</p>
             <button class="btn btn-orange" onclick="openModal('candidate', '${wizardData.profession}')">${currentLang === 'de' ? 'Jetzt beraten lassen' : (currentLang === 'en' ? 'Consult Advisor Now' : 'Hemen Danışmanla Görüşün')}</button>
