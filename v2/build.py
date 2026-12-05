@@ -84,6 +84,7 @@ def render_btn(l, page, i):
     return f'<button class="{cls}" type="button" onclick="openModal(\'{kind}\', \'{esc(label)}\')">{esc(label)}</button>'
 
 def render_list(items):
+    items = [re.sub(r"\)(\d)", r"): \1", x) for x in items]
     return '<ul class="nx-check">' + "".join(f"<li>{inline(x)}</li>" for x in items) + "</ul>"
 
 # ---------------------------------------------------------------- parse
@@ -125,7 +126,7 @@ def parse(md):
 def render_section(ls, page, idx, alt):
     tag = None; h2 = None; blocks = []  # blocks: ("p",txt) ("list",[...]) ("btns",[...]) ("card",dict) ("table",rows) ("stats",[...]) ("h3",t)
     cards = []
-    i = 0; pending_eyebrow = []; card = None
+    i = 0; pending_eyebrow = []; card = None; card_btn_seen = False
     def flush_card():
         nonlocal card
         if card: blocks.append(("card", card)); card = None
@@ -178,8 +179,8 @@ def render_section(ls, page, idx, alt):
         if is_btn(l):
             btns = []
             while i < len(ls) and is_btn(ls[i]): btns.append(ls[i]); i += 1
-            more_cards = i < len(ls) and (ls[i].startswith("#### ") or (i + 1 < len(ls) and ls[i + 1].startswith("#### ") and is_short(ls[i])))
-            if card and more_cards: card["body"].append(("btns", btns))
+            more_cards = any(ls[k].startswith("#### ") for k in range(i, min(i + 3, len(ls)))) and all(is_short(ls[k]) for k in range(i, next((k for k in range(i, min(i + 3, len(ls))) if ls[k].startswith("#### ")), i)))
+            if card and (more_cards or card_btn_seen): card["body"].append(("btns", btns)); card_btn_seen = True
             else: flush_card(); blocks.append(("btns", btns))
             continue
         # istatistik üçlüleri (değer / etiket / [açıklama])
@@ -208,6 +209,10 @@ def render_section(ls, page, idx, alt):
                 flush_card(); pending_eyebrow = ls[i:j]; i = j; continue
             if card and nxt and not nxt.startswith("#") and not is_short(nxt):
                 card["body"].append(("mini", l)); i += 1; continue
+        if card and re.match(r"^\d[\d.,]*\s?€$", l):
+            per = ""
+            if nxt.startswith("/ "): per = nxt; i += 1
+            card["body"].append(("price", (l, per))); i += 1; continue
         # paragraf
         if card:
             # kartın listesinden sonra gelen ve ardından buton olan paragraf -> bölüm sonu
@@ -240,6 +245,7 @@ def card_html(c, num, page, numbered, ico_row=False):
     if c.get("sub"): h.append(f'<p class="nx-sub2">{inline(c["sub"])}</p>')
     for kind, val in c["body"]:
         if kind == "p": h.append(f"<p>{inline(val)}</p>")
+        elif kind == "price": h.append(f'<p class="nx-value">{esc(val[0])} <small style="font-size:.9rem;color:var(--nx-muted);font-weight:600">{esc(val[1])}</small></p>')
         elif kind == "mini": h.append(f'<p class="nx-mini">{inline(val)}</p>')
         elif kind == "h4": h.append(f"<h4>{inline(val)}</h4>")
         elif kind == "list": h.append(render_list(val))
