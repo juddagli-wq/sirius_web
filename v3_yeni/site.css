@@ -160,3 +160,13 @@
 .nx-band-right { text-align: center; }
 .nx-band-price { font-family: 'Outfit', sans-serif; font-size: 1.4rem; font-weight: 800; color: #fff !important; margin-bottom: 14px !important; }
 @media (max-width: 900px) { .nx-band { grid-template-columns: 1fr; } }
+
+/* Üst menü: Almanca kursu ana menüde, tek satır */
+@media (min-width: 993px) {
+  .mega-nav-group { gap: 22px; }
+  .mega-nav-group .nav-link, .mega-nav-group .mega-trigger-btn { font-size: 1rem; white-space: nowrap; }
+}
+@media (min-width: 993px) and (max-width: 1320px) {
+  .mega-nav-group { gap: 14px; }
+  .mega-nav-group .nav-link, .mega-nav-group .mega-trigger-btn { font-size: .88rem; }
+}
