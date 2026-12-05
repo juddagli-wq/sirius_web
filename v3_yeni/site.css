@@ -148,8 +148,8 @@
 .nx-badge-dark { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.18); color: #fff; margin-bottom: 12px; }
 .nx-price h3 { font-size: 1.25rem; }
 .nx-price-sub { color: var(--nx-text); font-size: 0.92rem; }
-.nx-amount { font-family: 'Outfit', sans-serif; font-size: 2.1rem; font-weight: 900; color: var(--nx-navy); margin: 18px 0 14px !important; }
-.nx-amount small { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 500; color: var(--nx-muted); }
+.nx-price .nx-amount { font-family: 'Outfit', sans-serif; font-size: 2.1rem; font-weight: 900; color: var(--nx-navy); margin: 18px 0 14px !important; }
+.nx-price .nx-amount small { font-family: 'Inter', sans-serif; font-size: 0.9rem; font-weight: 500; color: var(--nx-muted); }
 .nx-rows { margin-bottom: 8px; }
 .nx-rowline { display: flex; justify-content: space-between; gap: 10px; padding: 12px 0; border-bottom: 1px solid var(--nx-line); font-size: 0.92rem; }
 .nx-rowline b { color: #0095D0; white-space: nowrap; }
