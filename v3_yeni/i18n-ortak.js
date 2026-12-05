@@ -87,7 +87,7 @@
         "Web sitemizde, bilgilendirme ve tasarım amaçlarıyla kısmen yapay zekâ tarafından oluşturulmuş veya dijital olarak hazırlanmış görseller kullanılmaktadır. Bu görseller kurgusal kişi ve durumları içerebilir ve gerçek çalışanları, adayları veya müşterileri temsil etmeyebilir.": "Auf unserer Website werden zu Informations- und Gestaltungszwecken teilweise KI-generierte oder digital bearbeitete Bilder verwendet. Diese können fiktive Personen und Situationen zeigen und stellen nicht unbedingt echte Mitarbeitende, Bewerber oder Kunden dar."
     };
     var PH = { "Örn: Dr. Ahmet Yılmaz": "z. B. Dr. Max Mustermann", "ornek@email.com": "beispiel@email.com" };
-    var AREAS = ".top-bar, header, .site-header, .mega-dropdown-panel, .marquee, .marquee-container, .marquee-wrapper, #contact-modal, footer, .site-footer";
+    var AREAS = ".top-bar, .marquee-strip, header, .site-header, .mega-dropdown-panel, .marquee, .marquee-container, .marquee-wrapper, #contact-modal, footer, .site-footer";
     var items = [];
 
     function capture() {
