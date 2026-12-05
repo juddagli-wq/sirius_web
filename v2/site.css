@@ -132,3 +132,5 @@
     .nx-section { padding: 64px 0; }
     .nx-grid.nx-g2 { grid-template-columns: 1fr; }
 }
+
+.nx-grid + .nx-grid { margin-top: 22px; }
