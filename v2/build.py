@@ -282,6 +282,10 @@ def blocks_html(blocks, page, prose=False):
                        + "".join(render_btn(b, page, k).replace('nx-btn nx-ghost', 'nx-btn nx-line-light').replace('class="nx-btn"', 'class="nx-btn nx-light"') for k, b in enumerate(btns)) + "</div></div>")
         run = []
     for kind, val in blocks:
+        if kind == "card" and not val["body"] and not val.get("url") and not val.get("eyebrow") and not val.get("sub"):
+            flush_run(); out.append(f'<h3 class="nx-sub" style="text-align:center">{inline(val["title"])}</h3>'); continue
+        if kind == "card" and len(val["body"]) == 1 and val["body"][0][0] == "p" and val["body"][0][1].count(" · ") >= 4:
+            flush_run(); out.append(f'<h3 class="nx-sub" style="text-align:center;font-size:1.1rem">{inline(val["title"])}</h3><div class="nx-chips">' + "".join(f"<span>{esc(x)}</span>" for x in val["body"][0][1].split(" · ")) + "</div>"); continue
         if kind == "card": run.append(val); continue
         flush_run()
         if kind == "p":
