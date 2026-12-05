@@ -406,7 +406,7 @@
     };
     var PH = { "Örn: Dr. Ahmet Yılmaz": "z. B. Dr. Max Mustermann", "ornek@email.com": "beispiel@email.com" };
     var PH_EN = { "Örn: Dr. Ahmet Yılmaz": "e.g. Dr. John Smith", "ornek@email.com": "example@email.com" };
-    var AREAS = ".top-bar, .marquee-strip, header, .site-header, .mega-dropdown-panel, .marquee, .marquee-container, .marquee-wrapper, #contact-modal, footer, .site-footer";
+    var AREAS = ".top-bar, .marquee-strip, header, .site-header, .mega-dropdown-panel, .marquee, .marquee-container, .marquee-wrapper, #contact-modal, footer, .site-footer, main";
     var items = [];
 
     function capture() {
@@ -416,7 +416,7 @@
             var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
             var n;
             while ((n = w.nextNode())) {
-                var t = n.nodeValue.trim();
+                var t = n.nodeValue.replace(/\s+/g, " ").trim();
                 if (!t || seen.has(n)) continue;
                 seen.add(n);
                 var el = n.parentElement;
@@ -428,9 +428,18 @@
         });
     }
 
+    var SAYFA_LANGS = { de: 1, en: 1, fr: 1, ar: 1, fa: 1 }, loading = {};
     function apply(lang) {
+        if (SAYFA_LANGS[lang] && !(window.SIRIUS_SAYFA || {})[lang] && !loading[lang]) {
+            loading[lang] = 1;
+            var sc = document.createElement("script");
+            sc.src = "i18n-sayfa-" + lang + ".js?v=20261206c";
+            sc.onload = function () { if ((localStorage.getItem("sirius_lang") || "tr") === lang) apply(lang); };
+            document.head.appendChild(sc);
+        }
         items.forEach(function (it) {
-            var dict = LANGS[lang]; var target = lang === "tr" ? it.tr : (dict ? (dict[it.tr] || null) : null);
+            var dict = LANGS[lang], sd = (window.SIRIUS_SAYFA || {})[lang];
+            var target = lang === "tr" ? it.tr : ((dict && dict[it.tr]) || (sd && sd[it.tr]) || null);
             if (!target) return;
             var node = it.el.childNodes[it.idx];
             if (!node || node.nodeType !== 3) {
