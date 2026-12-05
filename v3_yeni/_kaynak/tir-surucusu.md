@@ -6,7 +6,6 @@ Dosya: `tir-surucusu.html`
 
 ## Almanya'da TIR Şoförlüğü (Berufskraftfahrer)
 
-[Buton: Şimdi Başvur]
 
 ---
 

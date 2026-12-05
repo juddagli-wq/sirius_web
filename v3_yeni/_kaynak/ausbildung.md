@@ -6,7 +6,6 @@ Dosya: `ausbildung.html`
 
 ## Ausbildung (Hemşire Yardımcılığı ve Hemşirelik)
 
-[Buton: Şimdi Başvur]
 
 ---
 

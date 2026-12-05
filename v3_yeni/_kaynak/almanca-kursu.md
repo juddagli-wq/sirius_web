@@ -12,7 +12,6 @@ Almanya'da sağlık sektöründe çalışmak veya bir Ausbildung'a başlamak iç
 
 Sirius Global olarak, partner dil okullarımız ve deneyimli öğretmenlerimizle sizi hem sınavlara hem de Almanya'daki iş ve günlük hayata hazırlıyoruz.
 
-[Buton: Şimdi Başvur]
 
 ---
 

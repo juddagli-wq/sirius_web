@@ -1,11 +1,11 @@
 almanca-kursu	img/akademi.webp
-ausbildung	img/ausbildung.webp
+ausbildung	img/ausbildung-sinif.webp
 denklik-basvurusu	../assets/images/fizyoterapist/tutku_fizyo_denklik.webp
 denklik-tamamlama	img/sinav.webp
 hakkimizda	../assets/images/essen office/offiice_essen1.webp
 iletisim	../assets/images/essen office/offiice_essen1.webp
 index	../assets/sirius_in_hospital.webp
-isveren-ausbildung	img/ausbildung.webp
+isveren-ausbildung	img/ausbildung-sinif.webp
 isveren-doktor	img/doktor.webp
 isveren-saglik-personeli	img/yaslibakim.webp
 isveren-tir-teknik	img/tir.webp
