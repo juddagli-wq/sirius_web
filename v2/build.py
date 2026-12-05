@@ -205,7 +205,7 @@ def render_section(ls, page, idx, alt):
             # ileri bak: arada yalnız kısa satırlar varsa ve ardından #### geliyorsa -> eyebrow
             j = i
             while j < len(ls) and is_short(ls[j]) and not ls[j].startswith("#"): j += 1
-            if j < len(ls) and ls[j].startswith("#### ") and j - i <= 2:
+            if j < len(ls) and ls[j].startswith("#### ") and j - i <= 2 and all(len(x) <= 30 for x in ls[i:j]):
                 flush_card(); pending_eyebrow = ls[i:j]; i = j; continue
             if card and nxt and not nxt.startswith("#") and not is_short(nxt):
                 card["body"].append(("mini", l)); i += 1; continue
@@ -217,6 +217,8 @@ def render_section(ls, page, idx, alt):
         if card:
             # kartın listesinden sonra gelen ve ardından buton olan paragraf -> bölüm sonu
             last = card["body"][-1][0] if card["body"] else None
+            if last == "btns" and l.startswith("**"):
+                flush_card(); blocks.append(("p", l)); i += 1; continue
             if last == "list" and (i + 1 >= len(ls) or is_btn(nxt)):
                 flush_card(); blocks.append(("p", l)); i += 1; continue
             card["body"].append(("p", l)); i += 1; continue
@@ -292,7 +294,10 @@ def blocks_html(blocks, page, prose=False):
             flush_run(); out.append(f'<h3 class="nx-sub" style="text-align:center">{inline(val["title"])}</h3>'); continue
         if kind == "card" and len(val["body"]) == 1 and val["body"][0][0] == "p" and val["body"][0][1].count(" · ") >= 4:
             flush_run(); out.append(f'<h3 class="nx-sub" style="text-align:center;font-size:1.1rem">{inline(val["title"])}</h3><div class="nx-chips">' + "".join(f"<span>{esc(x)}</span>" for x in val["body"][0][1].split(" · ")) + "</div>"); continue
-        if kind == "card": run.append(val); continue
+        if kind == "card":
+            shape = lambda c: any(k == "price" for k, _ in c["body"]) or any("·" in e or "Hafta" in e for e in (c.get("eyebrow") or []))
+            if run and shape(run[-1]) != shape(val): flush_run()
+            run.append(val); continue
         flush_run()
         if kind == "p":
             if prose: out.append(f"<p>{inline(val)}</p>")
