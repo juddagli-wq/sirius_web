@@ -1,15 +1,29 @@
+almanca-kursu	img/akademi.webp
+ausbildung	img/ausbildung.webp
+denklik-basvurusu	../assets/images/fizyoterapist/tutku_fizyo_denklik.webp
+denklik-tamamlama	img/sinav.webp
 hakkimizda	../assets/images/essen office/offiice_essen1.webp
+iletisim	../assets/images/essen office/offiice_essen1.webp
+index	../assets/sirius_in_hospital.webp
+isveren-ausbildung	img/ausbildung.webp
+isveren-doktor	img/doktor.webp
+isveren-saglik-personeli	img/yaslibakim.webp
+isveren-tir-teknik	img/tir.webp
+kariyer-firsatlari	img/kariyer.webp
+konaklama	../assets/images/essen office/offiice_essen3.webp
+oryantasyon	../assets/images/fizyoterapist/ibrahim-fizyo-karsilama.webp
+resmi-daireler	img/resmi-daireler.webp
+sinava-yonlendirme	img/sinav.webp
 sirius-doktorluk	../assets/main_2.webp
 sirius-ergoterapi	../assets/images/ergoterapist.webp
 sirius-fizyoterapi	../assets/images/fizyoterapist/fizyoterapist.webp
 sirius-hemsirelik	../assets/images/bakim%20hemsiresi.webp
+sirius-home	img/konaklama.webp
 sirius-medicare	../assets/main_2.webp
 sirius-saglik-meslekleri	../assets/sirius_in_hospital.webp
 sirius-talent	../assets/main_2.webp
 sirius-yaslibakim	../assets/images/yaslibakim.webp
-index	../assets/sirius_in_hospital.webp
-almanca-kursu	../assets/images/fizyoterapist/telc.webp
-konaklama	../assets/images/essen office/offiice_essen3.webp
-oryantasyon	../assets/images/fizyoterapist/ibrahim-fizyo-karsilama.webp
+tesvik-basvurusu	img/tesvik.webp
+tir-surucusu	img/tir.webp
+urkunde-alinmasi	img/denklik.webp
 vize	../assets/images/fizyoterapist/ilayda_dizyo_vizesini_aldi.webp
-denklik-basvurusu	../assets/images/fizyoterapist/tutku_fizyo_denklik.webp
