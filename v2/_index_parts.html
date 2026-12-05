@@ -1,0 +1,309 @@
+<!--PART:wizard-->
+        <section id="wizard-section" class="wizard-section" aria-label="Kariyer Değerlendirme Sihirbazı">
+            <div class="container">
+                <div class="section-tag orange" style="display: block; text-align: center; margin: 0 auto 16px; width: fit-content;">
+                    <i class="fa-solid fa-sliders" aria-hidden="true"></i> KARİYER DEĞERLENDİRME
+                </div>
+                <h2 class="section-title" style="text-align: center;">Almanya Kariyer & Uygunluk Testi</h2>
+                <p class="section-subtitle" style="text-align: center; margin-left: auto; margin-right: auto;">
+                    3 hızlı adımda profilinizi değerlendirin, size en uygun Sirius programını ve Almanya yol haritanızı anında görün.
+                </p>
+
+                <div class="wizard-card" id="wizard-card">
+                    <div class="wizard-stepper" role="progressbar" aria-valuenow="1" aria-valuemin="1" aria-valuemax="3" aria-label="Sihirbaz İlerleme Durumu">
+                        <div class="step-node active" data-step="1">
+                            <div class="step-number">1</div>
+                            <div class="step-label">Meslek Seçimi</div>
+                        </div>
+                        <div class="step-node" data-step="2">
+                            <div class="step-number">2</div>
+                            <div class="step-label">Almanca Seviyesi</div>
+                        </div>
+                        <div class="step-node" data-step="3">
+                            <div class="step-number">3</div>
+                            <div class="step-label">Hedef & Hizmet</div>
+                        </div>
+                    </div>
+
+                    <div id="wizard-body">
+                        <!-- STEP 1 -->
+                        <div id="wizard-step-1">
+                            <h3 class="wizard-question-title">Almanya'da İcra Etmek İstediğiniz Meslek Hangisidir?</h3>
+                            <div class="wizard-options-grid" role="radiogroup" aria-label="Meslek Seçenekleri">
+                                <div class="wizard-option-card" tabindex="0" role="radio" aria-checked="false" data-step="1" data-value="doctor">
+                                    <span class="option-icon"><i class="fa-solid fa-user-doctor" aria-hidden="true"></i></span>
+                                    <div class="option-title">Hekim / Diş Hekimi</div>
+                                    <div class="option-desc">Tıp ve Diş Hekimliği Mezunları</div>
+                                </div>
+                                <div class="wizard-option-card" tabindex="0" role="radio" aria-checked="false" data-step="1" data-value="nurse">
+                                    <span class="option-icon"><i class="fa-solid fa-user-nurse" aria-hidden="true"></i></span>
+                                    <div class="option-title">Hemşire, Fizyoterapist veya Ergoterapist</div>
+                                    <div class="option-desc">Sağlık Profesyonelleri</div>
+                                </div>
+                                <div class="wizard-option-card" tabindex="0" role="radio" aria-checked="false" data-step="1" data-value="tech">
+                                    <span class="option-icon"><i class="fa-solid fa-microscope" aria-hidden="true"></i></span>
+                                    <div class="option-title">MTR, ATA, OTA, Ebe, MTLA</div>
+                                    <div class="option-desc">Sağlık Teknikerleri & Uzmanlar</div>
+                                </div>
+                                <div class="wizard-option-card" tabindex="0" role="radio" aria-checked="false" data-step="1" data-value="engineering">
+                                    <span class="option-icon"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></span>
+                                    <div class="option-title">Mühendislik, IT, Lojistik</div>
+                                    <div class="option-desc">Yazılım, Bilişim, Endüstri & Lojistik</div>
+                                </div>
+                                <div class="wizard-option-card" tabindex="0" role="radio" aria-checked="false" data-step="1" data-value="ausbildung">
+                                    <span class="option-icon"><i class="fa-solid fa-hand-holding-medical" aria-hidden="true"></i></span>
+                                    <div class="option-title">Ausbildung</div>
+                                    <div class="option-desc">1,5 Yıllık Pflegeassistent veya 3 Yıllık Pflegefachkraft</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- STEP 2 -->
+                        <div id="wizard-step-2" style="display: none;">
+                            <h3 class="wizard-question-title">Mevcut Almanca Dil Seviyeniz Nedir?</h3>
+                            <div class="wizard-options-grid" role="radiogroup" aria-label="Almanca Seviyesi Seçenekleri">
+                                <div class="wizard-option-card" tabindex="0" role="radio" aria-checked="false" data-step="2" data-value="none">
+                                    <span class="option-icon"><i class="fa-solid fa-seedling" aria-hidden="true"></i></span>
+                                    <div class="option-title">Almancam Yok / Başlangıç</div>
+                                    <div class="option-desc">Sirius Akademi A1'den Başlama</div>
+                                </div>
+                                <div class="wizard-option-card" tabindex="0" role="radio" aria-checked="false" data-step="2" data-value="a1-a2">
+                                    <span class="option-icon"><i class="fa-solid fa-book-open" aria-hidden="true"></i></span>
+                                    <div class="option-title">A1 - A2 Seviyesi</div>
+                                    <div class="option-desc">Temel Dil Bilgisi Mevcut</div>
+                                </div>
+                                <div class="wizard-option-card" tabindex="0" role="radio" aria-checked="false" data-step="2" data-value="b1-b2">
+                                    <span class="option-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span>
+                                    <div class="option-title">B1 - B2 Seviyesi</div>
+                                    <div class="option-desc">TELC / Goethe Sertifikalı veya Hazır</div>
+                                </div>
+                                <div class="wizard-option-card" tabindex="0" role="radio" aria-checked="false" data-step="2" data-value="c1">
+                                    <span class="option-icon"><i class="fa-solid fa-certificate" aria-hidden="true"></i></span>
+                                    <div class="option-title">C1 / FSP Tıp Seviyesi</div>
+                                    <div class="option-desc">Almanya'da Doğrudan Çalışmaya Hazır</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- STEP 3 -->
+                        <div id="wizard-step-3" style="display: none;">
+                            <h3 class="wizard-question-title">Sirius Global'den Öncelikli Beklentiniz Nedir?</h3>
+                            <div class="wizard-options-grid" role="radiogroup" aria-label="Beklenti Seçenekleri">
+                                <div class="wizard-option-card" tabindex="0" role="radio" aria-checked="false" data-step="3" data-value="full-package">
+                                    <span class="option-icon"><i class="fa-solid fa-star" aria-hidden="true"></i></span>
+                                    <div class="option-title">Tam Paket (Dil + Denklik + İş)</div>
+                                    <div class="option-desc">Uçtan Uca Garantili Danışmanlık</div>
+                                </div>
+                                <div class="wizard-option-card" tabindex="0" role="radio" aria-checked="false" data-step="3" data-value="language">
+                                    <span class="option-icon"><i class="fa-solid fa-language" aria-hidden="true"></i></span>
+                                    <div class="option-title">Sirius Akademi Dil Kursu</div>
+                                    <div class="option-desc">Online A1-C1 & FSP Tıp Sınav Kampı</div>
+                                </div>
+                                <div class="wizard-option-card" tabindex="0" role="radio" aria-checked="false" data-step="3" data-value="placement">
+                                    <span class="option-icon"><i class="fa-solid fa-hospital" aria-hidden="true"></i></span>
+                                    <div class="option-title">İş Bulma & Klinik Eşleştirme</div>
+                                    <div class="option-desc">Almanya Hastanelerinde Doğrudan Sözleşme</div>
+                                </div>
+                                <div class="wizard-option-card" tabindex="0" role="radio" aria-checked="false" data-step="3" data-value="relocation">
+                                    <span class="option-icon"><i class="fa-solid fa-house-user" aria-hidden="true"></i></span>
+                                    <div class="option-title">Sirius Home Relokasyon</div>
+                                    <div class="option-desc">Konaklama, Vize & Almanya Oryantasyonu</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="wizard-nav">
+                            <button class="btn btn-outline" id="wizard-prev-btn" type="button" style="display: none;" aria-label="Önceki Adıma Dön">
+                                <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Geri
+                            </button>
+                            <button class="btn btn-orange" id="wizard-next-btn" type="button" aria-label="Sonraki Adıma Geç">
+                                İleri <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section><!--/PART-->
+<!--PART:reels-->
+        <section id="instagram-reels-section" class="reels-section" aria-label="Aday Videoları ve Instagram Reel Paylaşımları" style="padding: 100px 0; background: var(--bg-light); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+            <div class="container">
+                <div class="section-tag orange" style="display: block; text-align: center; margin: 0 auto 16px; width: fit-content;">
+                    <i class="fa-brands fa-instagram" aria-hidden="true"></i> INSTAGRAM CANLI VİDEOLAR & HİKAYELER
+                </div>
+                <h2 class="section-title" style="text-align: center;">Almanya Yolculuğu <span>Canlı Deneyimler</span></h2>
+                <p class="section-subtitle" style="text-align: center; margin-left: auto; margin-right: auto;">
+                    Almanya’da yeni bir kariyere adım atan adaylarımızın başarı hikâyeleri, ilk günleri ve iş yerindeki deneyimleri. @sirius_global Instagram kanalımızdan en sevilen reels videoları.
+                </p>
+
+                <div class="reels-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px; margin-top: 40px;">
+                    
+                    <!-- REEL 1: NECMİ EGE -->
+                    <div class="reel-card" style="background: var(--bg-white); border: 1px solid var(--border-color); border-radius: 24px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-normal); display: flex; flex-direction: column;">
+                        <div class="reel-media-wrapper" style="position: relative; width: 100%; height: 380px; background: #12165A; overflow: hidden;">
+                            <img src="../assets/images/Necmi Ege.webp" alt="Necmi Ege - Sirius Global Reel Kapak Görseli" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.9;">
+                            <div class="reel-overlay-gradient" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(180deg, rgba(0,0,0,0.15) 0%, rgba(26, 31, 113, 0.4) 100%);"></div>
+                            
+                            <span style="position: absolute; top: 16px; left: 16px; background: rgba(0, 176, 234, 0.9); color: #FFF; font-size: 0.78rem; font-weight: 800; padding: 6px 14px; border-radius: 99px; display: flex; align-items: center; gap: 6px;">
+                                <i class="fa-brands fa-instagram" aria-hidden="true"></i> @sirius_global
+                            </span>
+
+                            <a href="https://www.instagram.com/sirius_global/reel/DbFsuoQlNaV/?hl=en" target="_blank" rel="noopener" class="reel-play-btn" aria-label="Necmi Ege'nin Instagram Reel videosunu izleyin" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, 0.35); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); color: #FFF; display: flex; align-items: center; justify-content: center; font-size: 1rem; box-shadow: 0 2px 12px rgba(0,0,0,0.15); transition: var(--transition-fast); text-decoration: none; border: 1.5px solid rgba(255,255,255,0.45);">
+                                <i class="fa-solid fa-play" style="margin-left: 2px;" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- REEL 2: SADİK BEY -->
+                    <div class="reel-card" style="background: var(--bg-white); border: 1px solid var(--border-color); border-radius: 24px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-normal); display: flex; flex-direction: column;">
+                        <div class="reel-media-wrapper" style="position: relative; width: 100%; height: 380px; background: #12165A; overflow: hidden;">
+                            <img src="../assets/images/sadik bey.webp" alt="Sadık Bey - Sirius Global Reel Kapak Görseli" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.9;">
+                            <div class="reel-overlay-gradient" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(180deg, rgba(0,0,0,0.15) 0%, rgba(26, 31, 113, 0.4) 100%);"></div>
+                            
+                            <span style="position: absolute; top: 16px; left: 16px; background: rgba(0, 176, 234, 0.9); color: #FFF; font-size: 0.78rem; font-weight: 800; padding: 6px 14px; border-radius: 99px; display: flex; align-items: center; gap: 6px;">
+                                <i class="fa-brands fa-instagram" aria-hidden="true"></i> @sirius_global
+                            </span>
+
+                            <a href="https://www.instagram.com/sirius_global/reel/DVazwcOj0a1/?hl=en" target="_blank" rel="noopener" class="reel-play-btn" aria-label="Sadık Bey'in Instagram Reel videosunu izleyin" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, 0.35); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); color: #FFF; display: flex; align-items: center; justify-content: center; font-size: 1rem; box-shadow: 0 2px 12px rgba(0,0,0,0.15); transition: var(--transition-fast); text-decoration: none; border: 1.5px solid rgba(255,255,255,0.45);">
+                                <i class="fa-solid fa-play" style="margin-left: 2px;" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- REEL 3: İBRAHİM BEY -->
+                    <div class="reel-card" style="background: var(--bg-white); border: 1px solid var(--border-color); border-radius: 24px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-normal); display: flex; flex-direction: column;">
+                        <div class="reel-media-wrapper" style="position: relative; width: 100%; height: 380px; background: #12165A; overflow: hidden;">
+                            <img src="../assets/images/ibrahim bey.webp" alt="İbrahim Bey - Sirius Global Reel Kapak Görseli" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.9;">
+                            <div class="reel-overlay-gradient" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(180deg, rgba(0,0,0,0.15) 0%, rgba(26, 31, 113, 0.4) 100%);"></div>
+                            
+                            <span style="position: absolute; top: 16px; left: 16px; background: rgba(0, 176, 234, 0.9); color: #FFF; font-size: 0.78rem; font-weight: 800; padding: 6px 14px; border-radius: 99px; display: flex; align-items: center; gap: 6px;">
+                                <i class="fa-brands fa-instagram" aria-hidden="true"></i> @sirius_global
+                            </span>
+
+                            <a href="https://www.instagram.com/sirius_global/reel/DbnxPNiDN4m/?hl=en" target="_blank" rel="noopener" class="reel-play-btn" aria-label="İbrahim Bey'in Instagram Reel videosunu izleyin" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, 0.35); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); color: #FFF; display: flex; align-items: center; justify-content: center; font-size: 1rem; box-shadow: 0 2px 12px rgba(0,0,0,0.15); transition: var(--transition-fast); text-decoration: none; border: 1.5px solid rgba(255,255,255,0.45);">
+                                <i class="fa-solid fa-play" style="margin-left: 2px;" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- REEL 4: TUĞBA HANIM -->
+                    <div class="reel-card" style="background: var(--bg-white); border: 1px solid var(--border-color); border-radius: 24px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-normal); display: flex; flex-direction: column;">
+                        <div class="reel-media-wrapper" style="position: relative; width: 100%; height: 380px; background: #12165A; overflow: hidden;">
+                            <img src="../assets/images/tugba hanim.webp" alt="Tuğba Hanım - Sirius Global Reel Kapak Görseli" style="width: 100%; height: 100%; object-fit: cover; opacity: 0.9;">
+                            <div class="reel-overlay-gradient" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(180deg, rgba(0,0,0,0.15) 0%, rgba(26, 31, 113, 0.4) 100%);"></div>
+                            
+                            <span style="position: absolute; top: 16px; left: 16px; background: rgba(0, 176, 234, 0.9); color: #FFF; font-size: 0.78rem; font-weight: 800; padding: 6px 14px; border-radius: 99px; display: flex; align-items: center; gap: 6px;">
+                                <i class="fa-brands fa-instagram" aria-hidden="true"></i> @sirius_global
+                            </span>
+
+                            <a href="https://www.instagram.com/reels/DaSPZ5UkYBh/" target="_blank" rel="noopener" class="reel-play-btn" aria-label="Tuğba Hanım'ın Instagram Reel videosunu izleyin" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, 0.35); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); color: #FFF; display: flex; align-items: center; justify-content: center; font-size: 1rem; box-shadow: 0 2px 12px rgba(0,0,0,0.15); transition: var(--transition-fast); text-decoration: none; border: 1.5px solid rgba(255,255,255,0.45);">
+                                <i class="fa-solid fa-play" style="margin-left: 2px;" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- INSTAGRAM CHANNEL FOLLOW BANNER -->
+                <div style="background: var(--bg-white); border: 2px solid rgba(0, 176, 234, 0.2); border-radius: 24px; padding: 32px 40px; margin-top: 50px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; box-shadow: var(--shadow-md);">
+                    <div style="display: flex; align-items: center; gap: 20px;">
+                        <div style="width: 60px; height: 60px; border-radius: 50%; background: linear-gradient(45deg, #f09433 0%,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888 100%); display: flex; align-items: center; justify-content: center; color: #FFF; font-size: 2rem; box-shadow: 0 6px 16px rgba(220, 39, 67, 0.3);">
+                            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                        </div>
+                        <div>
+                            <h3 style="font-size: 1.35rem; font-weight: 800; color: var(--text-primary); margin-bottom: 4px;">@sirius_global Instagram Sayfamızı Takip Edin</h3>
+                            <p style="font-size: 0.95rem; color: var(--text-secondary); margin: 0;">Güncel Almanya iş ilanları, vize duyuruları ve canlı yayınlar için sosyal medyamıza katılın.</p>
+                        </div>
+                    </div>
+
+                    <a href="https://www.instagram.com/sirius_global/?hl=en" target="_blank" rel="noopener" class="btn btn-orange" aria-label="Instagram Sayfasını Takip Et" style="padding: 14px 28px;">
+                        <i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram'da Takip Et
+                    </a>
+                </div>
+            </div>
+        </section><!--/PART-->
+<!--PART:events-->
+        <section id="events-section" class="events-section" aria-label="Sirius Toplu Etkinlikler" style="padding: 100px 0; background: var(--bg-white); border-bottom: 1px solid var(--border-color);">
+            <div class="container">
+                <div class="section-tag orange" id="events-tag" style="display: block; text-align: center; margin: 0 auto 16px; width: fit-content;">
+                    <i class="fa-solid fa-people-group" aria-hidden="true"></i> SİRİUS TOPLU ETKİNLİKLER
+                </div>
+                <h2 class="section-title" id="events-title" style="text-align: center;">Birlikte Büyüyoruz <span>& Eğleniyoruz</span></h2>
+                <p class="section-subtitle" id="events-subtitle" style="text-align: center; max-width: 720px; margin: 0 auto 48px; font-size: 1.05rem; color: var(--text-secondary); line-height: 1.7;">
+                    Sirius Global ailesi olarak adaylarımız ve ekibimizle düzenlediğimiz spor, kültür ve sosyal etkinliklerden kareler.
+                </p>
+
+                <div class="events-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px;">
+
+                    <!-- EVENT 1: PILATES -->
+                    <a href="https://www.instagram.com/sirius_global/reel/DbvuGs7AGWL/?hl=en" target="_blank" rel="noopener" class="event-card" style="position: relative; border-radius: 20px; overflow: hidden; height: 380px; display: block; text-decoration: none; box-shadow: var(--shadow-sm); transition: var(--transition-normal);">
+                        <img src="../assets/images/plates.webp" alt="Sirius Global Pilates Etkinliği" style="width: 100%; height: 100%; object-fit: cover;">
+                        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(180deg, rgba(0,0,0,0.08) 0%, rgba(18, 22, 90, 0.75) 100%);"></div>
+                        <div class="reel-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, 0.35); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); color: #FFF; display: flex; align-items: center; justify-content: center; font-size: 1rem; box-shadow: 0 2px 12px rgba(0,0,0,0.15); transition: var(--transition-fast); border: 1.5px solid rgba(255,255,255,0.45);">
+                            <i class="fa-solid fa-play" style="margin-left: 2px;" aria-hidden="true"></i>
+                        </div>
+                        <div style="position: absolute; bottom: 0; left: 0; right: 0; padding: 28px; color: #FFF;">
+                            <span style="display: inline-block; background: rgba(0, 176, 234, 0.85); font-size: 0.72rem; font-weight: 800; padding: 4px 12px; border-radius: 99px; margin-bottom: 10px; letter-spacing: 0.5px;">
+                                <i class="fa-solid fa-dumbbell" aria-hidden="true"></i> SPORTİF ETKİNLİK
+                            </span>
+                            <h3 class="event-card-title" data-i18n="event_1_title" style="font-size: 1.25rem; font-weight: 800; margin: 0 0 4px; color: #FFF;">Pilates & Wellness Günü</h3>
+                            <p class="event-card-desc" data-i18n="event_1_desc" style="font-size: 0.88rem; color: rgba(255,255,255,0.85); margin: 0;">Ekip olarak bedensel ve zihinsel sağlığımıza yatırım yapıyoruz.</p>
+                        </div>
+                    </a>
+
+                    <!-- EVENT 2: PARIS TURU -->
+                    <a href="https://www.instagram.com/sirius_global/reel/DayP6VNnYHo/?hl=en" target="_blank" rel="noopener" class="event-card" style="position: relative; border-radius: 20px; overflow: hidden; height: 380px; display: block; text-decoration: none; box-shadow: var(--shadow-sm); transition: var(--transition-normal);">
+                        <img src="../assets/images/paris turu.webp" alt="Sirius Global Paris Turu Etkinliği" style="width: 100%; height: 100%; object-fit: cover;">
+                        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(180deg, rgba(0,0,0,0.08) 0%, rgba(18, 22, 90, 0.75) 100%);"></div>
+                        <div class="reel-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, 0.35); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); color: #FFF; display: flex; align-items: center; justify-content: center; font-size: 1rem; box-shadow: 0 2px 12px rgba(0,0,0,0.15); transition: var(--transition-fast); border: 1.5px solid rgba(255,255,255,0.45);">
+                            <i class="fa-solid fa-play" style="margin-left: 2px;" aria-hidden="true"></i>
+                        </div>
+                        <div style="position: absolute; bottom: 0; left: 0; right: 0; padding: 28px; color: #FFF;">
+                            <span style="display: inline-block; background: rgba(0,119,181,0.85); font-size: 0.72rem; font-weight: 800; padding: 4px 12px; border-radius: 99px; margin-bottom: 10px; letter-spacing: 0.5px;">
+                                <i class="fa-solid fa-plane" aria-hidden="true"></i> KÜLTÜR GEZİSİ
+                            </span>
+                            <h3 class="event-card-title" data-i18n="event_2_title" style="font-size: 1.25rem; font-weight: 800; margin: 0 0 4px; color: #FFF;">Paris Kültür Turu</h3>
+                            <p class="event-card-desc" data-i18n="event_2_desc" style="font-size: 0.88rem; color: rgba(255,255,255,0.85); margin: 0;">Adaylarımız ve ekibimizle birlikte unutulmaz bir Paris gezisi.</p>
+                        </div>
+                    </a>
+
+                    <!-- EVENT 3: KAHVALTI BULUŞMASI -->
+                    <a href="https://www.instagram.com/reel/DUbOe8vjyaa/?hl=en" target="_blank" rel="noopener" class="event-card" style="position: relative; border-radius: 20px; overflow: hidden; height: 380px; display: block; text-decoration: none; box-shadow: var(--shadow-sm); transition: var(--transition-normal);">
+                        <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=800&q=80" alt="Sirius Global Kahvaltı Buluşması Etkinliği" style="width: 100%; height: 100%; object-fit: cover;">
+                        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(180deg, rgba(0,0,0,0.08) 0%, rgba(18, 22, 90, 0.75) 100%);"></div>
+                        <div class="reel-play-btn" style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 44px; height: 44px; border-radius: 50%; background: rgba(255, 255, 255, 0.35); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); color: #FFF; display: flex; align-items: center; justify-content: center; font-size: 1rem; box-shadow: 0 2px 12px rgba(0,0,0,0.15); transition: var(--transition-fast); border: 1.5px solid rgba(255,255,255,0.45);">
+                            <i class="fa-solid fa-play" style="margin-left: 2px;" aria-hidden="true"></i>
+                        </div>
+                        <div style="position: absolute; bottom: 0; left: 0; right: 0; padding: 28px; color: #FFF;">
+                            <span style="display: inline-block; background: rgba(232,169,37,0.9); font-size: 0.72rem; font-weight: 800; padding: 4px 12px; border-radius: 99px; margin-bottom: 10px; letter-spacing: 0.5px;">
+                                <i class="fa-solid fa-mug-hot" aria-hidden="true"></i> SOSYAL BULUŞMA
+                            </span>
+                            <h3 class="event-card-title" data-i18n="event_3_title" style="font-size: 1.25rem; font-weight: 800; margin: 0 0 4px; color: #FFF;">Kahvaltı Buluşması</h3>
+                            <p class="event-card-desc" data-i18n="event_3_desc" style="font-size: 0.88rem; color: rgba(255,255,255,0.85); margin: 0;">Sıcak bir kahvaltı sofrasında tanışma ve networking etkinliği.</p>
+                        </div>
+                    </a>
+
+                </div>
+            </div>
+        </section><!--/PART-->
+<!--PART:impact-->
+        <section id="impact-section" class="impact-section" aria-label="Başarı İstatistikleri">
+            <div class="container">
+                <div class="impact-grid">
+                    <div class="stat-box">
+                        <div class="stat-number" data-target="1250" data-suffix="+">0</div>
+                        <div class="stat-label">Danışmanlık Verilen Aday</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number white" data-target="450" data-suffix="+">0</div>
+                        <div class="stat-label">Almanya'da Yerleşen Uzman</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number" data-target="50" data-suffix="+">0</div>
+                        <div class="stat-label">Partner Sağlık Kuruluşu</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number white" data-target="98" data-suffix="%">0</div>
+                        <div class="stat-label">Vize & Denklik Başarısı</div>
+                    </div>
+                </div>
+            </div>
+        </section><!--/PART-->
