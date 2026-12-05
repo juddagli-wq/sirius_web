@@ -1,0 +1,20 @@
+#!/usr/bin/env python3
+"""build.py'nin üretmediği (elle/tasarımdan gelen) sayfalara _shell.html'deki ortak header/kayan yazı/footer/scriptleri uygular."""
+import re, os, glob
+HERE = os.path.dirname(os.path.abspath(__file__))
+HEAD, REST = open(os.path.join(HERE, "_shell.html"), encoding="utf-8").read().split("<!--MAIN-->", 1)
+REST = REST.split("</main>", 1)[1]
+built = {os.path.basename(p)[:-3] for p in glob.glob(os.path.join(HERE, "_kaynak", "*.md"))}
+DESIGNED = {"sirius-talent", "denklik-basvurusu", "konaklama", "vize", "oryantasyon", "isveren-bulma"}
+for p in sorted(glob.glob(os.path.join(HERE, "*.html"))):
+    n = os.path.basename(p)[:-5]
+    if n.startswith("_") or (n in built and n not in DESIGNED): continue
+    s = open(p, encoding="utf-8").read()
+    t = re.search(r"<title>(.*?)</title>", s, re.S).group(1).strip()
+    d = re.search(r'<meta name="description" content="([^"]*)"', s); d = d.group(1) if d else ""
+    m = re.search(r"(<main\b[^>]*>)(.*?)</main>", s, re.S)
+    after = s[m.end():]
+    extra = "".join(x for x in re.findall(r"<script\b.*?</script>", after, re.S)
+                    if not re.search(r"main\.js|chatbot\.js|i18n-ortak\.js|fbq|gtag|cookie", x))
+    page = HEAD.replace("{{TITLE}}", t).replace("{{DESC}}", d) + m.group(0) + REST.replace("</body>", extra + "\n</body>")
+    open(p, "w", encoding="utf-8").write(page); print("kabuk:", n)
