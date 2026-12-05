@@ -66,6 +66,7 @@
         "Mühendis / BT Uzmanı": "Ingenieur / IT-Fachkraft",
         "İşveren / Kurum Temsilcisi": "Arbeitgeber / Einrichtung",
         "Diğer": "Sonstiges",
+        "MTR, ATA, OTA, Ebe, MTLA": "MTR, ATA, OTA, Hebamme, MTLA",
         "Almanca Seviyeniz": "Ihr Deutschniveau",
         "Seviyem Yok (A0)": "Keine Kenntnisse (A0)",
         "C1 / FSP Hazır": "C1 / FSP-bereit",
@@ -88,6 +89,7 @@
     };
     var LANGS = { de: DE };
     LANGS.en = {
+        "MTR, ATA, OTA, Ebe, MTLA": "MTR, ATA, OTA, Midwife, MTLA",
         "Katernberger Str. 107, 45327 Essen, Almanya": "Katernberger Str. 107, 45327 Essen, Germany",
         "Yetenekler İçin": "For Professionals",
         "İşverenler İçin": "For Employers",
@@ -166,6 +168,7 @@
         "Web sitemizde, bilgilendirme ve tasarım amaçlarıyla kısmen yapay zekâ tarafından oluşturulmuş veya dijital olarak hazırlanmış görseller kullanılmaktadır. Bu görseller kurgusal kişi ve durumları içerebilir ve gerçek çalışanları, adayları veya müşterileri temsil etmeyebilir.": "Our website partly uses AI-generated or digitally prepared images for information and design purposes. These images may depict fictional people and situations and may not represent real employees, candidates or clients."
     };
     LANGS.fr = {
+        "MTR, ATA, OTA, Ebe, MTLA": "MTR, ATA, OTA, Sage-femme, MTLA",
         "Katernberger Str. 107, 45327 Essen, Almanya": "Katernberger Str. 107, 45327 Essen, Allemagne",
         "Yetenekler İçin": "Pour les talents",
         "İşverenler İçin": "Pour les employeurs",
@@ -244,6 +247,7 @@
         "Web sitemizde, bilgilendirme ve tasarım amaçlarıyla kısmen yapay zekâ tarafından oluşturulmuş veya dijital olarak hazırlanmış görseller kullanılmaktadır. Bu görseller kurgusal kişi ve durumları içerebilir ve gerçek çalışanları, adayları veya müşterileri temsil etmeyebilir.": "Notre site utilise en partie, à des fins d'information et de design, des images générées par intelligence artificielle ou préparées numériquement. Ces images peuvent représenter des personnes et situations fictives et ne représentent pas nécessairement de vrais employés, candidats ou clients."
     };
     LANGS.ar = {
+        "MTR, ATA, OTA, Ebe, MTLA": "MTR، ATA، OTA، قابلة، MTLA",
         "Katernberger Str. 107, 45327 Essen, Almanya": "Katernberger Str. 107, 45327 إيسن، ألمانيا",
         "Yetenekler İçin": "للكفاءات",
         "İşverenler İçin": "لأصحاب العمل",
@@ -322,6 +326,7 @@
         "Web sitemizde, bilgilendirme ve tasarım amaçlarıyla kısmen yapay zekâ tarafından oluşturulmuş veya dijital olarak hazırlanmış görseller kullanılmaktadır. Bu görseller kurgusal kişi ve durumları içerebilir ve gerçek çalışanları, adayları veya müşterileri temsil etmeyebilir.": "يستخدم موقعنا لأغراض إعلامية وتصميمية صورًا أُنشئت جزئيًا بالذكاء الاصطناعي أو أُعدّت رقميًا. قد تتضمن هذه الصور أشخاصًا ومواقف خيالية ولا تمثل بالضرورة موظفين أو مرشحين أو عملاء حقيقيين."
     };
     LANGS.fa = {
+        "MTR, ATA, OTA, Ebe, MTLA": "MTR، ATA، OTA، ماما، MTLA",
         "Katernberger Str. 107, 45327 Essen, Almanya": "Katernberger Str. 107, 45327 اسن، آلمان",
         "Yetenekler İçin": "برای متخصصان",
         "İşverenler İçin": "برای کارفرمایان",
