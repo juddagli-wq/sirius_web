@@ -1,0 +1,15 @@
+hakkimizda	../assets/images/essen office/offiice_essen1.webp
+sirius-doktorluk	../assets/main_2.webp
+sirius-ergoterapi	../assets/images/ergoterapist.webp
+sirius-fizyoterapi	../assets/images/fizyoterapist/fizyoterapist.webp
+sirius-hemsirelik	../assets/images/bakim%20hemsiresi.webp
+sirius-medicare	../assets/main_2.webp
+sirius-saglik-meslekleri	../assets/sirius_in_hospital.webp
+sirius-talent	../assets/main_2.webp
+sirius-yaslibakim	../assets/images/yaslibakim.webp
+index	../assets/sirius_in_hospital.webp
+almanca-kursu	../assets/images/fizyoterapist/telc.webp
+konaklama	../assets/images/essen office/offiice_essen3.webp
+oryantasyon	../assets/images/fizyoterapist/ibrahim-fizyo-karsilama.webp
+vize	../assets/images/fizyoterapist/ilayda_dizyo_vizesini_aldi.webp
+denklik-basvurusu	../assets/images/fizyoterapist/tutku_fizyo_denklik.webp
