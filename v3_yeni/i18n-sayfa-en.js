@@ -808,7 +808,7 @@ window.SIRIUS_SAYFA=window.SIRIUS_SAYFA||{};window.SIRIUS_SAYFA.en={
 "Personel Arıyorsunuz?": "Looking for Staff?",
 "Personel açığına planlı ve güvenilir çözüm": "A planned, reliable solution to staff shortages",
 "Personel ihtiyacınızı konuşalım": "Let's talk about your staffing needs",
-"Personel İhtiyacınıza": "A Sustainable Solution",
+"Personel İhtiyacınıza": "For Your Staffing Needs, a",
 "Personeli Sizin İçin Buluyoruz": "We Find the Staff for You",
 "Peşin (%10 indirim)": "Upfront (10% discount)",
 "Pflege ve diğer sağlık meslekleri": "Nursing (Pflege) and other healthcare professions",
