@@ -108,7 +108,17 @@ def parse(md):
         joined = re.sub(r"\[([^\]\[]*?\n[^\]\[]*?)\]\((https?://[^)]+)\)", lambda m: "@@LINKCARD@@" + m.group(2) + "\n" + m.group(1) + "\n@@/LINKCARD@@", joined)
         ls = [x.strip() for x in joined.split("\n")]
         ls = [x for x in ls if x]
-        if ls: out.append(ls)
+        # etiket (*TAG*) veya ##/### başlıkla yeni bölüm başlat
+        chunk = []
+        for k, x in enumerate(ls):
+            is_tag = re.match(r"^\*[^*].*\*$", x) is not None
+            is_h = x.startswith("## ") or x.startswith("### ")
+            prev_tag = k > 0 and re.match(r"^\*[^*].*\*$", ls[k - 1]) is not None
+            has_body = any(not (re.match(r"^\*[^*].*\*$", y) or y.startswith(("## ", "### "))) for y in chunk)
+            if chunk and has_body and (is_tag or (is_h and not prev_tag)):
+                out.append(chunk); chunk = []
+            chunk.append(x)
+        if chunk: out.append(chunk)
     return title, out
 
 # ---------------------------------------------------------------- render a section
@@ -168,7 +178,10 @@ def render_section(ls, page, idx, alt):
         if is_btn(l):
             btns = []
             while i < len(ls) and is_btn(ls[i]): btns.append(ls[i]); i += 1
-            (card["body"] if card else blocks).append(("btns", btns)); continue
+            more_cards = i < len(ls) and (ls[i].startswith("#### ") or (i + 1 < len(ls) and ls[i + 1].startswith("#### ") and is_short(ls[i])))
+            if card and more_cards: card["body"].append(("btns", btns))
+            else: flush_card(); blocks.append(("btns", btns))
+            continue
         # istatistik üçlüleri (değer / etiket / [açıklama])
         if STAT_RX.match(l) and nxt and not nxt.startswith(("#", "-", "[")):
             # kart öncesi numara/değer ise eyebrow
