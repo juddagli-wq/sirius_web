@@ -1473,6 +1473,7 @@ function initModalControls() {
                 formData.append("Şehir / Bölge", v('form-city'));
                 formData.append("Not", v('form-note'));
             } else {
+                formData.append("_subject", "Yeni aday başvurusu");
                 formData.append("Uzmanlık", v('form-profession'));
                 formData.append("Almanca Seviyesi", v('form-german'));
             }

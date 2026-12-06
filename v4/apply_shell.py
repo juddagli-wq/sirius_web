@@ -23,4 +23,6 @@ for p in sorted(glob.glob(os.path.join(HERE, "*.html"))):
         mq = MARQ.search(page).group(0).strip()
         page = MARQ.sub("", page)
         page = page.replace('    <section id="partner-ulkeler"', "    " + mq + '\n\n    <section id="partner-ulkeler"', 1)
+    if n == "sirius-talent":  # işveren sayfasında sağ üstteki Başvur butonu yok
+        page = re.sub(r'\s*<button type="button" class="btn btn-orange hp-cta"[^>]*>.*?</button>', "", page, count=1, flags=re.S)
     open(p, "w", encoding="utf-8").write(page); print("kabuk:", n)
