@@ -1624,3 +1624,13 @@ document.addEventListener('click', function (e) {
         return _om.apply(this, arguments);
     };
 })();
+
+// Mobil menü: alt menüyü ana başlığa dokununca aç/kapat (06.12)
+document.addEventListener('click', function (e) {
+    const t = e.target.closest('.hp-has > a');
+    if (!t || !window.matchMedia('(max-width:1060px)').matches) return;
+    e.preventDefault();
+    const li = t.parentElement, o = !li.classList.contains('open');
+    document.querySelectorAll('.hp-has.open').forEach(x => { x.classList.remove('open'); x.firstElementChild.setAttribute('aria-expanded', 'false'); });
+    if (o) { li.classList.add('open'); t.setAttribute('aria-expanded', 'true'); }
+});

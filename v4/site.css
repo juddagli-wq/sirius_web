@@ -478,3 +478,12 @@ a.ws-card:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(26,31,113
 .pr-media img{object-position:center 30%}
 .pr-media{aspect-ratio:3/4}
 .pr-media img{object-position:center 12%}
+
+/* Mobil menü: alt menüler kapalı, ana başlığa dokununca açılır (06.12) */
+@media (max-width:1060px){
+  .hp-has .hp-dd,.hp-has:hover .hp-dd,.hp-has:focus-within .hp-dd{display:none}
+  .hp-has.open .hp-dd{display:block}
+  .hp-has>a{width:100%;justify-content:space-between;cursor:pointer !important}
+  .hp-has>a i{transition:transform .2s}
+  .hp-has.open>a i{transform:rotate(180deg)}
+}
