@@ -378,3 +378,20 @@ a.ws-card:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(26,31,113
 .bk-facts i{color:#00B0EA}
 .bk-arrow{display:block;margin:26px auto 0;color:#00B0EA;font-size:1.1rem;animation:bkBounce 2s infinite}
 @keyframes bkBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+
+/* SSS (06.12) */
+.faq-sec{padding:80px 0;background:var(--bg-light);border-top:1px solid var(--border-color)}
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.faq-col h3{display:flex;align-items:center;gap:10px;font-size:1.15rem;color:#1A1F71;margin:0 0 14px}
+.faq-col h3 i{color:#00B0EA}
+.faq-item{background:#fff;border:1px solid var(--border-color);border-radius:14px;margin-bottom:10px;overflow:hidden}
+.faq-item summary{list-style:none;cursor:pointer;padding:16px 48px 16px 18px;font-weight:700;color:#1A1F71;position:relative}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:1.3rem;color:#00B0EA;font-weight:400}
+.faq-item[open] summary::after{content:"–"}
+.faq-item[open]{border-color:rgba(0,176,234,.45)}
+.faq-a{padding:0 18px 16px;color:#475569;line-height:1.7;font-size:.95rem}
+.faq-a p{margin:0 0 10px}
+[dir=rtl] .faq-item summary{padding:16px 18px 16px 48px}
+[dir=rtl] .faq-item summary::after{right:auto;left:18px}
+@media(max-width:992px){.faq-grid{grid-template-columns:1fr}}
