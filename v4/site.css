@@ -421,3 +421,12 @@ a.ws-card:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(26,31,113
 @media(max-width:992px){.hb-banner{min-height:520px;background-position:70% center}.hb-txt{padding:60px 0 100px}.hb-stats{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.hb-banner::before{content:"";position:absolute;inset:0;background:rgba(16,26,96,.55)}.hb-banner .container{position:relative}.hb-stats{grid-template-columns:1fr}}
 [dir=rtl] .hb-banner{transform:scaleX(-1)}[dir=rtl] .hb-banner .container{transform:scaleX(-1)}
+
+/* Giriş v3: sade fotoğraf, koyu yazı (06.12) */
+.hb-banner{background:linear-gradient(90deg,rgba(255,255,255,.94) 0%,rgba(255,255,255,.82) 34%,rgba(255,255,255,0) 60%),url(img/hero-sirius-3.webp) center right/cover no-repeat !important}
+.hb-txt{color:#1A1F71;max-width:580px}
+.hb-txt h1{color:#1A1F71;text-shadow:none;font-size:clamp(2rem,3.8vw,3.1rem)}
+.hb-txt h1 span{color:#00B0EA}
+.hb-txt h1::after{content:"";display:block;width:64px;height:4px;border-radius:4px;background:#00B0EA;margin-top:22px}
+.hb-txt p{color:#334155;font-size:1.15rem;max-width:520px}
+@media(max-width:600px){.hb-banner{background:linear-gradient(rgba(255,255,255,.86),rgba(255,255,255,.86)),url(img/hero-sirius-3.webp) 75% center/cover no-repeat !important}.hb-banner::before{display:none}}
