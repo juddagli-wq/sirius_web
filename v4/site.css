@@ -395,3 +395,5 @@ a.ws-card:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(26,31,113
 [dir=rtl] .faq-item summary{padding:16px 18px 16px 48px}
 [dir=rtl] .faq-item summary::after{right:auto;left:18px}
 @media(max-width:992px){.faq-grid{grid-template-columns:1fr}}
+.faq-list{max-width:880px;margin:0 auto}
+.faq-list .faq-item summary{font-size:1.02rem}
