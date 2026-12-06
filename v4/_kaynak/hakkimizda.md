@@ -10,6 +10,12 @@ Sirius Global, Almanya iş piyasasında var olan nitelikli insan kaynağı ihtiy
 
 ---
 
+### Essen Genel Merkezimiz
+
+Almanya Essen genel merkezimiz ve Türkiye şubelerimiz ile adaylarımıza hem kendi ülkelerinde hem de Almanya'ya iniş anında kesintisiz rehberlik sağlıyoruz.
+
+---
+
 ### Vizyonumuz ve Misyonumuz
 
 Gelişen küresel ekonomi ve değişen demografik yapılar nedeniyle Almanya'da sağlık sektörü başta olmak üzere birçok alanda ciddi bir nitelikli personel ihtiyacı bulunmaktadır.
@@ -31,9 +37,3 @@ Sirius Akademi bünyesinde A1'den C1 FSP tıp Almancasına kadar anadili Almanca
 #### 360° Relokasyon Desteği
 
 Sirius Home ile adaylarımızın Almanya'daki konaklama, resmi daire kaydı (Anmeldung) ve sosyal uyumunu garanti altına alırız.
-
----
-
-### Essen Genel Merkezimiz
-
-Almanya Essen genel merkezimiz ve Türkiye şubelerimiz ile adaylarımıza hem kendi ülkelerinde hem de Almanya'ya iniş anında kesintisiz rehberlik sağlıyoruz.

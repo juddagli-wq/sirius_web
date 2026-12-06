@@ -389,6 +389,10 @@ def build_page(name):
             h.append("</div></div></section>")
             parts.append("".join(h)); continue
         alt = len(parts) % 2 == 1
+        # ekip bölümü: "Essen Genel Merkezimiz" bölümünden önce
+        ep = os.path.join(HERE, "_ekip_" + name + ".html")
+        if os.path.exists(ep) and any("Essen Genel Merkezimiz" in l for l in ls):
+            parts.append(open(ep, encoding="utf-8").read())
         h = [f'<section class="nx-section{" nx-alt" if alt else ""}"><div class="nx-wrap">']
         if tag or h2:
             h.append('<div class="nx-head">' + (f'<div class="nx-tag">{esc(tag)}</div>' if tag else "") + (f'<h2 class="nx-h2">{split_title(h2)}</h2>' if h2 else ""))
