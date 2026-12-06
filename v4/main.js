@@ -1,3 +1,14 @@
+
+/* Çok dilli kısa metinler: çerez bandı, bildirimler, form başlıkları (06.12) */
+const SIRIUS_UI = {
+    tr: { ck_title: "Çerez Tercihleri (DSGVO & TTDSG)", ck_text: 'Web sitemizin çalışmasını sağlamak, içerikleri kişiselleştirmek ve ziyaretleri analiz etmek için çerezler kullanıyoruz. Ayrıntılar için <a href="datenschutz.html">Gizlilik Politikası</a> ve <a href="impressum.html">Künye</a> sayfalarımıza bakabilirsiniz.', ck_ess: "Sadece zorunlu", ck_all: "Tümünü kabul et", ck_saved: "Çerez tercihleriniz kaydedildi.", ck_essok: "Sadece zorunlu çerezler etkinleştirildi.", ok: n => `Teşekkürler ${n}! Başvurunuz başarıyla iletildi.`, err: "Gönderim sırasında bir hata oluştu. Lütfen daha sonra tekrar deneyin.", lang: "Dil değiştirildi: Türkçe", t_emp: "İşveren Danışmanlık ve İnsan Kaynağı Talebi", t_cand: "Almanya Kariyer ve Dil Kursu Başvurusu" },
+    de: { ck_title: "Cookie-Einstellungen (DSGVO & TTDSG)", ck_text: 'Wir verwenden Cookies, um die Funktion unserer Website zu gewährleisten, Inhalte zu personalisieren und die Zugriffe zu analysieren. Weitere Informationen finden Sie in unserer <a href="datenschutz.html">Datenschutzerklärung</a> und unserem <a href="impressum.html">Impressum</a>.', ck_ess: "Nur essenzielle", ck_all: "Alle akzeptieren", ck_saved: "Cookie-Einstellungen gespeichert.", ck_essok: "Nur essenzielle Cookies aktiviert.", ok: n => `Vielen Dank, ${n}! Ihre Anfrage wurde erfolgreich gesendet.`, err: "Beim Senden ist ein Fehler aufgetreten. Bitte versuchen Sie es später erneut.", lang: "Sprache gewechselt: Deutsch", t_emp: "Arbeitgeber-Anfrage & Personalbedarf", t_cand: "Bewerbung für Karriere in Deutschland" },
+    en: { ck_title: "Cookie Settings (GDPR & TTDSG)", ck_text: 'We use cookies to ensure our website works, personalise content and analyse traffic. For more information, see our <a href="datenschutz.html">Privacy Policy</a> and <a href="legal-notice.html">Legal Notice</a>.', ck_ess: "Essential only", ck_all: "Accept all", ck_saved: "Cookie settings saved.", ck_essok: "Only essential cookies enabled.", ok: n => `Thank you, ${n}! Your application has been sent successfully.`, err: "An error occurred while sending. Please try again later.", lang: "Language changed: English", t_emp: "Employer Consultation & Staff Request", t_cand: "Germany Career Application" },
+    fr: { ck_title: "Paramètres des cookies (RGPD & TTDSG)", ck_text: 'Nous utilisons des cookies pour assurer le fonctionnement de notre site, personnaliser les contenus et analyser la fréquentation. Plus d’informations dans notre <a href="datenschutz.html">politique de confidentialité</a> et nos <a href="legal-notice.html">mentions légales</a>.', ck_ess: "Essentiels uniquement", ck_all: "Tout accepter", ck_saved: "Paramètres des cookies enregistrés.", ck_essok: "Seuls les cookies essentiels sont activés.", ok: n => `Merci, ${n} ! Votre candidature a bien été envoyée.`, err: "Une erreur est survenue lors de l’envoi. Veuillez réessayer plus tard.", lang: "Langue changée : Français", t_emp: "Demande employeur & besoin en personnel", t_cand: "Candidature pour une carrière en Allemagne" },
+    ar: { ck_title: "إعدادات ملفات تعريف الارتباط (DSGVO & TTDSG)", ck_text: 'نستخدم ملفات تعريف الارتباط لضمان عمل موقعنا وتخصيص المحتوى وتحليل الزيارات. لمزيد من المعلومات راجع <a href="datenschutz.html">سياسة الخصوصية</a> و<a href="legal-notice.html">البيانات القانونية</a>.', ck_ess: "الضرورية فقط", ck_all: "قبول الكل", ck_saved: "تم حفظ إعدادات ملفات تعريف الارتباط.", ck_essok: "تم تفعيل ملفات تعريف الارتباط الضرورية فقط.", ok: n => `شكرًا ${n}! تم إرسال طلبك بنجاح.`, err: "حدث خطأ أثناء الإرسال. يرجى المحاولة لاحقًا.", lang: "تم تغيير اللغة: العربية", t_emp: "طلب صاحب العمل والاحتياج من الموظفين", t_cand: "طلب للعمل والمسيرة المهنية في ألمانيا" },
+    fa: { ck_title: "تنظیمات کوکی (DSGVO & TTDSG)", ck_text: 'ما برای کارکرد درست وب‌سایت، شخصی‌سازی محتوا و تحلیل بازدیدها از کوکی استفاده می‌کنیم. برای اطلاعات بیشتر <a href="datenschutz.html">سیاست حریم خصوصی</a> و <a href="legal-notice.html">اطلاعات حقوقی</a> را ببینید.', ck_ess: "فقط ضروری", ck_all: "پذیرش همه", ck_saved: "تنظیمات کوکی ذخیره شد.", ck_essok: "فقط کوکی‌های ضروری فعال شدند.", ok: n => `سپاس ${n}! درخواست شما با موفقیت ارسال شد.`, err: "هنگام ارسال خطایی رخ داد. لطفاً بعداً دوباره تلاش کنید.", lang: "زبان تغییر کرد: فارسی", t_emp: "درخواست کارفرما و نیاز به نیرو", t_cand: "درخواست برای کار و آینده شغلی در آلمان" }
+};
+function siriusUI(k) { const L = localStorage.getItem('sirius_lang') || 'tr'; return (SIRIUS_UI[L] || SIRIUS_UI.tr)[k]; }
 /* ==========================================
    SIRIUS GLOBAL - MULTI-LANGUAGE (TR / DE / EN) & INTERACTIVE APPLICATION LOGIC
    TalentOrange Dual-Perspective, Mega Menu, I18n Engine & DSGVO Cookie Banner
@@ -1128,7 +1139,7 @@ function switchLanguage(lang, notify = true) {
             de: `Sprache gewechselt: Deutsch`,
             en: `Language changed: English`
         };
-        showToast(toastMessages[lang] || `Language: ${lang.toUpperCase()}`);
+        showToast((SIRIUS_UI[lang] || {}).lang || toastMessages[lang] || `Language: ${lang.toUpperCase()}`);
     }
 }
 
@@ -1156,17 +1167,17 @@ function showCookieBanner(force = false) {
         banner.id = 'sirius-cookie-banner';
         banner.className = 'cookie-banner-overlay';
         banner.setAttribute('role', 'dialog');
-        banner.setAttribute('aria-label', 'Cookie-Einstellungen / Çerez Tercihleri');
+        banner.setAttribute('aria-label', siriusUI('ck_title'));
         
         banner.innerHTML = `
             <div class="container cookie-banner-inner">
                 <div class="cookie-text">
-                    <strong><i class="fa-solid fa-cookie-bite" style="color: var(--brand-orange);" aria-hidden="true"></i> Cookie-Einstellungen / Çerez Politikası (DSGVO & TTDSG)</strong><br>
-                    Wir verwenden Cookies, um die Funktion unserer Website zu gewährleisten, Inhalte zu personalisieren und die Zugriffe zu analysieren. Weitere Informationen finden Sie in unserer <a href="datenschutz.html">Datenschutzerklärung</a> und unserem <a href="impressum.html">Impressum</a>.
+                    <strong><i class="fa-solid fa-cookie-bite" style="color: var(--brand-orange);" aria-hidden="true"></i> ${siriusUI('ck_title')}</strong><br>
+                    ${siriusUI('ck_text')}
                 </div>
                 <div class="cookie-actions">
-                    <button class="btn btn-outline" style="padding: 10px 18px; font-size: 0.88rem;" id="btn-cookie-essential" type="button">Nur essenzielle</button>
-                    <button class="btn btn-orange" style="padding: 10px 22px; font-size: 0.88rem;" id="btn-cookie-accept" type="button">Alle akzeptieren</button>
+                    <button class="btn btn-outline" style="padding: 10px 18px; font-size: 0.88rem;" id="btn-cookie-essential" type="button">${siriusUI('ck_ess')}</button>
+                    <button class="btn btn-orange" style="padding: 10px 22px; font-size: 0.88rem;" id="btn-cookie-accept" type="button">${siriusUI('ck_all')}</button>
                 </div>
             </div>
         `;
@@ -1176,13 +1187,13 @@ function showCookieBanner(force = false) {
         document.getElementById('btn-cookie-accept')?.addEventListener('click', () => {
             localStorage.setItem('sirius_cookie_consent', 'accepted_all');
             banner.remove();
-            showToast("Cookie-Einstellungen gespeichert / Çerez tercihleriniz kaydedildi.");
+            showToast(siriusUI('ck_saved'));
         });
 
         document.getElementById('btn-cookie-essential')?.addEventListener('click', () => {
             localStorage.setItem('sirius_cookie_consent', 'essential_only');
             banner.remove();
-            showToast("Nur essenzielle Cookies aktiviert.");
+            showToast(siriusUI('ck_essok'));
         });
     }
 }
@@ -1492,7 +1503,7 @@ function initModalControls() {
             .then(response => response.json())
             .then(data => {
                 closeModal();
-                showToast(`Teşekkürler ${name}! Başvurunuz başarıyla iletildi.`);
+                showToast(siriusUI('ok')(name));
                 appForm.reset();
                 if(fileNameDisplay) fileNameDisplay.textContent = '';
                 btn.innerHTML = oldText;
@@ -1500,7 +1511,7 @@ function initModalControls() {
             })
             .catch(error => {
                 console.error(error);
-                showToast("Gönderim sırasında bir hata oluştu. Lütfen daha sonra tekrar deneyin.");
+                showToast(siriusUI('err'));
                 btn.innerHTML = oldText;
                 btn.disabled = false;
             });
@@ -1514,9 +1525,7 @@ function openModal(type = 'candidate', role = '') {
     const roleSelect = document.getElementById('form-profession');
 
     if (modalTitle) {
-        modalTitle.textContent = type === 'employer' 
-            ? (currentLang === 'de' ? "Arbeitgeber-Anfrage & Personalbedarf" : (currentLang === 'en' ? "Employer Consultation & Staff Request" : "İşveren Danışmanlık ve İnsan Kaynağı Talebi"))
-            : (currentLang === 'de' ? "Bewerbung für Karriere in Deutschland" : (currentLang === 'en' ? "Germany Healthcare Career Application" : "Almanya Kariyer ve Dil Kursu Başvurusu"));
+        modalTitle.textContent = siriusUI(type === 'employer' ? 't_emp' : 't_cand');
     }
 
     if (roleSelect && role && [...roleSelect.options].some(o => o.value === role)) {

@@ -433,7 +433,7 @@
         if (SAYFA_LANGS[lang] && !(window.SIRIUS_SAYFA || {})[lang] && !loading[lang]) {
             loading[lang] = 1;
             var sc = document.createElement("script");
-            sc.src = "i18n-sayfa-" + lang + ".js?v=v67";
+            sc.src = "i18n-sayfa-" + lang + ".js?v=v68";
             sc.onload = function () { if ((localStorage.getItem("sirius_lang") || "tr") === lang) apply(lang); };
             document.head.appendChild(sc);
         }
@@ -452,7 +452,8 @@
         });
         document.querySelectorAll("[placeholder]").forEach(function (i) {
             if (!i.__phTr) return;
-            i.setAttribute("placeholder", lang === "de" ? (PH[i.__phTr] || i.__phTr) : (lang === "tr" ? i.__phTr : (PH_EN[i.__phTr] || i.__phTr)));
+            var x = i.__phTr, dd = LANGS[lang], ss = (window.SIRIUS_SAYFA || {})[lang];
+            i.setAttribute("placeholder", lang === "tr" ? x : ((lang === "de" && PH[x]) || (lang === "en" && PH_EN[x]) || (dd && dd[x]) || (ss && ss[x]) || x));
         });
     }
 

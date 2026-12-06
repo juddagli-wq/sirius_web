@@ -26,7 +26,7 @@
         triggerBtn.setAttribute('aria-label', 'Yapay Zeka Canlı Asistanı Aç');
         triggerBtn.innerHTML = `
             <i class="fa-solid fa-robot"></i>
-            <span class="sirius-ai-badge">AI ASİSTAN</span>
+            <span class="sirius-ai-badge">${({tr:"AI ASİSTAN",de:"KI-ASSISTENT",en:"AI ASSISTANT",fr:"ASSISTANT IA",ar:"المساعد الذكي",fa:"دستیار هوشمند"})[localStorage.getItem("sirius_lang")||"tr"]||"AI ASİSTAN"}</span>
         `;
 
         // Chat Window HTML
