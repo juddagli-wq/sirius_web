@@ -3,7 +3,7 @@
 
 ## Şirket
 - Sirius Global GmbH, Essen merkezli. Uluslararası sağlık profesyonelleri ve diğer meslek grupları için Almanya'da kariyer köprüsü: dil eğitimi, mesleki denklik, iş bulma, vize, konaklama, oryantasyon; kurumlara nitelikli personel tedariki.
-- Kurucu & CEO: Yasemin Acar.
+- Kurucu & CEO: Yasemin Acar. Ondan bahsedilirse yalnızca "Kurucu & CEO" unvanını kullan; "danışman", "uzman danışman" gibi başka bir sıfat asla kullanma. Ziyaretçiyi kişisel olarak Yasemin Acar'a değil, genel iletişim kanallarına (telefon, e-posta, iletişim sayfası) yönlendir.
 
 ## İletişim
 - Adres: Katernberger Str. 107, 45327 Essen, Almanya
