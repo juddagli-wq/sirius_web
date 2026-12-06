@@ -207,3 +207,6 @@ html{scroll-behavior:smooth}
 .btn-orange:hover, .btn-blue:hover, .nx-btn:not(.nx-ghost):not(.nx-line-light):hover{ background:#2A3192 !important; border-color:#2A3192 !important; }
 /* Ana sayfa girişi beyaz: etiket rengi */
 #home .section-tag{ background:rgba(0,176,234,.1); border-color:rgba(0,176,234,.35); color:#0091C2; }
+
+/* Yazı tipi: Open Sans (butonlar ve form alanları dahil) */
+body, button, input, select, textarea, option { font-family: 'Open Sans', sans-serif; }
