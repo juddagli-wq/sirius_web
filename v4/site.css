@@ -435,3 +435,5 @@ a.ws-card:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(26,31,113
 .marquee-strip{background:var(--bg-alt) !important;color:#1A1F71 !important;padding:12px 0 !important;border-bottom:1px solid var(--border-color)}
 .marquee-group li{font-weight:600 !important;font-size:1rem !important}
 .marquee-group li::after{background:#00B0EA !important;opacity:.6 !important;width:6px !important;height:6px !important}
+
+.wm-lead{max-width:720px;margin:12px auto 0;font-size:1.05rem;line-height:1.7;color:#475569;text-align:center}
