@@ -382,7 +382,9 @@ def build_page(name):
             rem = [(k, v) for k, v in others if k != "stats"]
             if rem: h.append(blocks_html(rem, name))
             h.append("</div>")
-            if img: h.append(f'<div><img class="nx-hero-img" src="{img}" alt="{esc(h2 or title)}"></div>')
+            if img and img.startswith("map:"):
+                h.append(f'<div><iframe class="nx-hero-img nx-hero-map" src="https://maps.google.com/maps?q={img[4:]}&z=15&output=embed" title="Sirius Global Essen – Google Haritalar" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>')
+            elif img: h.append(f'<div><img class="nx-hero-img" src="{img}" alt="{esc(h2 or title)}"></div>')
             h.append("</div></div></section>")
             parts.append("".join(h)); continue
         alt = len(parts) % 2 == 1
