@@ -16,7 +16,7 @@ for p in sorted(glob.glob(os.path.join(HERE, "*.html"))):
     m = re.search(r"(<main\b[^>]*>)(.*?)</main>", s, re.S)
     after = s[m.end():]
     extra = "".join(x for x in re.findall(r"<script\b.*?</script>", after, re.S)
-                    if not re.search(r"main\.js|chatbot\.js|i18n-ortak\.js|fbq|gtag|cookie", x))
+                    if not re.search(r"main\.js|chatbot\.js|i18n-ortak\.js|fbq|gtag|cookie|sirius_lang", x))
     page = HEAD.replace("{{TITLE}}", t).replace("{{DESC}}", d) + m.group(0) + REST.replace("</body>", extra + "\n</body>")
     if n != "index": page = MARQ.sub("", page)
     open(p, "w", encoding="utf-8").write(page); print("kabuk:", n)

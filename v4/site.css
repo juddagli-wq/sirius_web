@@ -272,3 +272,34 @@ body, button, input, select, textarea, option { font-family: 'Open Sans', sans-s
 .site-footer .footer-links a:hover{color:#00B0EA}
 .site-footer .footer-title{color:#1A1F71 !important}
 .site-footer .footer-bottom{border-top-color:rgba(26,31,113,.12);color:#475569}
+
+/* Ana sayfa minimal bölümler (06.12) */
+.ms-sec{padding:72px 0;background:#fff}
+.ms-sec.ms-alt{background:var(--bg-light)}
+.ms-head{text-align:center;max-width:720px;margin:0 auto 36px}
+.ms-tag{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.08em;color:#0091C2;background:rgba(0,176,234,.1);border:1px solid rgba(0,176,234,.35);border-radius:999px;padding:5px 12px;margin-bottom:12px}
+.ms-h2{font-size:2.1rem;font-weight:800;color:#1A1F71;margin:0}
+.ms-h2 span{color:#00B0EA}
+.ms-lead{color:#475569;margin:12px 0 0;line-height:1.7}
+.ms-grid{display:grid;gap:20px}
+.ms-grid-4{grid-template-columns:repeat(4,1fr)}
+.ms-grid-3{grid-template-columns:repeat(3,1fr)}
+.ms-grid-2{grid-template-columns:1fr 1fr;gap:28px}
+.ms-card{background:#fff;border:1px solid var(--border-color);border-radius:18px;padding:24px}
+.ms-card i{font-size:1.3rem;color:#00B0EA;margin-bottom:12px}
+.ms-card h3{font-size:1.05rem;color:#1A1F71;margin:0 0 6px}
+.ms-card p{font-size:.92rem;color:#475569;line-height:1.6;margin:0}
+.ms-svc{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--border-color);border-radius:16px;padding:18px 20px;text-decoration:none;transition:border-color .2s,transform .2s}
+.ms-svc:hover{border-color:#00B0EA;transform:translateY(-2px)}
+.ms-svc i{font-size:1.2rem;color:#00B0EA;margin-top:3px;width:22px;text-align:center}
+.ms-svc strong{display:block;color:#1A1F71;font-size:1rem;margin-bottom:4px}
+.ms-svc small{display:block;color:#475569;font-size:.88rem;line-height:1.55}
+.ms-split{background:var(--bg-light);border:1px solid var(--border-color);border-radius:20px;padding:32px;scroll-margin-top:90px}
+.ms-split h3{font-size:1.35rem;color:#1A1F71;margin:0 0 8px}
+.ms-split p{color:#475569;line-height:1.65;margin:0 0 18px}
+.ms-btn{display:inline-flex}
+.ms-chips{display:flex;flex-wrap:wrap;gap:8px}
+.ms-chips a{font-size:.86rem;font-weight:600;color:#1A1F71;background:#fff;border:1px solid var(--border-color);border-radius:999px;padding:7px 14px;text-decoration:none}
+.ms-chips a:hover{border-color:#00B0EA;color:#0091C2}
+@media(max-width:992px){.ms-grid-4{grid-template-columns:1fr 1fr}.ms-grid-3{grid-template-columns:1fr 1fr}.ms-grid-2{grid-template-columns:1fr}}
+@media(max-width:600px){.ms-grid-4,.ms-grid-3{grid-template-columns:1fr}.ms-h2{font-size:1.7rem}}
