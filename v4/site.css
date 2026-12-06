@@ -407,3 +407,17 @@ a.ws-card:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(26,31,113
 .hv-txt li{display:flex;gap:12px;align-items:center;font-weight:600;color:#1A1F71}
 .hv-txt li i{width:38px;height:38px;border-radius:12px;background:rgba(0,176,234,.1);color:#00B0EA;display:flex;align-items:center;justify-content:center;flex:none}
 @media(max-width:992px){.hv-sec{grid-template-columns:1fr;gap:28px}}
+
+/* Ana sayfa giriş görseli – akadre tarzı, Sirius renkleri (06.12) */
+.hb{background:#fff;border-bottom:1px solid var(--border-color);padding-bottom:56px}
+.hb-banner{position:relative;min-height:620px;display:flex;align-items:center;background:#1A1F71 url(img/hero-sirius.webp) center right/cover no-repeat}
+.hb-txt{max-width:600px;padding:80px 0 110px;color:#fff}
+.hb-tag{display:inline-block;font-size:.74rem;font-weight:800;letter-spacing:.08em;color:#fff;background:rgba(0,176,234,.25);border:1px solid rgba(127,216,246,.6);border-radius:999px;padding:6px 14px;margin-bottom:18px}
+.hb-txt h1{font-size:clamp(2.1rem,4.2vw,3.4rem);font-weight:900;line-height:1.12;color:#fff;margin:0 0 20px;text-shadow:0 2px 18px rgba(10,14,60,.35)}
+.hb-txt h1 span{color:#7FD8F6}
+.hb-txt p{font-size:1.12rem;line-height:1.7;color:rgba(255,255,255,.9);margin:0}
+.hb-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-56px;position:relative;z-index:2}
+.hb-stats>div{background:#fff !important;box-shadow:0 14px 34px rgba(26,31,113,.12)}
+@media(max-width:992px){.hb-banner{min-height:520px;background-position:70% center}.hb-txt{padding:60px 0 100px}.hb-stats{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.hb-banner::before{content:"";position:absolute;inset:0;background:rgba(16,26,96,.55)}.hb-banner .container{position:relative}.hb-stats{grid-template-columns:1fr}}
+[dir=rtl] .hb-banner{transform:scaleX(-1)}[dir=rtl] .hb-banner .container{transform:scaleX(-1)}
