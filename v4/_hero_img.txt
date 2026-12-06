@@ -14,7 +14,7 @@ konaklama	../assets/images/essen office/offiice_essen3.webp
 oryantasyon	../assets/images/fizyoterapist/ibrahim-fizyo-karsilama.webp
 resmi-daireler	img/resmi-daireler.webp
 sinava-yonlendirme	img/sinav.webp
-sirius-doktorluk	img/hekim.webp
+sirius-doktorluk	img/hekim-2.webp
 sirius-ergoterapi	../assets/images/ergoterapist.webp
 sirius-fizyoterapi	../assets/images/fizyoterapist/fizyoterapist.webp
 sirius-hemsirelik	../assets/images/bakim%20hemsiresi.webp
