@@ -210,3 +210,13 @@ html{scroll-behavior:smooth}
 
 /* Yazı tipi: Open Sans (butonlar ve form alanları dahil) */
 body, button, input, select, textarea, option { font-family: 'Open Sans', sans-serif; }
+
+/* Ofis galerisi (Hakkımızda) */
+.nx-gal{columns:3 280px;column-gap:16px}
+.nx-gal-item{display:block;margin:0 0 16px;break-inside:avoid;border-radius:16px;overflow:hidden;box-shadow:var(--nx-shadow);cursor:zoom-in}
+.nx-gal-item img{display:block;width:100%;height:auto;transition:transform .35s ease}
+.nx-gal-item:hover img{transform:scale(1.03)}
+.nx-lb{position:fixed;inset:0;z-index:3000;background:rgba(14,18,71,.92);display:flex;align-items:center;justify-content:center;padding:24px}
+.nx-lb[hidden]{display:none}
+.nx-lb img{max-width:100%;max-height:100%;border-radius:12px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.nx-lb-x{position:absolute;top:16px;right:20px;background:#fff;color:#1A1F71;border:0;border-radius:50%;width:44px;height:44px;font-size:1.6rem;line-height:1;cursor:pointer}

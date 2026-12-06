@@ -397,6 +397,10 @@ def build_page(name):
         h.append(f'<div class="nx-prose">{body}</div>' if prose else body)
         h.append("</div></section>")
         parts.append("".join(h))
+        # ofis galerisi: "Essen Genel Merkezimiz" bölümünün ardına
+        gp = os.path.join(HERE, "_galeri_" + name + ".html")
+        if os.path.exists(gp) and any("Essen Genel Merkezimiz" in l for l in ls):
+            parts.append(open(gp, encoding="utf-8").read())
     page = HEAD.replace("{{TITLE}}", esc(title)).replace("{{DESC}}", html.escape(desc_of(secs), quote=True)) + '<main id="main-content" role="main" class="nx">\n' + "\n".join(parts) + "\n</main>" + REST
     if name in LEGAL:
         page = page.replace('content="noindex, nofollow"> <!-- TASLAK', 'content="noindex, follow"> <!-- TASLAK')
