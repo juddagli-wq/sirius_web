@@ -18,7 +18,7 @@ if os.path.exists(os.path.join(HERE, "_hero_img.txt")):
         if "\t" in l:
             k, v = l.rstrip("\n").split("\t", 1); HERO_IMG[k] = v
 
-EMPLOYER_PAGES = {"sirius-talent", "isveren-doktor", "isveren-saglik-personeli", "isveren-ausbildung", "isveren-tir-teknik"}
+EMPLOYER_PAGES = {"sirius-talent", "isveren-doktor", "isveren-saglik-personeli", "isveren-ausbildung", "isveren-tir-teknik", "sanayi"}
 LEGAL = {"agb", "datenschutz", "impressum", "legal-notice"}
 
 ICONS = [
