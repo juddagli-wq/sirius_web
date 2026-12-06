@@ -193,14 +193,8 @@ html{scroll-behavior:smooth}
 }
 @media (max-width:992px){ .header-nav{display:none} }
 
-/* Alt sayfa girişleri: ana sayfadaki koyu lacivert giriş gibi */
-.nx-hero{background:linear-gradient(135deg,#1A1F71 0%,#0E1247 100%) !important;color:#fff;border-bottom:0}
-.nx-hero .nx-h1,.nx-hero h1{color:#fff}
-.nx-hero .nx-h1 span{color:var(--nx-blue)}
-.nx-hero p,.nx-hero .nx-lead{color:rgba(255,255,255,.85)}
-.nx-hero .nx-tag{background:rgba(0,176,234,.12);border-color:rgba(0,176,234,.45);color:#7FD8F6}
-.nx-hero .nx-btn.nx-ghost{color:#fff;border-color:rgba(255,255,255,.6);background:transparent}
-.nx-hero-img{box-shadow:0 24px 48px rgba(0,0,0,.35)}
+/* Alt sayfa girişleri beyaz (kullanıcı 06.12) */
+.nx-hero .nx-tag{background:rgba(0,176,234,.1);border-color:rgba(0,176,234,.35);color:#0091C2}
 
 /* Butonlar koyu mavi (kullanıcı 06.12) */
 .btn-orange, .btn-blue, .nx-btn:not(.nx-ghost):not(.nx-line-light){ background:#1A1F71 !important; color:#fff !important; border-color:#1A1F71 !important; box-shadow:0 10px 24px rgba(26,31,113,.22) !important; }
