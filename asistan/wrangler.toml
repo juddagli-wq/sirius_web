@@ -1,0 +1,10 @@
+name = "sirius-asistan"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+# IP başına dakikada en fazla 15 soru
+[[ratelimits]]
+name = "RL"
+namespace_id = "1001"
+simple = { limit = 15, period = 60 }

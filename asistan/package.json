@@ -1,0 +1,16 @@
+{
+  "name": "sirius-asistan",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "bilgi": "python3 bilgi_uret.py",
+    "dev": "wrangler dev --port 8787",
+    "deploy": "python3 bilgi_uret.py && wrangler deploy"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.171.0"
+  }
+}
