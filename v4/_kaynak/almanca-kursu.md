@@ -112,8 +112,6 @@ Mesleğinize ve hedef seviyenize göre planlanır. Grup büyüklüğü ve içeri
 
 Fiyat talep üzerine
 
-[Buton: Fiyat Teklifi İste]
-
 TIR Sürücüleri İçin · Sprachkurs
 
 #### IHK Kod 95 Sınavına Yönelik Mesleki Almanca
@@ -126,8 +124,6 @@ Dil kursu: IHK Kod 95 sınavında ve işte karşılaşacağınız Almanca termin
 - İşte her gün kullanılan Almanca: yükleme, teslimat, depo ve müşteri iletişimi
 
 Fiyat talep üzerine
-
-[Buton: Fiyat Teklifi İste]
 
 **Ödeme seçenekleri:** Kurs ücretini peşin öderseniz %10 indirim uygulanır. İki taksitte ödemede indirim uygulanmaz. A1–B2 kurları ve mesleki Almanca kursu 10 hafta sürer.
 
