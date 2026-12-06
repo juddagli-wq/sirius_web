@@ -2,8 +2,6 @@
 
 Dosya: `hakkimizda.html`
 
-*SİRİUS GLOBAL DEUTSCHLAND*
-
 ## Uluslararası Yetenek ve Sağlık Köprüsü
 
 Sirius Global, Almanya iş piyasasında var olan nitelikli insan kaynağı ihtiyacını uluslararası nitelikli uzmanlarla karşılayan ve onları buluşturan güvenilir bir uluslararası köprü olarak faaliyet göstermektedir.
