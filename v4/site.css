@@ -430,3 +430,8 @@ a.ws-card:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(26,31,113
 .hb-txt h1::after{content:"";display:block;width:64px;height:4px;border-radius:4px;background:#00B0EA;margin-top:22px}
 .hb-txt p{color:#334155;font-size:1.15rem;max-width:520px}
 @media(max-width:600px){.hb-banner{background:linear-gradient(rgba(255,255,255,.86),rgba(255,255,255,.86)),url(img/hero-sirius-3.webp) 75% center/cover no-repeat !important}.hb-banner::before{display:none}}
+
+/* Kayan yazı: çok açık Sirius mavisi (06.12) */
+.marquee-strip{background:#E8F8FE !important;color:#1A1F71 !important;padding:12px 0 !important;border-bottom:1px solid #D3F0FB}
+.marquee-group li{font-weight:600 !important;font-size:1rem !important}
+.marquee-group li::after{background:#00B0EA !important;opacity:.6 !important;width:6px !important;height:6px !important}
