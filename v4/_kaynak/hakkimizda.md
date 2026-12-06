@@ -50,12 +50,6 @@ info@siriusglobal.de
 
 Pazartesi - Cumartesi: 08:00 - 16:00
 
-### Türkiye Ofisi
-
-İstanbul Danışmanlık ve Dil Eğitimi Şubesi
-
-turkey@siriusglobal.de
-
 ### Bize Mesaj Gönderin
 
 Sorularınız veya danışmanlık talepleriniz için aşağıdaki formu doldurun.
