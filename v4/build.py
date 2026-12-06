@@ -389,6 +389,11 @@ def build_page(name):
             h.append("</div></div></section>")
             parts.append("".join(h)); continue
         alt = len(parts) % 2 == 1
+        # ek bölüm (_ek_<sayfa>.html): belirtilen başlıklı bölümden önce
+        EK_BEFORE = {"sirius-doktorluk": "Süreç Nasıl İşliyor?"}
+        xp = os.path.join(HERE, "_ek_" + name + ".html")
+        if os.path.exists(xp) and name in EK_BEFORE and any(EK_BEFORE[name] in l for l in ls):
+            parts.append(open(xp, encoding="utf-8").read())
         # ekip bölümü: "Essen Genel Merkezimiz" bölümünden önce
         ep = os.path.join(HERE, "_ekip_" + name + ".html")
         if os.path.exists(ep) and any("Essen Genel Merkezimiz" in l for l in ls):

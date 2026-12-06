@@ -488,3 +488,9 @@ a.ws-card:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(26,31,113
   .hp-has.open>a i{transform:rotate(180deg)}
 }
 #contact-modal .modal-container{max-height:92vh;overflow-y:auto}
+
+/* Hekim sayfası: diş hekimleri kutusu (06.12) */
+.dh-box{display:grid;grid-template-columns:320px 1fr;gap:40px;align-items:center;max-width:960px;margin:0 auto;background:#fff;border:1px solid var(--border-color);border-radius:24px;padding:28px}
+.dh-box img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:18px}
+.dh-box .nx-h2{text-align:left;margin:0 0 12px}.dh-box .nx-lead{text-align:left;margin:0}
+@media(max-width:768px){.dh-box{grid-template-columns:1fr;gap:20px}.dh-box img{max-width:320px}}
