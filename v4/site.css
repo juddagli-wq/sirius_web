@@ -260,3 +260,6 @@ body, button, input, select, textarea, option { font-family: 'Open Sans', sans-s
 .tm-gal{columns:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .tm-gal .nx-gal-item{margin:0;aspect-ratio:4/3.4}
 .tm-gal .nx-gal-item img{height:100%;object-fit:cover}
+/* Harita üzerinde ülke adları */
+.wm-svg .labels text{font-family:'Open Sans',sans-serif;font-size:8.5px;font-weight:700;fill:#1A1F71;paint-order:stroke;stroke:#fff;stroke-width:2.6px;stroke-linejoin:round;pointer-events:none}
+.wm-svg .labels .lead{stroke:#1A1F71;stroke-width:.6;opacity:.6}
