@@ -8,7 +8,10 @@ Dosya: `iletisim.html`
 
 Katernberger Str. 107, 45327 Essen, Almanya
 
+Pazartesi - Cumartesi: 08:00 - 16:00
+
 [+49 2013 2076856](tel:+4920132076856)
 
 [info@siriusglobal.de](mailto:info@siriusglobal.de)
 
+[Google Maps'te Aç / Haritada Yol Tarifi Al](https://maps.google.com/?q=Katernberger+Str.+107,+45327+Essen,+Germany)

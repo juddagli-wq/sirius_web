@@ -37,39 +37,3 @@ Sirius Home ile adaylarımızın Almanya'daki konaklama, resmi daire kaydı (Anm
 ### Essen Genel Merkezimiz
 
 Almanya Essen genel merkezimiz ve Türkiye şubelerimiz ile adaylarımıza hem kendi ülkelerinde hem de Almanya'ya iniş anında kesintisiz rehberlik sağlıyoruz.
-
----
-
-### Almanya Genel Merkez (Essen)
-
-Katernberger Straße 107, 45327 Essen, Almanya
-
-+49 2043 6023427
-
-info@siriusglobal.de
-
-Pazartesi - Cumartesi: 08:00 - 16:00
-
-### Bize Mesaj Gönderin
-
-Sorularınız veya danışmanlık talepleriniz için aşağıdaki formu doldurun.
-
-Adınız Soyadınız \*
-
-E-posta Adresiniz \*
-
-Telefon Numaranız \*
-
-Konu \*
-
-Almanya Kariyer ve Dil Kursu
-İşveren / Kurum İş Birliği
-Genel Bilgi Talebi
-
-Mesajınız \*
-
-[Buton: Mesajı Gönder]
-
----
-
-[Google Maps'te Aç / Haritada Yol Tarifi Al](https://maps.google.com/?q=Katernberger+Str.+107,+45327+Essen,+Germany)
