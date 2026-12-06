@@ -57,4 +57,3 @@ Onboarding hizmetlerini istihdamını yaptığımız adaylara ücretsiz sunuyoru
 [Buton: Bilgi Al]
 [İletişim](iletisim.html)
 
-[Buton: Hemen Başvur]

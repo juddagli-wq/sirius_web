@@ -34,8 +34,6 @@ Sirius Global danışmanları, mesleki deneyiminize ve kariyer hedeflerinize en 
 
 Bunun için tek yapmanız gereken başvurunuzu tamamlamak. Size uygun eyaleti, dil şartlarını ve işvereni birlikte belirliyoruz.
 
-[Buton: Başvurunuzu Tamamlayın]
-
 ---
 
 ### Almanya’da Size Uygun Eyaleti ve İşvereni Bulun

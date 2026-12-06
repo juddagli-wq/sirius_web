@@ -12,4 +12,3 @@ Katernberger Str. 107, 45327 Essen, Almanya
 
 [info@siriusglobal.de](mailto:info@siriusglobal.de)
 
-[Buton: Başvuru Yap]

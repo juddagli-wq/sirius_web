@@ -39,4 +39,3 @@ Sizi mesleğinize ve beklentilerinize uygun işverenlerle buluşturuyor, görü�
 [Buton: Bilgi Al]
 [İletişim](iletisim.html)
 
-[Buton: Hemen Başvur]

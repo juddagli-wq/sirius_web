@@ -50,4 +50,3 @@ Denklik başvurusu için gereken iş sözleşmesini veya iş teklifini (Arbeitsp
 
 Gerekli olduğunda, sizin onayınızla ve sizin adınıza Alman işverenlere iş başvurusu yapıyoruz.
 
-[Buton: Denklik Ön Başvurusu Yap]

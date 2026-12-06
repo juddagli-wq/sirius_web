@@ -8,4 +8,3 @@ Dosya: `resmi-daireler.html`
 
 İkametgah kaydı (Anmeldung), vergi numarası, banka hesabı ve sağlık sigortası gibi tüm resmi daire işlemlerinizde yanınızdayız.
 
-[Buton: Hemen Başvur]

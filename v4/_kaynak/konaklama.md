@@ -45,4 +45,3 @@ Konaklama hizmetini istihdam ettiğimiz adaylar için ücretsiz sunuyoruz. Bu hi
 [Buton: Bilgi Al]
 [İletişim](iletisim.html)
 
-[Buton: Hemen Başvur]

@@ -41,4 +41,3 @@ SCHENGEN VE DİĞER VİZELER
 
 [Buton: Bilgi Al]
 
-[Buton: Hemen Başvur]

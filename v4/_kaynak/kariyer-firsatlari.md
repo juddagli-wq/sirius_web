@@ -20,8 +20,6 @@ Dolgun Maaş (TV-Ärzte)
 FSP Destekli
 Konaklama Desteği
 
-[Buton: Hızlı Başvur]
-
 HEMŞİRELİK
 
 ### Akut & Yoğun Bakım Hemşiresi
@@ -31,8 +29,6 @@ Frankfurt & Münih Klinikleri, Almanya
 Süresiz İş Sözleşmesi
 B2 Almanca Yeterliliği
 Sirius Home Desteği
-
-[Buton: Hızlı Başvur]
 
 TEKNİK / MTR
 
@@ -44,8 +40,6 @@ Hızlı Denklik Süreci
 Nöbet Mesai Bonusu
 Vize Danışmanlığı
 
-[Buton: Hızlı Başvur]
-
 AMELİYATHANE
 
 ### OTA / ATA Teknikeri
@@ -54,8 +48,6 @@ Stuttgart Klinikleri, Almanya
 
 Tam Zamanlı (Vollzeit)
 Denklik Garantili
-
-[Buton: Hızlı Başvur]
 
 FİZYOTERAPİ
 
@@ -66,8 +58,6 @@ Essen & Rehabilitasyon Merkezleri
 Erken Başlangıç Bonusları
 Eğitim Desteği
 
-[Buton: Hızlı Başvur]
-
 MÜHENDİSLİK / IT
 
 ### Kıdemli Yazılım Geliştirici
@@ -77,4 +67,3 @@ Münih & Dortmund, Almanya
 AB Mavi Kart (Blue Card)
 İngilizce / B1 Almanca
 
-[Buton: Hızlı Başvur]

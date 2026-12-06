@@ -8,4 +8,3 @@ Dosya: `denklik-tamamlama.html`
 
 Kısmi denklik aldığınız durumlarda, eksik görülen teorik ve pratik eğitimlerinizi tamamlamanız için gereken tüm adımları planlıyoruz.
 
-[Buton: Hemen Başvur]

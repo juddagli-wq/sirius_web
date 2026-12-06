@@ -32,8 +32,6 @@ Kişisel danışmanınız; dil okulu ve FSP kursu ayarlamadan istihdama, konakla
 
 Size düşen tek şey başvurunuzu yapmak. Gerisini birlikte planlayalım.
 
-[Buton: Başvurunuzu Yapın]
-
 ---
 
 ### Doğru Eyalet, Doğru Başlangıç

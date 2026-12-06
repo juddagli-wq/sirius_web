@@ -96,7 +96,7 @@ src="https://www.facebook.com/tr?id=1803571027304733&ev=PageView&noscript=1"
                 <a href="index.html#sprachkurse">Dil Kursları</a>
                 <a href="index.html#ueber-uns">Hakkımızda</a>
                 <a href="index.html#kontakt">İletişim</a>
-                <a href="index.html#basvur" class="btn btn-orange hp-cta">Başvur</a>
+                <button type="button" class="btn btn-orange hp-cta" onclick="openModal('candidate')">Başvur</button>
             </nav>
         </div>
     </header>
@@ -133,17 +133,12 @@ src="https://www.facebook.com/tr?id=1803571027304733&ev=PageView&noscript=1"
     <main id="main-content" role="main" class="nx">
 <section class="nx-hero"><div class="nx-wrap"><div class="nx-hero-grid"><div><div class="nx-tag">GÜNCEL İLANLAR &amp; POZİSYONLAR</div><h1 class="nx-h1">Almanya Kariyer Fırsatları</h1><p>Almanya'nın Essen, Frankfurt, Münih ve Hamburg şehirlerindeki seçkin hastane ve kurumlar için aktif başvuruya açık ilanlarımız.</p></div><div><img class="nx-hero-img" src="img/kariyer.webp" alt="Almanya Kariyer Fırsatları"></div></div></div></section>
 <section class="nx-section nx-alt"><div class="nx-wrap"><p class="nx-lead">SAĞLIK &amp; TIP</p></div></section>
-<section class="nx-section"><div class="nx-wrap"><div class="nx-head"><h2 class="nx-h2">Klinik Doktoru / <span>Uzman Hekim</span></h2><p class="nx-lead">Essen &amp; NRW Hastaneleri, Almanya</p><p class="nx-lead">Dolgun Maaş (TV-Ärzte)</p><p class="nx-lead">FSP Destekli</p><p class="nx-lead">Konaklama Desteği</p></div><div class="nx-actions nx-center"><button class="nx-btn" type="button" onclick="openModal('candidate', 'Hızlı Başvur')">Hızlı Başvur</button></div>
-<p class="nx-lead">HEMŞİRELİK</p></div></section>
-<section class="nx-section nx-alt"><div class="nx-wrap"><div class="nx-head"><h2 class="nx-h2">Akut &amp; Yoğun <span>Bakım Hemşiresi</span></h2><p class="nx-lead">Frankfurt &amp; Münih Klinikleri, Almanya</p><p class="nx-lead">Süresiz İş Sözleşmesi</p><p class="nx-lead">B2 Almanca Yeterliliği</p><p class="nx-lead">Sirius Home Desteği</p></div><div class="nx-actions nx-center"><button class="nx-btn" type="button" onclick="openModal('candidate', 'Hızlı Başvur')">Hızlı Başvur</button></div>
-<p class="nx-lead">TEKNİK / MTR</p></div></section>
-<section class="nx-section"><div class="nx-wrap"><div class="nx-head"><h2 class="nx-h2">Radyoloji &amp; <span>MTR Teknikeri</span></h2><p class="nx-lead">Hamburg &amp; NRW Eyaleti, Almanya</p><p class="nx-lead">Hızlı Denklik Süreci</p><p class="nx-lead">Nöbet Mesai Bonusu</p><p class="nx-lead">Vize Danışmanlığı</p></div><div class="nx-actions nx-center"><button class="nx-btn" type="button" onclick="openModal('candidate', 'Hızlı Başvur')">Hızlı Başvur</button></div>
-<p class="nx-lead">AMELİYATHANE</p></div></section>
-<section class="nx-section nx-alt"><div class="nx-wrap"><div class="nx-head"><h2 class="nx-h2">OTA / <span>ATA Teknikeri</span></h2><p class="nx-lead">Stuttgart Klinikleri, Almanya</p><p class="nx-lead">Tam Zamanlı (Vollzeit)</p><p class="nx-lead">Denklik Garantili</p></div><div class="nx-actions nx-center"><button class="nx-btn" type="button" onclick="openModal('candidate', 'Hızlı Başvur')">Hızlı Başvur</button></div>
-<p class="nx-lead">FİZYOTERAPİ</p></div></section>
-<section class="nx-section"><div class="nx-wrap"><div class="nx-head"><h2 class="nx-h2">Fizyoterapist &amp; Ergoterapist</h2><p class="nx-lead">Essen &amp; Rehabilitasyon Merkezleri</p><p class="nx-lead">Erken Başlangıç Bonusları</p><p class="nx-lead">Eğitim Desteği</p></div><div class="nx-actions nx-center"><button class="nx-btn" type="button" onclick="openModal('candidate', 'Hızlı Başvur')">Hızlı Başvur</button></div>
-<p class="nx-lead">MÜHENDİSLİK / IT</p></div></section>
-<section class="nx-section nx-alt"><div class="nx-wrap"><div class="nx-head"><h2 class="nx-h2">Kıdemli Yazılım Geliştirici</h2><p class="nx-lead">Münih &amp; Dortmund, Almanya</p><p class="nx-lead">AB Mavi Kart (Blue Card)</p><p class="nx-lead">İngilizce / B1 Almanca</p></div><div class="nx-actions nx-center"><button class="nx-btn" type="button" onclick="openModal('candidate', 'Hızlı Başvur')">Hızlı Başvur</button></div></div></section>
+<section class="nx-section"><div class="nx-wrap"><div class="nx-head"><h2 class="nx-h2">Klinik Doktoru / <span>Uzman Hekim</span></h2><p class="nx-lead">Essen &amp; NRW Hastaneleri, Almanya</p><p class="nx-lead">Dolgun Maaş (TV-Ärzte)</p><p class="nx-lead">FSP Destekli</p><p class="nx-lead">Konaklama Desteği</p><p class="nx-lead">HEMŞİRELİK</p></div></div></section>
+<section class="nx-section nx-alt"><div class="nx-wrap"><div class="nx-head"><h2 class="nx-h2">Akut &amp; Yoğun <span>Bakım Hemşiresi</span></h2><p class="nx-lead">Frankfurt &amp; Münih Klinikleri, Almanya</p><p class="nx-lead">Süresiz İş Sözleşmesi</p><p class="nx-lead">B2 Almanca Yeterliliği</p><p class="nx-lead">Sirius Home Desteği</p><p class="nx-lead">TEKNİK / MTR</p></div></div></section>
+<section class="nx-section"><div class="nx-wrap"><div class="nx-head"><h2 class="nx-h2">Radyoloji &amp; <span>MTR Teknikeri</span></h2><p class="nx-lead">Hamburg &amp; NRW Eyaleti, Almanya</p><p class="nx-lead">Hızlı Denklik Süreci</p><p class="nx-lead">Nöbet Mesai Bonusu</p><p class="nx-lead">Vize Danışmanlığı</p><p class="nx-lead">AMELİYATHANE</p></div></div></section>
+<section class="nx-section nx-alt"><div class="nx-wrap"><div class="nx-head"><h2 class="nx-h2">OTA / <span>ATA Teknikeri</span></h2><p class="nx-lead">Stuttgart Klinikleri, Almanya</p><p class="nx-lead">Tam Zamanlı (Vollzeit)</p><p class="nx-lead">Denklik Garantili</p><p class="nx-lead">FİZYOTERAPİ</p></div></div></section>
+<section class="nx-section"><div class="nx-wrap"><div class="nx-head"><h2 class="nx-h2">Fizyoterapist &amp; Ergoterapist</h2><p class="nx-lead">Essen &amp; Rehabilitasyon Merkezleri</p><p class="nx-lead">Erken Başlangıç Bonusları</p><p class="nx-lead">Eğitim Desteği</p><p class="nx-lead">MÜHENDİSLİK / IT</p></div></div></section>
+<section class="nx-section nx-alt"><div class="nx-wrap"><div class="nx-head"><h2 class="nx-h2">Kıdemli Yazılım Geliştirici</h2><p class="nx-lead">Münih &amp; Dortmund, Almanya</p><p class="nx-lead">AB Mavi Kart (Blue Card)</p><p class="nx-lead">İngilizce / B1 Almanca</p></div></div></section>
 </main></main>
 
     <!-- APPLICATION MODAL -->

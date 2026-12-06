@@ -10,7 +10,6 @@ Dosya: `sirius-medicare.html`
 
 Sağlık alanında uzmanlaşmış güvenilir partneriniz olarak; halihazırda sağlık sektöründe kariyere sahip olan veya kariyerine sağlık alanında yeni bir başlangıç yapmak isteyen tüm adaylar için nitelikli Almanya istihdam fırsatları sunuyoruz.
 
-[Buton: Başvuru Yapın]
 [Programları İnceleyin](#programlar)
 
 ---
@@ -49,31 +48,21 @@ Almanya Eyalet Sağlık Daireleri ve Hastaneler Birliği standartlarında branş
 
 Sirius Medicare Servisi tarafından geliştirilen Hemşirelik Mesleki Eğitim Programı (Ausbildung), kariyer yolculuğuna sağlık sektöründe devam etmek isteyen hemşire adaylarına yönelik Almanya standartlarında mesleki eğitim ve maaşlı staj fırsatıdır.
 
-[Buton: Hemşirelik Eğitimi Başvurusu]
-
 #### 2. Sirius Hemşire Yardımcılığı Eğitimi
 
 Sirius Medicare Servisi tarafından geliştirilen Hemşire Yardımcılığı Mesleki Eğitim Programı, sağlık sektöründe hızlı ve güvenli bir kariyer başlangıcı yapmak isteyen tüm adaylara yönelik nitelikli mesleki eğitim fırsatıdır.
-
-[Buton: Hemşire Yardımcılığı Başvurusu]
 
 #### 3. Sirius Hemşirelik (Diplomalı / Denklik)
 
 Hemşirelik, Almanya istihdam piyasasında nitelikli personel açığının en fazla olduğu stratejik alanlardandır. Bu durum, yurtdışında diploması veya tecrübesi olan hemşireler için Almanya'da yüksek standartlı süresiz kariyer fırsatları sunar.
 
-[Buton: Hemşirelik İstihdam Başvurusu]
-
 #### 4. Sirius Fizyoterapi
 
 Fizyoterapist Programı ile niteliklerinize en uygun Almanya sağlık kurumlarında istihdam edilmeniz için hızlı ve profesyonel destek sağlıyor; mesleki denklik ve adaptasyon sürecinde bilgi ve donanımlarımızla hep yanınızda oluyoruz.
 
-[Buton: Fizyoterapi Başvurusu]
-
 #### 5. Sirius Doktor (Hekimlik & Uzmanlık)
 
 İnsan odaklı çalışma koşulları, gelişmiş tıbbi imkanlar ve yüksek sosyal haklar nedeniyle dünyanın dört bir yanından hekimler kariyerine Almanya'da devam etmek istiyor. Sirius Medicare, FSP hazırlığı, denklik (Approbation) ve klinik yerleşimi sürecinde doktorlarımıza rehberlik eder.
-
-[Buton: Doktor Programına Başvur]
 
 ---
 
