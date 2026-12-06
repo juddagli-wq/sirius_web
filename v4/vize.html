@@ -19,7 +19,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <link rel="stylesheet" href="styles.css?v=v56">
-    <link rel="stylesheet" href="site.css?v=v64">
+    <link rel="stylesheet" href="site.css?v=v66">
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -185,7 +185,7 @@ src="https://www.facebook.com/tr?id=1803571027304733&ev=PageView&noscript=1"
                     </div>
                 </div>
 
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                <div id="form-cand-fields" style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
                     <div class="form-group">
                         <label class="form-label" for="form-profession">Uzmanlık / Meslek *</label>
                         <select id="form-profession" class="form-select" required>
@@ -206,6 +206,38 @@ src="https://www.facebook.com/tr?id=1803571027304733&ev=PageView&noscript=1"
                             <option value="b1b2">B1 - B2</option>
                             <option value="c1">C1 / FSP Hazır</option>
                         </select>
+                    </div>
+                </div>
+
+                <div id="form-emp-fields" style="display: none;">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                        <div class="form-group">
+                            <label class="form-label" for="form-company">Firma / Kurum Adı *</label>
+                            <input type="text" id="form-company" class="form-input" placeholder="Örn: Klinikum Essen GmbH">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="form-position">Aranan Pozisyon *</label>
+                            <input type="text" id="form-position" class="form-input" placeholder="Örn: Hemşire, TIR şoförü">
+                        </div>
+                    </div>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                        <div class="form-group">
+                            <label class="form-label" for="form-count">Personel İhtiyacı</label>
+                            <select id="form-count" class="form-select">
+                                <option value="1-2">1–2 kişi</option>
+                                <option value="3-5">3–5 kişi</option>
+                                <option value="6-10">6–10 kişi</option>
+                                <option value="10+">10+ kişi</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="form-city">Şehir / Bölge</label>
+                            <input type="text" id="form-city" class="form-input" placeholder="Örn: Essen, NRW">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="form-note">Notunuz</label>
+                        <textarea id="form-note" class="form-input" rows="3" placeholder="Görüşme için uygun zaman veya ek bilgiler"></textarea>
                     </div>
                 </div>
 
@@ -283,8 +315,8 @@ src="https://www.facebook.com/tr?id=1803571027304733&ev=PageView&noscript=1"
         </div>
     </footer>
 
-    <script src="i18n-ortak.js?v=v65"></script>
-    <script src="main.js?v=v64"></script>
+    <script src="i18n-ortak.js?v=v66"></script>
+    <script src="main.js?v=v66"></script>
     <script src="chatbot.js?v=v4e"></script>
 
 </body>

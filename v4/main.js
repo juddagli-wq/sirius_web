@@ -1463,8 +1463,19 @@ function initModalControls() {
             formData.append("Ad Soyad", name);
             formData.append("E-posta", document.getElementById('form-email') ? document.getElementById('form-email').value : '');
             formData.append("Telefon", document.getElementById('form-phone') ? document.getElementById('form-phone').value : '');
-            formData.append("Uzmanlık", document.getElementById('form-profession') ? document.getElementById('form-profession').value : '');
-            formData.append("Almanca Seviyesi", document.getElementById('form-german') ? document.getElementById('form-german').value : '');
+            const isEmp = appForm.dataset.mode === 'employer';
+            const v = id => (document.getElementById(id) ? document.getElementById(id).value : '');
+            if (isEmp) {
+                formData.append("_subject", "İşveren görüşme talebi");
+                formData.append("Firma / Kurum", v('form-company'));
+                formData.append("Aranan Pozisyon", v('form-position'));
+                formData.append("Personel İhtiyacı", v('form-count'));
+                formData.append("Şehir / Bölge", v('form-city'));
+                formData.append("Not", v('form-note'));
+            } else {
+                formData.append("Uzmanlık", v('form-profession'));
+                formData.append("Almanca Seviyesi", v('form-german'));
+            }
             
             if (cvInput && cvInput.files && cvInput.files[0]) {
                 formData.append("attachment", cvInput.files[0]);
@@ -1507,9 +1518,18 @@ function openModal(type = 'candidate', role = '') {
             : (currentLang === 'de' ? "Bewerbung für Karriere in Deutschland" : (currentLang === 'en' ? "Germany Healthcare Career Application" : "Almanya Kariyer ve Dil Kursu Başvurusu"));
     }
 
-    if (roleSelect && role) {
+    if (roleSelect && role && [...roleSelect.options].some(o => o.value === role)) {
         roleSelect.value = role;
     }
+
+    // İşveren formu: aday alanları gizlenir, işveren alanları gösterilir
+    const isEmp = type === 'employer';
+    const cf = document.getElementById('form-cand-fields'), ef = document.getElementById('form-emp-fields'), fm = document.getElementById('sirius-app-form');
+    if (cf) cf.style.display = isEmp ? 'none' : 'grid';
+    if (ef) ef.style.display = isEmp ? 'block' : 'none';
+    if (roleSelect) roleSelect.required = !isEmp;
+    ['form-company', 'form-position'].forEach(id => { const el = document.getElementById(id); if (el) el.required = isEmp; });
+    if (fm) fm.dataset.mode = isEmp ? 'employer' : 'candidate';
 
     if (modalOverlay) modalOverlay.classList.add('active');
 }

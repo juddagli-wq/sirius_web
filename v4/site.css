@@ -487,3 +487,4 @@ a.ws-card:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(26,31,113
   .hp-has>a i{transition:transform .2s}
   .hp-has.open>a i{transform:rotate(180deg)}
 }
+#contact-modal .modal-container{max-height:92vh;overflow-y:auto}
