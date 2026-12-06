@@ -8,7 +8,7 @@
     // Load Knowledge Base JSON dataset from /kb/sirius_bilgi_bankasi.json
     async function loadKnowledgeBase() {
         try {
-            const response = await fetch('kb/sirius_bilgi_bankasi.json');
+            const response = await fetch('../kb/sirius_bilgi_bankasi.json');
             if (response.ok) {
                 aiKnowledgeBase = await response.json();
             }
@@ -58,7 +58,7 @@
                 </div>
             </div>
             <div class="sirius-ai-chat-input-container">
-                <input type="text" class="sirius-ai-input" id="sirius-ai-input-field" placeholder="Bir soru sorun... (Örn: İşe yerleştirme ücretli mi?)">
+                <input type="text" class="sirius-ai-input" id="sirius-ai-input-field" name="sirius-ai-soru" aria-label="Sirius AI Asistanına soru yazın" autocomplete="off" placeholder="Bir soru sorun... (Örn: İşe yerleştirme ücretli mi?)">
                 <button class="sirius-ai-send-btn" id="sirius-ai-send-trigger" aria-label="Gönder">
                     <i class="fa-solid fa-paper-plane"></i>
                 </button>
