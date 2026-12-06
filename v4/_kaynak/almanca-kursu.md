@@ -173,7 +173,7 @@ Anadili Almanca olan öğretmenlerle birebir veya küçük gruplarda konuşma pr
 
 ---
 
-### Neden Sirius Global?
+### Almanca için Neden Sirius Global?
 
 - **Hedefe yönelik program:** Sadece dil öğretmiyoruz, sizi denklik, Ausbildung ve iş hayatı için hazırlıyoruz.
 - **Deneyimli eğitmenler:** Partner dil okullarımız ve alanında deneyimli öğretmenlerimizle çalışıyoruz.
