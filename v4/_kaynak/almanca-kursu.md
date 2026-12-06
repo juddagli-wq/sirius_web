@@ -63,8 +63,6 @@ Başlangıç seviye · mesleğe özel derslerle
 - Peşin (%10 indirim)270 €
 - 2 taksit (indirimsiz)2 × 150 €
 
-[Buton: Kursa Kaydol]
-
 A2
 10 Hafta
 
@@ -77,8 +75,6 @@ Temel seviye · mesleğe özel derslerle
 
 - Peşin (%10 indirim)315 €
 - 2 taksit (indirimsiz)2 × 175 €
-
-[Buton: Kursa Kaydol]
 
 B1
 10 Hafta
@@ -93,8 +89,6 @@ Orta seviye · mesleğe özel derslerle
 - Peşin (%10 indirim)360 €
 - 2 taksit (indirimsiz)2 × 200 €
 
-[Buton: Kursa Kaydol]
-
 B2
 10 Hafta
 
@@ -107,8 +101,6 @@ B2
 
 - Peşin (%10 indirim)405 €
 - 2 taksit (indirimsiz)2 × 225 €
-
-[Buton: Kursa Kaydol]
 
 10 Hafta
 
@@ -138,6 +130,8 @@ Fiyat talep üzerine
 [Buton: Fiyat Teklifi İste]
 
 **Ödeme seçenekleri:** Kurs ücretini peşin öderseniz %10 indirim uygulanır. İki taksitte ödemede indirim uygulanmaz. A1–B2 kurları ve mesleki Almanca kursu 10 hafta sürer.
+
+[Buton: Kayıt İçin İletişime Geçin](#kurs-kayit)
 
 ---
 

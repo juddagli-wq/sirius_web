@@ -1595,3 +1595,32 @@ function initMobileNav() {
         });
     }
 }
+
+// Almanca kursu kayıt butonu → başvuru formu (06.12)
+document.addEventListener('click', function (e) {
+    const a = e.target.closest('a[href="#kurs-kayit"]');
+    if (!a) return;
+    e.preventDefault();
+    const L = localStorage.getItem('sirius_lang') || 'tr';
+    const T = {
+        tr: ['Almanca Kursu Kayıt Formu', 'Formu doldurun, sizinle iletişime geçelim.'],
+        de: ['Anmeldung zum Deutschkurs', 'Füllen Sie das Formular aus – wir melden uns bei Ihnen.'],
+        en: ['German Course Registration', 'Fill out the form and we will get in touch with you.'],
+        fr: ['Inscription au cours d’allemand', 'Remplissez le formulaire, nous vous contacterons.'],
+        ar: ['نموذج التسجيل في دورة اللغة الألمانية', 'املأ النموذج وسنتواصل معك.'],
+        fa: ['فرم ثبت‌نام دوره زبان آلمانی', 'فرم را پر کنید، با شما تماس می‌گیریم.']
+    }[L] || null;
+    openModal('candidate');
+    const t = document.getElementById('modal-title'), d = document.getElementById('modal-desc');
+    if (T && t) t.textContent = T[0];
+    if (T && d) { if (!d.dataset.orig) d.dataset.orig = d.textContent; d.textContent = T[1]; }
+    document.getElementById('modal-desc').dataset.kurs = '1';
+});
+(function () {
+    const _om = window.openModal;
+    window.openModal = function (type, role) {
+        const d = document.getElementById('modal-desc');
+        if (d && d.dataset.orig) d.textContent = d.dataset.orig;
+        return _om.apply(this, arguments);
+    };
+})();
