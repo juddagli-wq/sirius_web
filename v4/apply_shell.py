@@ -19,4 +19,8 @@ for p in sorted(glob.glob(os.path.join(HERE, "*.html"))):
                     if not re.search(r"main\.js|chatbot\.js|i18n-ortak\.js|fbq|gtag|cookie|sirius_lang", x))
     page = HEAD.replace("{{TITLE}}", t).replace("{{DESC}}", d) + m.group(0) + REST.replace("</body>", extra + "\n</body>")
     if n != "index": page = MARQ.sub("", page)
+    else:  # ana sayfada kayan yazı "Biz Kimiz?" bölümünün hemen üstünde
+        mq = MARQ.search(page).group(0).strip()
+        page = MARQ.sub("", page)
+        page = page.replace('    <section id="partner-ulkeler"', "    " + mq + '\n\n    <section id="partner-ulkeler"', 1)
     open(p, "w", encoding="utf-8").write(page); print("kabuk:", n)

@@ -475,3 +475,6 @@ a.ws-card:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(26,31,113
 .hb-stats>div>span{width:38px !important;height:38px !important;font-size:1.1rem !important;border-radius:12px !important}
 .hb-stats>div>div>div:first-child{font-size:1.15rem !important;white-space:nowrap}
 .hb-stats>div>div>div:last-child{font-size:.78rem !important}
+.pr-media img{object-position:center 30%}
+.pr-media{aspect-ratio:3/4}
+.pr-media img{object-position:center 12%}
