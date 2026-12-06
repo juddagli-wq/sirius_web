@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """build.py'nin üretmediği (elle/tasarımdan gelen) sayfalara _shell.html'deki ortak header/kayan yazı/footer/scriptleri uygular."""
 import re, os, glob
+MARQ = re.compile(r"\s*<!-- KAYAN MESLEK & HİZMET ŞERİDİ -->\s*<div class=\"marquee-strip\".*?</ul>\s*</div>\s*</div>", re.S)  # kayan yazı sadece ana sayfada
 HERE = os.path.dirname(os.path.abspath(__file__))
 HEAD, REST = open(os.path.join(HERE, "_shell.html"), encoding="utf-8").read().split("<!--MAIN-->", 1)
 REST = REST.split("</main>", 1)[1]
@@ -17,4 +18,5 @@ for p in sorted(glob.glob(os.path.join(HERE, "*.html"))):
     extra = "".join(x for x in re.findall(r"<script\b.*?</script>", after, re.S)
                     if not re.search(r"main\.js|chatbot\.js|i18n-ortak\.js|fbq|gtag|cookie", x))
     page = HEAD.replace("{{TITLE}}", t).replace("{{DESC}}", d) + m.group(0) + REST.replace("</body>", extra + "\n</body>")
+    if n != "index": page = MARQ.sub("", page)
     open(p, "w", encoding="utf-8").write(page); print("kabuk:", n)

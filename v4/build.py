@@ -3,6 +3,7 @@
 Kabuk (head, header/menü, başvuru modalı, footer, scriptler) _shell.html'den gelir.
 Çalıştır: python3 build.py   (v2 klasöründe)"""
 import re, os, html, glob
+MARQ = re.compile(r"\s*<!-- KAYAN MESLEK & HİZMET ŞERİDİ -->\s*<div class=\"marquee-strip\".*?</ul>\s*</div>\s*</div>", re.S)  # kayan yazı sadece ana sayfada
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "_kaynak")
@@ -406,6 +407,7 @@ def build_page(name):
     page = HEAD.replace("{{TITLE}}", esc(title)).replace("{{DESC}}", html.escape(desc_of(secs), quote=True)) + '<main id="main-content" role="main" class="nx">\n' + "\n".join(parts) + "\n</main>" + REST
     if name in LEGAL:
         page = page.replace('content="noindex, nofollow"> <!-- TASLAK', 'content="noindex, follow"> <!-- TASLAK')
+    if name != "index": page = MARQ.sub("", page)
     open(os.path.join(HERE, name + ".html"), "w", encoding="utf-8").write(page)
 
 def desc_of(secs):
