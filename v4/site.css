@@ -397,3 +397,13 @@ a.ws-card:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(26,31,113
 @media(max-width:992px){.faq-grid{grid-template-columns:1fr}}
 .faq-list{max-width:880px;margin:0 auto}
 .faq-list .faq-item summary{font-size:1.02rem}
+
+/* Oryantasyon: havaalanında karşılama (06.12) */
+.hv-sec{width:100%;max-width:1200px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;margin:0 auto 80px}
+.hv-img img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:24px;box-shadow:0 24px 48px rgba(26,31,113,.15)}
+.hv-txt h2{font-size:clamp(1.8rem,3vw,2.5rem);font-weight:800;color:#1A1F71;margin:14px 0 12px;line-height:1.2}
+.hv-txt p{font-size:1.08rem;color:#475569;line-height:1.7;margin:0 0 18px}
+.hv-txt ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:10px}
+.hv-txt li{display:flex;gap:12px;align-items:center;font-weight:600;color:#1A1F71}
+.hv-txt li i{width:38px;height:38px;border-radius:12px;background:rgba(0,176,234,.1);color:#00B0EA;display:flex;align-items:center;justify-content:center;flex:none}
+@media(max-width:992px){.hv-sec{grid-template-columns:1fr;gap:28px}}
