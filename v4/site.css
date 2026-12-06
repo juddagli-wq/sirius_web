@@ -201,3 +201,9 @@ html{scroll-behavior:smooth}
 .nx-hero .nx-tag{background:rgba(0,176,234,.12);border-color:rgba(0,176,234,.45);color:#7FD8F6}
 .nx-hero .nx-btn.nx-ghost{color:#fff;border-color:rgba(255,255,255,.6);background:transparent}
 .nx-hero-img{box-shadow:0 24px 48px rgba(0,0,0,.35)}
+
+/* Butonlar koyu mavi (kullanıcı 06.12) */
+.btn-orange, .btn-blue, .nx-btn:not(.nx-ghost):not(.nx-line-light){ background:#1A1F71 !important; color:#fff !important; border-color:#1A1F71 !important; box-shadow:0 10px 24px rgba(26,31,113,.22) !important; }
+.btn-orange:hover, .btn-blue:hover, .nx-btn:not(.nx-ghost):not(.nx-line-light):hover{ background:#2A3192 !important; border-color:#2A3192 !important; }
+/* Ana sayfa girişi beyaz: etiket rengi */
+#home .section-tag{ background:rgba(0,176,234,.1); border-color:rgba(0,176,234,.35); color:#0091C2; }
