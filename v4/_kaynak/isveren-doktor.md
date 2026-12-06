@@ -10,8 +10,6 @@ Dosya: `isveren-doktor.html`
 
 Almanya'da birçok klinik ve muayenehane, özellikle kırsal bölgelerde, boş hekim kadrolarını uzun süre dolduramıyor. Sirius Global, yurtdışında eğitim almış doktorları ve diş hekimlerini sizin için buluyor, Almanya'da çalışmaya hazırlıyor ve denklik sürecinin her aşamasında yanlarında oluyor. Siz de hasta bakımına odaklanmaya devam ediyorsunuz.
 
-[Buton: İşveren Görüşmesi Planlayın]
-
 ---
 
 ### İhtiyacınıza uygun hekimler
@@ -47,7 +45,5 @@ Bir hekimin yeni bir ülkede kalıcı olması, işin yanı sıra hayatının ger
 ### Hekim ihtiyacınızı konuşalım
 
 Kliniğinizin ihtiyaçlarını öğrenmek ve size özel bir plan hazırlamak için hemen görüşme talep edin.
-
-[Buton: Görüşme Talebi Alın]
 
 **Yasemin Acar, CEO** · [+49 176 61645770](tel:+4917661645770) · [info@siriusglobal.de](mailto:info@siriusglobal.de)

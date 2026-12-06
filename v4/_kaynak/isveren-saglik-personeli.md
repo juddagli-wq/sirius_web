@@ -10,8 +10,6 @@ Dosya: `isveren-saglik-personeli.html`
 
 Almanya'da hastaneler, bakım evleri, rehabilitasyon merkezleri ve terapi muayenehaneleri nitelikli personel bulmakta her geçen gün daha fazla zorlanıyor. Boş kadrolar vardiya planlarını zorlaştırıyor, ekiplerin yükünü artırıyor ve hasta bakımının kalitesini etkiliyor. Sirius Global, yurtdışında eğitim almış sağlık profesyonellerini sizin için buluyor, Almanya'da çalışmaya hazırlıyor ve denklik sürecinin her aşamasında yanlarında oluyor. Siz de hasta bakımına odaklanmaya devam ediyorsunuz.
 
-[Buton: İşveren Görüşmesi Planlayın]
-
 ---
 
 ### Hangi şartlarda aday sunuyoruz?
@@ -109,7 +107,5 @@ Bir çalışanın yeni bir ülkede kalıcı olması, işin yanı sıra hayatın�
 ### Personel ihtiyacınızı konuşalım
 
 Kurumunuzun ihtiyaçlarını öğrenmek ve size özel bir plan hazırlamak için hemen görüşme talep edin.
-
-[Buton: Görüşme Talebi Alın]
 
 **Yasemin Acar, CEO** · [+49 176 61645770](tel:+4917661645770) · [info@siriusglobal.de](mailto:info@siriusglobal.de)

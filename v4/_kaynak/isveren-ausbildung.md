@@ -10,8 +10,6 @@ Dosya: `isveren-ausbildung.html`
 
 Boş kadroları kısa vadede doldurmak kadar, gelecekteki personel ihtiyacınızı güvence altına almak da önemlidir. Ausbildung, kendi kurumunuzun işleyişini, değerlerini ve hastalarını tanıyan uzman personeli en baştan yetiştirmenin en güvenilir yoludur. Sirius Global, Almanya'da hemşirelik veya hemşire yardımcılığı eğitimi almak isteyen motivasyonu yüksek yabancı adayları sizin için buluyor, eğitime hazırlıyor ve ilk günden mezuniyete kadar yanlarında oluyor. Siz de hasta bakımına odaklanmaya devam ediyorsunuz.
 
-[Buton: İşveren Görüşmesi Planlayın]
-
 ---
 
 ### Hangi eğitim programlarında destek sağlıyoruz?
@@ -78,7 +76,5 @@ Ausbildung yalnızca bir eğitim değil, uzun vadeli bir iş ilişkisinin başla
 #### Ausbildung ihtiyacınızı konuşalım
 
 Kurumunuzun ihtiyaçlarını öğrenmek ve size özel bir plan hazırlamak için hemen görüşme talep edin.
-
-[Buton: Görüşme Talebi Alın]
 
 **Yasemin Acar, CEO** · [+49 176 61645770](tel:+4917661645770) · [info@siriusglobal.de](mailto:info@siriusglobal.de)

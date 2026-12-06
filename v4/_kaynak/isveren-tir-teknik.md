@@ -6,8 +6,6 @@ Dosya: `isveren-tir-teknik.html`
 
 ## TIR Sürücüsü ve Teknik Meslekler
 
-[Buton: İşveren Görüşmesi Planlayın]
-
 ---
 
 ### TIR Şoförü İstihdamı: Nakliye ve Lojistik Firmaları İçin
@@ -15,8 +13,6 @@ Dosya: `isveren-tir-teknik.html`
 #### Şoför açığına planlı ve güvenilir çözüm
 
 Almanya'da on binlerce kamyon şoförü eksik ve bu açık her yıl büyüyor. Araçlar park halinde bekliyor, siparişler reddediliyor, mevcut şoförlerin üzerindeki yük artıyor. Sirius Global, AB dışındaki ülkelerden deneyimli şoförleri sizin için buluyor, Almanya'ya getiriyor ve Alman ehliyetini ve mesleki yeterliliğini alana kadar her aşamada yanlarında oluyor. Siz de işinize odaklanmaya devam ediyorsunuz.
-
-[Buton: İşveren Görüşmesi Planlayın]
 
 ---
 
@@ -110,8 +106,6 @@ Evet. AB ehliyeti ve mesleki yeterliliği olan adaylar da vize süreci tamamlan�
 
 Firmanızın ihtiyaçlarını öğrenmek ve size özel bir plan hazırlamak için hemen görüşme talep edin.
 
-[Buton: Görüşme Talebi Alın]
-
 **Yasemin Acar, CEO** · [+49 176 61645770](tel:+4917661645770) · [info@siriusglobal.de](mailto:info@siriusglobal.de)
 
 ---
@@ -121,8 +115,6 @@ Firmanızın ihtiyaçlarını öğrenmek ve size özel bir plan hazırlamak içi
 #### Usta açığına planlı ve güvenilir çözüm
 
 Almanya'da araç servisleri, elektrik firmaları, metal atölyeleri ve sanayi işletmeleri nitelikli usta bulmakta her geçen gün daha fazla zorlanıyor. Siparişler bekliyor, randevular uzuyor, mevcut ekibin üzerindeki yük artıyor. Sirius Global, AB dışındaki ülkelerden deneyimli teknik personeli sizin için buluyor, Almanya'ya getiriyor ve tam denklik alana kadar her aşamada yanlarında oluyor. Siz de işinize odaklanmaya devam ediyorsunuz.
-
-[Buton: İşveren Görüşmesi Planlayın]
 
 ---
 
@@ -184,7 +176,5 @@ Almanya'da birçok iş için meslek belgesine ek olarak geçerli bir kaynakçı 
 #### Personel ihtiyacınızı konuşalım
 
 Firmanızın ihtiyaçlarını öğrenmek ve size özel bir plan hazırlamak için hemen görüşme talep edin.
-
-[Buton: Görüşme Talebi Alın]
 
 **Yasemin Acar, CEO** · [+49 176 61645770](tel:+4917661645770) · [info@siriusglobal.de](mailto:info@siriusglobal.de)

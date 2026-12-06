@@ -23,8 +23,6 @@ Teknik ve sanayi alanında meslek eğitimi almış uzmanlar için Almanya’da g
 
 Almanya'da araç servisleri, elektrik firmaları, metal atölyeleri ve sanayi işletmeleri nitelikli usta bulmakta her geçen gün daha fazla zorlanıyor. Siparişler bekliyor, randevular uzuyor, mevcut ekibin üzerindeki yük artıyor. Sirius Global, AB dışındaki ülkelerden deneyimli teknik personeli sizin için buluyor, Almanya'ya getiriyor ve tam denklik alana kadar her aşamada yanlarında oluyor. Siz de işinize odaklanmaya devam ediyorsunuz.
 
-[Buton: İşveren Görüşmesi Planlayın]
-
 ---
 
 ### Hangi meslek gruplarında destek sağlıyoruz?
@@ -85,7 +83,5 @@ Almanya'da birçok iş için meslek belgesine ek olarak geçerli bir kaynakçı 
 #### Personel ihtiyacınızı konuşalım
 
 Firmanızın ihtiyaçlarını öğrenmek ve size özel bir plan hazırlamak için hemen görüşme talep edin.
-
-[Buton: Görüşme Talebi Alın]
 
 **Yasemin Acar, CEO** · [+49 176 61645770](tel:+4917661645770) · [info@siriusglobal.de](mailto:info@siriusglobal.de)

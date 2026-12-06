@@ -8,7 +8,6 @@ Dosya: `sirius-talent.html`
 
 Sirius Global, 2021’den beri Almanya’daki kliniklere, bakım kurumlarına, terapi muayenehanelerine ve lojistik firmalarına nitelikli uluslararası personel ve Auszubildende kazandırıyor. Size yalnızca personel bulmuyoruz; kendi bulduğunuz adayların vize, denklik, relocation, onboarding ve dil süreçlerini de sizin için yönetiyoruz.
 
-[Buton: İşveren Görüşmesi Planlayın]
 [Hizmetlerimiz](#hizmet-modelleri)
 
 ---
@@ -85,8 +84,6 @@ Elinizde aday mı var? Bugüne kadar işverenlerimizin 110’dan fazla adayını
 - Dil desteği: Almanca ve mesleki Almanca kursları
 
 Size en uygun modeli birlikte belirleyelim; bizimle iletişime geçin.
-
-[Buton: İşveren Görüşmesi Planlayın]
 
 ---
 
@@ -416,8 +413,6 @@ Adaylarımız Almanya’da meslek hayatına başlamak için aylarca dil öğrene
 #### Çok Uluslu Ekiplerin Kültürel Zenginliği
 
 Farklı ülkelerden gelen çalışanlar ekibinize yeni bakış açıları, diller ve deneyimler katar. Çok kültürlü ekipler farklı geçmişlerden gelen hasta ve sakinlerle daha kolay iletişim kurar, kurumunuzun kültürünü zenginleştirir.
-
-[Buton: İşveren Görüşmesi Planlayın]
 
 ---
 
