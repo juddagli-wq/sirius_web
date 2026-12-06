@@ -265,3 +265,10 @@ body, button, input, select, textarea, option { font-family: 'Open Sans', sans-s
 
 /* İletişim: ofis fotoğrafı yerine Google harita */
 .nx-hero-map{display:block;width:100%;height:auto;aspect-ratio:4/3.4;border:1px solid var(--nx-line);border-radius:26px;box-shadow:0 24px 48px rgba(18,22,90,.12)}
+
+/* Footer: üst şerit (header) ile aynı açık ton (kullanıcı 06.12) */
+.site-footer{background:var(--bg-alt) !important;color:#334155;border-top:1px solid var(--border-color)}
+.site-footer .footer-links a,.site-footer p,.site-footer .footer-brand-desc{color:#334155}
+.site-footer .footer-links a:hover{color:#00B0EA}
+.site-footer .footer-title{color:#1A1F71 !important}
+.site-footer .footer-bottom{border-top-color:rgba(26,31,113,.12);color:#475569}
