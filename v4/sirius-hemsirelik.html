@@ -113,7 +113,7 @@ src="https://www.facebook.com/tr?id=1803571027304733&ev=PageView&noscript=1"
     <main id="main-content" role="main" class="nx">
 <section class="nx-hero"><div class="nx-wrap"><div class="nx-hero-grid"><div><div class="nx-tag">Sirius Hemşirelik – Sağlık Kariyeri</div><h1 class="nx-h1">Sağlık Alanındaki Uzmanlığınızı Almanya’da <span>Geleceğe Taşıyın</span></h1><p><strong>Sirius Global</strong>, Almanya’daki nitelikli sağlık personeli açığını kapatmak için sağlık kurumlarını dünyanın dört bir yanındaki sağlık profesyonelleriyle buluşturan uluslararası bir köprüdür. Hemşirelikten terapi mesleklerine, ebelikten ameliyathane, anestezi, laboratuvar ve radyoloji gibi teknik sağlık mesleklerine kadar geniş bir alanda adaylara destek veriyoruz.</p><p>Sağlık alanında uzman ve güvenilir partneriniz olarak, sağlık sektöründe deneyim sahibi olan ya da bu alanda kariyerine yeni başlamak isteyen tüm adaylara Almanya’da nitelikli iş fırsatları sunuyoruz.</p></div><div><img class="nx-hero-img" src="../assets/images/bakim%20hemsiresi.webp" alt="Sağlık Alanındaki Uzmanlığınızı Almanya’da Geleceğe Taşıyın"></div></div></div></section>
 <section class="nx-section nx-meslek-ek" aria-label="Sağlık Meslekleri"><div class="nx-wrap">
-                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 22px;">
+                <div class="mk-car"><button type="button" class="mk-nav mk-prev" aria-label="Önceki"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button><div class="mk-track" tabindex="0" role="region" aria-label="Sağlık meslekleri">
                     <div style="background: var(--bg-white); border: 1px solid var(--border-color); border-radius: 20px; padding: 26px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column;">
                         <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px;">
                             <span style="width: 48px; height: 48px; border-radius: 14px; background: rgba(0, 176, 234, 0.1); color: var(--brand-orange); display: inline-flex; align-items: center; justify-content: center; font-size: 1.3rem;"><i class="fa-solid fa-user-nurse" aria-hidden="true"></i></span>
@@ -186,7 +186,45 @@ src="https://www.facebook.com/tr?id=1803571027304733&ev=PageView&noscript=1"
                         <p style="font-size: 0.8rem; font-weight: 700; color: var(--brand-orange); margin: 0 0 10px;">Medizinische/r Technologe/Technologin für Radiologie</p>
                         <p style="font-size: 0.9rem; color: var(--text-secondary); line-height: 1.6; margin: 0 0 16px;">Röntgen, BT, MR, nükleer tıp ve radyoterapide görev alan radyoloji teknologları.</p>
                     </div>
-                </div>
+                </div><button type="button" class="mk-nav mk-next" aria-label="Sonraki"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button></div>
+<div class="mk-dots" aria-hidden="true"></div>
+<style>
+.mk-car{position:relative}
+.mk-track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:6px 4px 14px;scroll-padding-inline:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.mk-track::-webkit-scrollbar{display:none}
+.mk-track>div{flex:0 0 calc((100% - 66px)/4);scroll-snap-align:start;min-width:0}
+@media (max-width:1100px){.mk-track>div{flex-basis:calc((100% - 44px)/3)}}
+@media (max-width:820px){.mk-track>div{flex-basis:calc((100% - 22px)/2)}}
+@media (max-width:560px){.mk-track>div{flex-basis:85%}}
+.mk-nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid var(--border-color);background:#fff;color:#1A1F71;box-shadow:0 4px 14px rgba(26,31,113,.12);cursor:pointer;z-index:2;display:flex;align-items:center;justify-content:center;transition:opacity .2s,background .2s}
+.mk-nav:hover{background:#1A1F71;color:#fff}
+.mk-prev{left:-18px}.mk-next{right:-18px}
+.mk-nav[disabled]{opacity:0;pointer-events:none}
+[dir=rtl] .mk-prev{left:auto;right:-18px}[dir=rtl] .mk-next{right:auto;left:-18px}
+[dir=rtl] .mk-nav i{transform:scaleX(-1)}
+@media (max-width:560px){.mk-nav{display:none}}
+.mk-dots{display:flex;justify-content:center;gap:8px;margin-top:6px}
+.mk-dots button{width:8px;height:8px;border-radius:999px;border:0;padding:0;background:#C9D3E0;cursor:pointer;transition:width .2s,background .2s}
+.mk-dots button.on{width:22px;background:#1A1F71}
+</style>
+<script>
+(function(){var car=document.currentScript.parentNode.querySelector('.mk-car');if(!car)return;
+var tr=car.querySelector('.mk-track'),pv=car.querySelector('.mk-prev'),nx=car.querySelector('.mk-next'),dots=car.parentNode.querySelector('.mk-dots');
+function step(){var c=tr.children[0];return c?c.getBoundingClientRect().width+22:300}
+function rtl(){return getComputedStyle(tr).direction==='rtl'}
+function pos(){return Math.abs(tr.scrollLeft)}
+function max(){return tr.scrollWidth-tr.clientWidth}
+function pages(){return Math.max(1,Math.round(max()/step())+1)}
+function upd(){var p=pos(),m=max();pv.disabled=p<10;nx.disabled=p>m-10;
+ var n=pages(),i=Math.round(p/step());if(dots.children.length!==n){dots.innerHTML='';for(var k=0;k<n;k++){var b=document.createElement('button');b.type='button';(function(k){b.onclick=function(){tr.scrollTo({left:(rtl()?-1:1)*k*step()})}})(k);dots.appendChild(b)}}
+ for(var k=0;k<dots.children.length;k++)dots.children[k].className=k===Math.min(i,n-1)?'on':''}
+function go(d){tr.scrollBy({left:(rtl()?-1:1)*d*step()})}
+pv.onclick=function(){go(-1)};nx.onclick=function(){go(1)};
+tr.addEventListener('scroll',function(){window.requestAnimationFrame(upd)},{passive:true});
+window.addEventListener('resize',upd);
+tr.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){go(rtl()?-1:1);e.preventDefault()}if(e.key==='ArrowLeft'){go(rtl()?1:-1);e.preventDefault()}});
+upd();setTimeout(upd,400)})();
+</script>
 </div></section>
 
 <section class="nx-section nx-alt"><div class="nx-wrap"><div class="nx-head"><div class="nx-tag">UZMAN DANIŞMANLIK &amp; KARİYER PLANLAMA</div><h2 class="nx-h2">Almanya’daki Kariyerinize Doğru <span>Adımla Başlayın</span></h2><p class="nx-lead">Almanya’da yeni bir sayfa açmaya hazır mısınız?</p></div><div class="nx-grid"><div class="nx-card"><span class="nx-num">01</span><div class="nx-ico"><i class="fa-solid fa-file-circle-check" aria-hidden="true"></i></div><h3>Mesleki Yeterlilik ve Denklik Ön Değerlendirmesi</h3><p>Ülkenizde sağlık alanında başarıyla tamamladığınız bir diplomanız var mı?</p></div><div class="nx-card"><span class="nx-num">02</span><div class="nx-ico"><i class="fa-solid fa-hospital" aria-hidden="true"></i></div><h3>Sağlık Alanındaki Mesleki Deneyiminiz</h3><p>Eğitiminizin yanında hastane, klinik veya bakım kurumunda çalışma deneyiminiz var mı?</p></div><div class="nx-card"><span class="nx-num">03</span><div class="nx-ico"><i class="fa-solid fa-headset" aria-hidden="true"></i></div><h3>Her Adımda Uzman Desteği</h3><p>Sirius Global danışmanları, mesleki deneyiminize ve kariyer hedeflerinize en uygun işi bulmanız için her adımda yanınızda.</p><p>Bunun için tek yapmanız gereken başvurunuzu tamamlamak. Size uygun eyaleti, dil şartlarını ve işvereni birlikte belirliyoruz.</p></div></div></div></section>
