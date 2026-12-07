@@ -393,7 +393,7 @@ def build_page(name):
             parts.append("".join(h)); continue
         alt = len(parts) % 2 == 1
         # ek bölüm (_ek_<sayfa>.html): belirtilen başlıklı bölümden önce
-        EK_BEFORE = {"sirius-doktorluk": "Süreç Nasıl İşliyor?"}
+        EK_BEFORE = {"sirius-doktorluk": "Süreç Nasıl İşliyor?", "sirius-hemsirelik": "Almanya’daki Kariyerinize Doğru Adımla Başlayın"}  # hemşirelik: 8 sağlık meslek kartı (07.12, işveren sayfasından taşındı)
         xp = os.path.join(HERE, "_ek_" + name + ".html")
         if os.path.exists(xp) and name in EK_BEFORE and any(EK_BEFORE[name] in l for l in ls):
             parts.append(open(xp, encoding="utf-8").read())
