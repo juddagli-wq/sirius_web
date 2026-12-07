@@ -6,7 +6,7 @@
 
 (function () {
     // Worker yayına alınınca adresi buraya yazın (örn. https://sirius-asistan.<hesap>.workers.dev)
-    const ASISTAN_URL = '';
+    const ASISTAN_URL = 'https://sirius-asistan.sirius-asistan.workers.dev';
     const SITE_TABAN = 'https://www.siriusglobal.de/';
 
     const UI = {

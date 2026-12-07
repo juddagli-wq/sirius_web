@@ -4,7 +4,7 @@ Sitedeki sohbet penceresi (`v4/chatbot.js`) soruları bu klasördeki **Cloudflar
 Worker soruyu Sirius bilgi dosyasıyla birlikte bir yapay zekâ modeline sorar ve cevabı döndürür.
 Cevap, ziyaretçi hangi dilde yazdıysa o dilde gelir.
 
-**Varsayılan: Cloudflare Workers AI** (`@cf/google/gemma-4-26b-a4b-it`), ücretsiz kota günde 10.000 Neuron, ayrı anahtar gerekmez.
+**Varsayılan: Cloudflare Workers AI** (`@cf/openai/gpt-oss-20b`), ücretsiz kota günde 10.000 Neuron, ayrı anahtar gerekmez.
 Her soruda önce ilgili 1–3 sayfa seçilir, sadece onlar okunur (kotayı korur). Kota dolunca o gün asistan
 "şu an yanıt veremiyorum" der ve iletişim bilgilerini verir; sayaç her gün 00:00 UTC'de sıfırlanır.
 

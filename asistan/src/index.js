@@ -6,7 +6,7 @@ import { BILGI, SABIT, SAYFALAR } from "./bilgi.js";
 
 // Varsayılan: Cloudflare Workers AI (günde 10.000 Neuron ücretsiz, ayrı anahtar gerekmez).
 // ANTHROPIC_API_KEY secret'ı eklenirse otomatik olarak Claude kullanılır.
-const CF_MODEL = "@cf/google/gemma-4-26b-a4b-it";
+const CF_MODEL = "@cf/openai/gpt-oss-20b";
 const MODEL = "claude-opus-5-5";
 const MAKS_SAYFA = 3; // Workers AI'da her soruda okunacak en fazla sayfa (kotayı korur)
 const IZINLI_KAYNAKLAR = [
@@ -24,6 +24,7 @@ const talimat = (bilgi) => `You are "Sirius AI Asistanı", the website assistant
 
 LANGUAGE
 - Always reply in the language of the visitor's latest message (Turkish, German, English, French, Arabic, Persian or any other). If the message is too short to tell, use the site language given below.
+- Use the polite/formal form of address (German "Sie", French "vous", Turkish "siz").
 - Translate facts from the knowledge base faithfully; keep official German terms (e.g. Anerkennung, Ausbildung, Berufserlaubnis, § 81a) and add a short explanation in the reply language when helpful.
 
 FACTS
@@ -133,11 +134,12 @@ async function sayfaSec(env, gecmis) {
   try {
     const r = await env.AI.run(CF_MODEL, {
       messages: [
-        { role: "system", content: `You select pages of the Sirius Global website that are needed to answer a visitor. Pages (number. title — section headings, in Turkish):\n${liste}\n\nThe visitor may write in any language. Reply ONLY with the numbers of the 1 to ${MAKS_SAYFA} most relevant pages, comma separated (e.g. "4, 12"). If none fits, reply "0".` },
+        { role: "system", content: `You are a router for the Sirius Global website (Turkish site; visitors write in any language). Below is the list of site pages as "number. title — section headings".\n\n${liste}\n\nTask: pick the ${MAKS_SAYFA} pages whose content best answers the visitor's question. Always pick at least 1 page. Output only the page numbers separated by commas, for example: 1, 14, 6` },
         { role: "user", content: sorular },
       ],
       max_completion_tokens: 400,
       temperature: 0,
+      reasoning_effort: "low",
     });
     const sec = [...new Set((cfMetin(r).match(/\d+/g) || []).map(Number))]
       .filter((n) => n >= 1 && n <= SAYFALAR.length).slice(0, MAKS_SAYFA);
@@ -148,6 +150,8 @@ async function sayfaSec(env, gecmis) {
   }
 }
 
+const HATIRLATMA = `FINAL CHECK before answering: every number, price, duration, time frame (days/weeks/months), age, percentage or guarantee in your reply must appear word-for-word in <bilgi_bankasi>. If the visitor asks for something that is not there (e.g. how long a visa or recognition takes), say clearly that you do not have that information and that it depends on the individual case, then give the contact options. Do not estimate.`;
+
 async function cfCevap(env, gecmis, baglam, h) {
   if (!env.AI) return json({ hata: "servis" }, 502, h);
   const secilen = await sayfaSec(env, gecmis);
@@ -155,10 +159,12 @@ async function cfCevap(env, gecmis, baglam, h) {
     secilen.map((p) => `<sayfa url="${p.url}" baslik="${p.baslik}">\n${p.metin}\n</sayfa>`).join("\n\n");
   try {
     const r = await env.AI.run(CF_MODEL, {
-      messages: [{ role: "system", content: talimat(bilgi) + "\n\n" + baglam }, ...gecmis],
+      messages: [{ role: "system", content: talimat(bilgi) + "\n\n" + baglam + "\n\n" + HATIRLATMA }, ...gecmis],
       max_completion_tokens: 1500,
       temperature: 0.3,
+      reasoning_effort: "low",
     });
+    if (r && r.usage) console.log("kullanım", JSON.stringify({ neuron: r.usage.neurons, girdi: r.usage.prompt_tokens, cikti: r.usage.completion_tokens }));
     let metin = cfMetin(r).replace(/<think>[\s\S]*?<\/think>/g, "").trim();
     if (!metin) return json({ hata: "bos" }, 502, h);
     return json({ yanit: metin, sayfalar: secilen.map((p) => p.url) }, 200, h);
