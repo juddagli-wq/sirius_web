@@ -6,7 +6,7 @@ Dosya: `sirius-talent.html`
 
 ## Personel İhtiyacınıza Sürdürülebilir Çözüm
 
-Sirius Global, 2021’den beri Almanya’daki kliniklere, bakım kurumlarına, terapi muayenehanelerine ve lojistik firmalarına nitelikli uluslararası personel ve Auszubildende kazandırıyor. Size yalnızca personel bulmuyoruz; kendi bulduğunuz adayların vize, denklik, relocation, onboarding ve dil süreçlerini de sizin için yönetiyoruz.
+Sirius Global, 2021’den beri Almanya’daki hastanelere, kliniklere, yaşlı bakım evlerine, terapi merkezlerine ve lojistik firmalarına nitelikli uluslararası personel veya Auszubildende kazandırıyor. Size yalnızca personel bulmuyoruz; size bizzat başvuran adayların vize, denklik, relocation, onboarding ve dil süreçlerini de sizin için yönetiyoruz.
 
 [Hizmetlerimiz](#hizmet-modelleri)
 
