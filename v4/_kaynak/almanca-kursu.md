@@ -8,9 +8,9 @@ Dosya: `almanca-kursu.html`
 
 - **Almanya'da kariyerinizin anahtarı:** Almanca
 
-Almanya'da sağlık sektöründe çalışmak veya bir Ausbildung'a başlamak için iyi derecede Almanca gerekir. Diploma denkliği, vize başvurusu ve işe başlama gibi adımların çoğunda belirli bir Almanca seviyesi istenir. Ama dil, yalnızca bir belge için öğrenilmez. Çevrenizle güven ilişkisi kurmanızı, ekibinizle sorunsuz çalışmanızı ve Almanya'da kendinizi evinizde hissetmenizi sağlayan da dildir.
+Almanya'da çalışmak, bir Ausbildung'a başlamak ya da yeni bir hayat kurmak için iyi derecede Almanca gerekir. Diploma denkliği, vize başvurusu ve işe başlama gibi adımların çoğunda belirli bir Almanca seviyesi istenir. Ama dil yalnızca bir belge için öğrenilmez. İş arkadaşlarınızla ve müşterilerinizle güven ilişkisi kurmanızı, işinizi sorunsuz yapmanızı ve Almanya'da kendinizi evinizde hissetmenizi sağlayan da dildir.
 
-Sirius Global olarak, kendi dil okulumuz ve deneyimli öğretmenlerimizle sizi hem sınavlara hem de Almanya'daki iş ve günlük hayata hazırlıyoruz.
+Sirius Global olarak, kendi dil okulumuz ve deneyimli öğretmenlerimizle sağlıktan lojistiğe, sanayiden gastronomiye her meslekten adayı hem sınavlara hem de Almanya'daki iş ve günlük hayata hazırlıyoruz.
 
 
 ---
