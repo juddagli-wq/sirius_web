@@ -91,7 +91,7 @@ Size en uygun modeli birlikte belirleyelim; bizimle iletişime geçin.
 
 ### Hangi Meslekte Personel Arıyorsunuz?
 
-Reglemente mesleklerde (reglementierte Berufe) Almanya’da çalışmak için denklik zorunludur. Defizitbescheid sonrası gereken Anpassungsmaßnahme’yi, yani Anpassungslehrgang veya Kenntnisprüfung sürecini okul seçiminden finansmana kadar biz organize ederiz.
+Reglemente mesleklerde (reglementierte Berufe) Almanya’da çalışmak için denklik zorunludur. Defizitbescheid sonrası gereken Anpassungsmaßnahme’yi, yani Anpassungslehrgang veya Kenntnisprüfung sürecini okul seçiminden finansmana kadar biz organize ediyoruz.
 
 Reglementiert
 
