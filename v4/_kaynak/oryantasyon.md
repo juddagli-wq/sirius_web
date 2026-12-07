@@ -52,7 +52,7 @@ Havaalanında sizi karşılıyor; resmi kayıtlardan uyum stajınıza, meslek be
 
 #### İstihdam Ettiğimiz Adaylara Ücretsiz
 
-Onboarding hizmetlerini istihdamını yaptığımız adaylara ücretsiz sunuyoruz. Harici talepler için detaylı bilgi almak üzere bizimle iletişime geçebilirsiniz.
+Onboarding hizmetlerini istihdamını yaptığımız adaylara ücretsiz sunuyoruz. Bu hizmeti satın almak isteyenler bizimle iletişime geçebilir.
 
 [Buton: Bilgi Al]
 [İletişim](iletisim.html)
