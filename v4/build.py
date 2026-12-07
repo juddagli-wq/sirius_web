@@ -61,9 +61,14 @@ def _fmt(s):
 
 TEK_RENK = {"Mesleki Almanca (Fachsprache)", "Günlük Hayat Almancası (Alltagssprache)", "Mesleki Simülasyonlar", "Anadili Almanca Olan Öğretmenlerle Konuşma Pratiği"}  # tek renk (lacivert) kalacak başlıklar
 
+# Üstte ana başlık, altta bir ton açık lacivert ikinci satır (07.12, kullanıcı isteği)
+IKI_SATIR = {"Ausbildung (Hemşire Yardımcılığı ve Hemşirelik)": ("Ausbildung", "Hemşire Yardımcılığı ve Hemşirelik"),
+             "Pflegefachassistenz (Hemşire Yardımcılığı)": ("Pflegefachassistenz", "Hemşire Yardımcılığı")}
+
 def split_title(t):
     """Başlığın vurgulanacak kısmını <span> içine al (: sonrası veya son 2 kelime)."""
     t = t.strip()
+    if t in IKI_SATIR: a, b = IKI_SATIR[t]; return f'{esc(a)} <span class="nx-alt">{esc(b)}</span>'
     if t in TEK_RENK: return esc(t)
     if ":" in t and not t.endswith(":"):
         a, b = t.split(":", 1); return f"{esc(a)}: <span>{esc(b.strip())}</span>"
