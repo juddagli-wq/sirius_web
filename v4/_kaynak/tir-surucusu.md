@@ -6,11 +6,6 @@ Dosya: `tir-surucusu.html`
 
 ## Almanya'da TIR Şoförlüğü (Berufskraftfahrer)
 
-
----
-
-### Almanya'da TIR şoförlüğü
-
 Almanya, Avrupa'nın lojistik merkezidir ve ülkede on binlerce kamyon şoförü açığı var. Bu nedenle Alman nakliye firmaları, yurtdışından gelen deneyimli şoförlere uzun vadeli ve güvenceli iş imkânları sunuyor. Düzenli maaş, sosyal sigorta ve ailenizle birlikte Almanya'da yeni bir hayat kurma fırsatı sizi bekliyor.
 
 ---

@@ -63,7 +63,8 @@ TEK_RENK = {"Mesleki Almanca (Fachsprache)", "Günlük Hayat Almancası (Alltags
 
 # Üstte ana başlık, altta bir ton açık lacivert ikinci satır (07.12, kullanıcı isteği)
 IKI_SATIR = {"Ausbildung (Hemşire Yardımcılığı ve Hemşirelik)": ("Ausbildung", "(Hemşire Yardımcılığı ve Hemşirelik)"),
-             "Pflegefachassistenz (Hemşire Yardımcılığı)": ("Pflegefachassistenz", "(Hemşire Yardımcılığı)")}
+             "Pflegefachassistenz (Hemşire Yardımcılığı)": ("Pflegefachassistenz", "(Hemşire Yardımcılığı)"),
+             "Almanya'da TIR Şoförlüğü (Berufskraftfahrer)": ("Almanya'da TIR Şoförlüğü", "(Berufskraftfahrer)")}
 
 def split_title(t):
     """Başlığın vurgulanacak kısmını <span> içine al (: sonrası veya son 2 kelime)."""
