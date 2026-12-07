@@ -427,7 +427,7 @@
                 var el = n.parentElement;
                 if (!el || el.closest("script,style")) continue;
                 var idx = Array.prototype.indexOf.call(el.childNodes, n);
-                items.push({ el: el, idx: idx, tr: t, single: el.childNodes.length === 1 });
+                items.push({ el: el, idx: idx, tr: t, orig: n.nodeValue, single: el.childNodes.length === 1 });
             }
             root.querySelectorAll("[placeholder]").forEach(function (i) { i.__phTr = i.__phTr || i.getAttribute("placeholder"); });
         });
@@ -451,7 +451,7 @@
         if (SAYFA_LANGS[lang] && !(window.SIRIUS_SAYFA || {})[lang] && !loading[lang]) {
             loading[lang] = 1;
             var sc = document.createElement("script");
-            sc.src = "i18n-sayfa-" + lang + ".js?v=v99";
+            sc.src = "i18n-sayfa-" + lang + ".js?v=v101";
             sc.onload = function () { if ((localStorage.getItem("sirius_lang") || "tr") === lang) apply(lang); };
             document.head.appendChild(sc);
         }
@@ -466,7 +466,9 @@
                 if (texts.length !== 1) return;
                 node = texts[0];
             }
-            var lead = node.nodeValue.match(/^\s*/)[0], tail = node.nodeValue.match(/\s*$/)[0];
+            var ov = it.orig || node.nodeValue;
+            if (lang === "tr" && it.orig) { node.nodeValue = it.orig; return; }
+            var lead = ov.match(/^\s*/)[0], tail = ov.match(/\s*$/)[0];
             node.nodeValue = lead + target + tail;
         });
         // birden çok parçaya bölünmüş başlık/paragraflar: bütün hâlinde çevir
@@ -474,7 +476,7 @@
         if (bol) {
             var gruplar = new Map();
             items.forEach(function (it) {
-                var h = it.el.closest && it.el.closest("h1,h2,h3,h4,p");
+                var h = it.el.closest && it.el.closest("h1,h2,h3,h4,p,label");
                 if (!h) return;
                 if (!gruplar.has(h)) gruplar.set(h, []);
                 gruplar.get(h).push(it);
@@ -486,7 +488,8 @@
                 lst.forEach(function (it, i) {
                     var node = it.el.childNodes[it.idx];
                     if (!node || node.nodeType !== 3) return;
-                    var lead = node.nodeValue.match(/^\s*/)[0], tail = node.nodeValue.match(/\s*$/)[0];
+                    var ov = it.orig || node.nodeValue;
+                    var lead = ov.match(/^\s*/)[0], tail = ov.match(/\s*$/)[0];
                     node.nodeValue = lead + v[i] + tail;
                 });
             });

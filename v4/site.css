@@ -559,3 +559,16 @@ h1,h2,.nx-h1,.nx-h2,.hero-title{overflow-wrap:anywhere;hyphens:auto}
 .nx-map-onay>i{font-size:2.6rem;color:#1A1F71}
 .nx-map-onay p{margin:0;max-width:320px;color:#475569;font-size:.95rem;line-height:1.55}
 .nx-map-onay a{font-size:.88rem;font-weight:700;color:#0091C2}
+
+/* Cayma hakkı kutusu (08.12) */
+.nx-hukuk{padding-top:0}
+.nx-widerruf{max-width:860px;margin:0 auto;background:#fff;border:1px solid var(--border-color);border-radius:16px}
+.nx-widerruf-in{padding:0 22px 20px;color:#475569;font-size:.92rem;line-height:1.65}
+.nx-widerruf-in h3{font-size:1.1rem;color:#1A1F71;margin:18px 0 8px}
+.nx-widerruf-in h4{font-size:.98rem;color:#1A1F71;margin:14px 0 6px}
+.nx-widerruf-in p{margin:0 0 10px}
+
+/* Form onay kutusu (08.12) */
+.form-onay{display:flex;gap:10px;align-items:flex-start;font-size:.85rem;line-height:1.5;color:#475569;margin:6px 0 4px;cursor:pointer}
+.form-onay input{margin-top:3px;width:18px;height:18px;flex:none;accent-color:#1A1F71}
+.form-onay a{color:#0091C2;font-weight:700}

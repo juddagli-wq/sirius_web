@@ -1487,6 +1487,7 @@ function initModalControls() {
             formData.append("E-posta", document.getElementById('form-email') ? document.getElementById('form-email').value : '');
             formData.append("Telefon", document.getElementById('form-phone') ? document.getElementById('form-phone').value : '');
             const isEmp = appForm.dataset.mode === 'employer';
+            formData.append("Datenschutz-Einwilligung", document.getElementById('form-onay') && document.getElementById('form-onay').checked ? "ja" : "nein");
             const v = id => (document.getElementById(id) ? document.getElementById(id).value : '');
             if (isEmp) {
                 formData.append("_subject", "İşveren görüşme talebi");
