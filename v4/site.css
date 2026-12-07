@@ -513,4 +513,4 @@ html[lang="de"] .footer-gn{display:block}
 .nx-meslek-ek{padding-top:8px}
 
 /* İki satırlı başlık (07.12): alt satır bir ton açık lacivert */
-.nx-h1 .nx-alt, .nx-h2 .nx-alt { display: block; color: #3B4199 !important; -webkit-text-fill-color: #3B4199 !important; }
+.nx-h1 .nx-alt, .nx-h2 .nx-alt { display: block; font-size: 0.6em; font-weight: 700; line-height: 1.25; margin-top: 6px; color: #3B4199 !important; -webkit-text-fill-color: #3B4199 !important; }
