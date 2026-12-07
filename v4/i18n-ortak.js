@@ -451,13 +451,14 @@
         if (SAYFA_LANGS[lang] && !(window.SIRIUS_SAYFA || {})[lang] && !loading[lang]) {
             loading[lang] = 1;
             var sc = document.createElement("script");
-            sc.src = "i18n-sayfa-" + lang + ".js?v=v94";
+            sc.src = "i18n-sayfa-" + lang + ".js?v=v95";
             sc.onload = function () { if ((localStorage.getItem("sirius_lang") || "tr") === lang) apply(lang); };
             document.head.appendChild(sc);
         }
         items.forEach(function (it) {
             var dict = LANGS[lang], sd = (window.SIRIUS_SAYFA || {})[lang];
-            var target = lang === "tr" ? it.tr : ((dict && dict[it.tr]) || (sd && sd[it.tr]) || null);
+            var ozel = it.el.getAttribute && it.el.getAttribute("data-ceviri");
+            var target = lang === "tr" ? it.tr : ((ozel && sd && sd[ozel]) || (dict && dict[it.tr]) || (sd && sd[it.tr]) || null);
             if (!target) return;
             var node = it.el.childNodes[it.idx];
             if (!node || node.nodeType !== 3) {
@@ -468,6 +469,28 @@
             var lead = node.nodeValue.match(/^\s*/)[0], tail = node.nodeValue.match(/\s*$/)[0];
             node.nodeValue = lead + target + tail;
         });
+        // birden çok parçaya bölünmüş başlık/paragraflar: bütün hâlinde çevir
+        var bol = lang !== "tr" && ((window.SIRIUS_SAYFA || {})[lang] || {}).__bolunmus;
+        if (bol) {
+            var gruplar = new Map();
+            items.forEach(function (it) {
+                var h = it.el.closest && it.el.closest("h1,h2,h3,h4,p");
+                if (!h) return;
+                if (!gruplar.has(h)) gruplar.set(h, []);
+                gruplar.get(h).push(it);
+            });
+            gruplar.forEach(function (lst) {
+                if (lst.length < 2) return;
+                var v = bol[lst.map(function (x) { return x.tr; }).join("|")];
+                if (!v || v.length !== lst.length) return;
+                lst.forEach(function (it, i) {
+                    var node = it.el.childNodes[it.idx];
+                    if (!node || node.nodeType !== 3) return;
+                    var lead = node.nodeValue.match(/^\s*/)[0], tail = node.nodeValue.match(/\s*$/)[0];
+                    node.nodeValue = lead + v[i] + tail;
+                });
+            });
+        }
         var tt = window.__trTitle || "", parca = tt.split(" | ");
         var tb = cevir(tt, lang) || (parca.length > 1 && cevir(parca[0], lang) ? cevir(parca[0], lang) + " | " + parca.slice(1).join(" | ") : null);
         document.title = lang === "tr" ? tt : (tb || tt);

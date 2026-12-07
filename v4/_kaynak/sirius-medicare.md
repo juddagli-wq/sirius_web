@@ -6,7 +6,7 @@ Dosya: `sirius-medicare.html`
 
 ## Sağlık Alanında Profesyoneller İçin Almanya'da Yeni Bir Kariyer, Muhteşem Gelecek
 
-**Sirius Medicare**, Almanya genelinde var olan yetişmiş insan kaynağı ihtiyacının karşılanması amacıyla sağlık kurumları ile dünya genelindeki sağlık uzmanlarını buluşturan *"uluslararası sektörel bir köprü"*dür.
+**Sirius Medicare**, Almanya genelinde var olan yetişmiş insan kaynağı ihtiyacının karşılanması amacıyla sağlık kurumları ile dünya genelindeki sağlık uzmanlarını buluşturan "uluslararası sektörel bir köprü"dür.
 
 Sağlık alanında uzmanlaşmış güvenilir partneriniz olarak; halihazırda sağlık sektöründe kariyere sahip olan veya kariyerine sağlık alanında yeni bir başlangıç yapmak isteyen tüm adaylar için nitelikli Almanya istihdam fırsatları sunuyoruz.
 
@@ -66,7 +66,7 @@ Fizyoterapist Programı ile niteliklerinize en uygun Almanya sağlık kurumları
 
 ---
 
-*UÇTAN UÇA DESTEK & REHBERLİK*
+*UÇTAN UCA DESTEK & REHBERLİK*
 
 ### Süreç Nasıl İşliyor?
 

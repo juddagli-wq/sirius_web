@@ -252,7 +252,7 @@ def card_html(c, num, page, numbered, ico_row=False):
     else:
         h.append('<div class="nx-card">')
     if numbered and num: h.append(f'<span class="nx-num">{esc(num)}</span>')
-    if label: h.append(f'<span class="nx-eyebrow">{esc(" · ".join(label))}</span>')
+    if label: h.append(f'<span class="nx-eyebrow">{esc(" · ".join(label).replace(chr(92)+"*", "*"))}</span>')
     if value: h.append(f'<p class="nx-value">{esc(value)}</p>')
     elif not label:
         h.append(f'<div class="nx-ico"><i class="fa-solid {icon_for(c["title"] + " " + (c.get("sub") or ""))}" aria-hidden="true"></i></div>')
