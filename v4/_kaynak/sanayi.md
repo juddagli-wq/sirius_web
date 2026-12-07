@@ -47,21 +47,6 @@ Almanya'da araç servisleri, elektrik firmaları, metal atölyeleri ve sanayi i�
 
 ---
 
-### İşverenlere sunduğumuz hizmetler
-
-- **İhtiyaç analizi:** Hangi meslekte, kaç kişiye ve hangi tarihe ihtiyacınız olduğunu birlikte belirliyoruz.
-- **Aday bulma ve ön eleme:** Kriterlerimize uyan adayları seçiyor ve size sunuyoruz.
-- **Mülakat organizasyonu:** Online mülakatları sizin takviminize göre planlıyoruz.
-- **Uyum eğitimi planı:** Kısmi denklik kararı olan çalışanlar için IHK veya HWK ile birlikte uyum eğitimi planını hazırlıyoruz.
-- **Mali desteklerin yönetimi:** Agentur für Arbeit'a yapılacak destek başvurularını hazırlıyor ve takip ediyoruz.
-- **Vize ve oturum izni:** Vize başvurusunu ve yabancılar dairesindeki işlemleri sizin adınıza takip ediyoruz.
-- **Varış ve yerleşme:** Çalışanı havalimanında karşılıyor, konaklama, ikamet kaydı, banka ve sigorta işlemlerinde destek oluyoruz.
-- **Mesleki Almanca:** Partner okullarımız ve deneyimli öğretmenlerimizle mesleğe yönelik Almanca kursları sunuyoruz.
-- **Oryantasyon ve uyum:** Çalışanı Alman iş kültürü, iş güvenliği kuralları ve çalışma düzeni hakkında bilgilendiriyoruz.
-- **İşe başladıktan sonra takip:** İlk aylarda hem sizinle hem de çalışanla düzenli olarak görüşüyor, olası sorunları erkenden çözüyoruz.
-
----
-
 ### Kalıcı kadrolar
 
 Bir çalışanın yeni bir ülkede kalıcı olması, işin yanı sıra hayatının geri kalanının da düzene girmesine bağlıdır. Dil eğitimi, oryantasyon ve yerleşme desteği sayesinde çalışanlarımız bölgenize uyum sağlar ve firmanızda uzun yıllar kalır.
