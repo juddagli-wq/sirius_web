@@ -326,19 +326,19 @@ Belgeler eksiksiz olduğunda yetkili makam önce Vereinbarung’u (anlaşmayı) 
 
 03
 
-3 hafta
+2 hafta
 
 #### Elçilik randevusu
 
-Ön onay (Vorabzustimmung) ile aday, üç hafta içinde elçilikte vize randevusu alır.
+Ön onay (Vorabzustimmung) ile aday, iki hafta içinde elçilikte vize randevusu alır.
 
 04
 
-~2 hafta
+1 hafta
 
 #### Vize kararı
 
-Eksiksiz başvurudan sonra elçilik vizeyi genellikle iki hafta içinde karara bağlar.
+Eksiksiz başvurudan sonra elçilik vizeyi genellikle bir hafta içinde karara bağlar.
 
 Başvuruyu yabancılar dairesine sizin vekaletinizle biz hazırlarız; aile birleşimi de aynı başvuruyla yapılabilir. Süreler yasal hedef sürelerdir, vize garantisi anlamına gelmez.
 
