@@ -1,10 +1,10 @@
-# Denklik Başvurusu (Bescheid) | Sirius Global
+# Denklik Başvurusu | Sirius Global
 
 Dosya: `denklik-basvurusu.html`
 
 *HİZMETLER VE BİLGİLER*
 
-## Denklik Başvurusu (Bescheid)
+## Denklik Başvurusu
 
 Almanya'da doktorluk, hemşirelik ve diğer sağlık mesleklerini icra edebilmek için mesleki denklik (Anerkennung) başvurusu yapmanız gerekmektedir. Uzman ekibimizle sürecinizi hızlandırıyoruz.
 
