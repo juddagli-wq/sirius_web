@@ -276,7 +276,7 @@ Denklik ön değerlendirmesi ve dil kursu aynı anda başlar.
 
 #### Vorstellung
 
-Uygun adaylar size işveren olarak tanıtılır.
+Sizin seçtiğiniz adaylarla mülakat yapılır.
 
 04
 
