@@ -26,7 +26,7 @@ Sirius Global olarak; doktorlar, hekimler, hemşireler ve alanında uzman profes
 
 #### Etik İşe Alım (Fair Recruitment)
 
-Dünya Sağlık Örgütü (WHO) ve Almanya Gütesiegel standartlarına uygun etik, adil ve şeffaf aday süreçleri yürütürüz.
+Aday süreçlerimizi, Dünya Sağlık Örgütü'nün (WHO) uluslararası sağlık personeli istihdamına ilişkin ilkelerini ve Almanya'daki adil işe alım standartlarını rehber alarak etik, adil ve şeffaf bir şekilde yürütürüz.
 
 #### Kaliteli Dil & Mesleki Eğitim
 
