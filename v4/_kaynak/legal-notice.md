@@ -6,7 +6,7 @@ Dosya: `legal-notice.html`
 
 ## Legal Notice
 
-Information according to § 5 TMG (German Telemedia Act) and § 55 Abs. 2 RStV
+Information according to § 5 DDG (German Digital Services Act)
 
 ### Sirius Global GmbH
 
@@ -31,7 +31,7 @@ CEO / Geschäftsführerin
 **Register Court:** Essen Local Court (Amtsgericht Essen)
 **VAT Identification Number (USt-IdNr. / Tax ID):** DE362023214
 
-### Responsible for Content (§ 5 TMG & § 55 Abs. 2 RStV)
+### Responsible for Content (§ 18 Para. 2 MStV, German Interstate Media Treaty)
 
 **Yasemin Acar**
 Katernberger Straße 107, 45327 Essen, Deutschland
@@ -42,7 +42,7 @@ We are not willing or obliged to participate in dispute resolution proceedings b
 
 ### Liability for Contents & Links
 
-As a service provider, we are responsible for our own content on these pages in accordance with the general laws pursuant to § 7 Para. 1 TMG (German Telemedia Act). However, according to §§ 8 to 10 TMG, we are not obliged as a service provider to monitor transmitted or stored third-party information or to investigate circumstances that indicate illegal activity.
+As a service provider, we are responsible for our own content on these pages in accordance with the general laws pursuant to § 7 Para. 1 DDG. However, according to §§ 8 to 10 DDG, we are not obliged as a service provider to monitor transmitted or stored third-party information or to investigate circumstances that indicate illegal activity.
 
 ### Concept, Design & Implementation
 

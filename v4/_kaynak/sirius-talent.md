@@ -93,7 +93,7 @@ Size en uygun modeli birlikte belirleyelim; bizimle iletişime geçin.
 
 ÖNCELİĞİMİZ
 
-#### Faire Anwerbung: Etik İşe Alım
+#### Etik İşe Alım
 
 - Adayların motivasyonu ve nitelikleri kurumunuzun ihtiyaçlarıyla özenle eşleştirilir
 - Amaç sadece Almanya’ya giriş değil, ekibinizde kalıcı bir başlangıçtır

@@ -26,9 +26,9 @@ Beim Aufrufen unserer Website werden automatisch Informationen durch den Browser
 
 Wenn Sie uns per Kontaktformular oder Bewerbungsformular Anfragen zukommen lassen, werden Ihre Angaben (Name, E-Mail, Telefonnummer, Qualifikationen, CV-Upload) zwecks Bearbeitung der Anfrage und für den Fall von Anschlussfragen bei uns gespeichert. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Vertragsanbahnung / Bewerbungsverfahren).
 
-### 3. Cookies & Einwilligungsverwaltung (TTDSG)
+### 3. Cookies & Einwilligungsverwaltung (TDDDG)
 
-Unsere Website nutzt technisch notwendige Cookies, um die Funktion der Navigation und Formulare zu gewährleisten (Art. 6 Abs. 1 lit. f DSGVO). Analyse- oder Marketing-Cookies werden erst nach Ihrer ausdrücklichen Einwilligung über unser Cookie-Banner gesetzt (Art. 6 Abs. 1 lit. a DSGVO / § 25 Abs. 1 TTDSG). Sie können Ihre Einwilligung jederzeit widerrufen.
+Unsere Website nutzt technisch notwendige Cookies, um die Funktion der Navigation und Formulare zu gewährleisten (Art. 6 Abs. 1 lit. f DSGVO). Analyse- oder Marketing-Cookies werden erst nach Ihrer ausdrücklichen Einwilligung über unser Cookie-Banner gesetzt (Art. 6 Abs. 1 lit. a DSGVO / § 25 Abs. 1 TDDDG). Sie können Ihre Einwilligung jederzeit widerrufen.
 
 ### 4. Ihre Rechte als betroffene Person (Art. 15-21 DSGVO)
 

@@ -30,7 +30,7 @@ Aday süreçlerimizi, Dünya Sağlık Örgütü'nün (WHO) uluslararası sağlı
 
 #### Kaliteli Dil & Mesleki Eğitim
 
-Sirius Akademi bünyesinde A1'den C1 FSP tıp Almancasına kadar anadili Almanca olan sertifikalı eğitmenlerle çalışırız.
+Partner dil okulumuzla A1'den C1 FSP tıp Almancasına kadar anadili Almanca olan sertifikalı eğitmenlerle çalışırız.
 
 #### Şeffaflık ve Dürüstlük
 
