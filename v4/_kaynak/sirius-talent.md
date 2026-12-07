@@ -318,11 +318,11 @@ Yetkili makam, belgeler eksiksiz olduğunda denklik başvurusunu genellikle 2 il
 
 02
 
-1 hafta
+2 hafta
 
 #### Bundesagentur für Arbeit onayı
 
-Çalışma izni için BA onayı bir hafta içinde verilir; bu sürede yanıt gelmezse onay verilmiş sayılır.
+Çalışma izni için BA onayı iki hafta içinde verilir; bu sürede yanıt gelmezse onay verilmiş sayılır.
 
 03
 
