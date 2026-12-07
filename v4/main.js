@@ -1172,8 +1172,8 @@ function showCookieBanner(force = false) {
         banner.innerHTML = `
             <div class="container cookie-banner-inner">
                 <div class="cookie-text">
-                    <strong><i class="fa-solid fa-cookie-bite" style="color: var(--brand-orange);" aria-hidden="true"></i> ${siriusUI('ck_title')}</strong><br>
-                    ${siriusUI('ck_text')}
+                    <strong><i class="fa-solid fa-cookie-bite" style="color: var(--brand-orange);" aria-hidden="true"></i> <span class="ck-title">${siriusUI('ck_title')}</span></strong><br>
+                    <span class="ck-text">${siriusUI('ck_text')}</span>
                 </div>
                 <div class="cookie-actions">
                     <button class="btn btn-outline" style="padding: 10px 18px; font-size: 0.88rem;" id="btn-cookie-essential" type="button">${siriusUI('ck_ess')}</button>
@@ -1183,6 +1183,18 @@ function showCookieBanner(force = false) {
         `;
 
         document.body.appendChild(banner);
+        // dil değişince bant metnini güncelle
+        document.addEventListener('click', (e) => {
+            const b = e.target.closest && e.target.closest('.lang-btn, .lang-option-btn');
+            if (!b || !document.body.contains(banner)) return;
+            setTimeout(() => {
+                banner.querySelector('.ck-title').textContent = siriusUI('ck_title');
+                banner.querySelector('.ck-text').innerHTML = siriusUI('ck_text');
+                banner.querySelector('#btn-cookie-essential').textContent = siriusUI('ck_ess');
+                banner.querySelector('#btn-cookie-accept').textContent = siriusUI('ck_all');
+                banner.setAttribute('aria-label', siriusUI('ck_title'));
+            }, 0);
+        });
 
         document.getElementById('btn-cookie-accept')?.addEventListener('click', () => {
             localStorage.setItem('sirius_cookie_consent', 'accepted_all');

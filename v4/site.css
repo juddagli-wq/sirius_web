@@ -533,3 +533,22 @@ html[lang="de"] .footer-gn{display:block}
   .hb-txt h1::after{width:40px;height:3px;margin-top:12px}
   .hb-txt p{font-size:.82rem !important;line-height:1.5}
 }
+
+/* Mobil düzeltmeler (07.12) */
+html{overflow-x:clip}
+.lang-selector-dropdown.open .lang-dropdown-menu,.lang-selector-dropdown:focus-within .lang-dropdown-menu{opacity:1;visibility:visible;transform:translateY(0)}
+.hp-lang-m{display:none}
+@media(max-width:992px){
+  .hp-lang-m{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid var(--border-color)}
+  .hp-lang-m .lang-option-btn{justify-content:center;padding:9px 0;border:1px solid var(--border-color);font-weight:700;font-size:.85rem;color:var(--text-primary)}
+  .hp-lang-m .lang-option-btn.active{background:#1A1F71;border-color:#1A1F71;color:#fff}
+}
+.marquee-strip{overflow:hidden}
+h1,h2,.nx-h1,.nx-h2,.hero-title{overflow-wrap:anywhere;hyphens:auto}
+@media(max-width:600px){
+  .footer-grid{grid-template-columns:1fr!important;gap:28px}
+  .footer-grid a,.footer-grid p{overflow-wrap:anywhere}
+  .ws-grid{grid-template-columns:minmax(0,1fr)}
+  .g-chain{transform:scale(.7);transform-origin:center}
+  #contact-modal .modal-container{width:calc(100% - 24px);padding:28px 18px;border-radius:20px}
+}
