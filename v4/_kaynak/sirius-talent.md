@@ -334,11 +334,11 @@ Yetkili makam, belgeler eksiksiz olduğunda denklik başvurusunu genellikle 2 il
 
 04
 
-~3 hafta
+~2 hafta
 
 #### Vize kararı
 
-Eksiksiz başvurudan sonra elçilik vizeyi genellikle üç hafta içinde karara bağlar.
+Eksiksiz başvurudan sonra elçilik vizeyi genellikle iki hafta içinde karara bağlar.
 
 Başvuruyu yabancılar dairesine sizin vekaletinizle biz hazırlarız; aile birleşimi de aynı başvuruyla yapılabilir. Süreler yasal hedef sürelerdir, vize garantisi anlamına gelmez.
 
