@@ -398,8 +398,10 @@ def build_page(name):
         if os.path.exists(xp) and name in EK_BEFORE and any(EK_BEFORE[name] in l for l in ls):
             parts.append(open(xp, encoding="utf-8").read())
         # ekip bölümü: "Essen Genel Merkezimiz" bölümünden önce
+        # 07.12: kullanıcı isteğiyle gizlendi; _ekip_hakkimizda.html yedek olarak duruyor, geri koymak için True yap
+        EKIP_GOSTER = False
         ep = os.path.join(HERE, "_ekip_" + name + ".html")
-        if os.path.exists(ep) and any("Essen Genel Merkezimiz" in l for l in ls):
+        if EKIP_GOSTER and os.path.exists(ep) and any("Essen Genel Merkezimiz" in l for l in ls):
             parts.append(open(ep, encoding="utf-8").read())
         h = [f'<section class="nx-section{" nx-alt" if alt else ""}"><div class="nx-wrap">']
         if tag or h2:
