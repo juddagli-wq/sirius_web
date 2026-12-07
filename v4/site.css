@@ -500,3 +500,7 @@ a.ws-card:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(26,31,113
 .nx-h1 span, .nx-h2 span, .ms-h2 span, .hb-txt h1 span, .section-title span, .hero-title .highlight {
   color: inherit !important; background: none !important; -webkit-text-fill-color: currentColor !important;
 }
+
+/* Almanca sayfada footer'da cinsiyet-nötr dil notu (07.12) – telif çizgisinin üstünde, sadece DE */
+.footer-gn{display:none;font-size:.76rem;line-height:1.5;color:#64748B;max-width:820px;margin:0 0 14px}
+html[lang="de"] .footer-gn{display:block}
