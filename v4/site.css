@@ -553,3 +553,9 @@ h1,h2,.nx-h1,.nx-h2,.hero-title{overflow-wrap:anywhere;hyphens:auto}
   #contact-modal .modal-container{width:calc(100% - 24px);padding:28px 18px;border-radius:20px}
 }
 @media(max-width:600px){#contact-modal [style*="grid-template-columns: 1fr 1fr"]{grid-template-columns:1fr!important}}
+
+/* Harita onayı (DSGVO 2 tık, 08.12) */
+.nx-map-onay{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:28px;background:linear-gradient(160deg,#F5FBFF,#E6F5FC)}
+.nx-map-onay>i{font-size:2.6rem;color:#1A1F71}
+.nx-map-onay p{margin:0;max-width:320px;color:#475569;font-size:.95rem;line-height:1.55}
+.nx-map-onay a{font-size:.88rem;font-weight:700;color:#0091C2}

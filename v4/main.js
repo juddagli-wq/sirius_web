@@ -1683,3 +1683,18 @@ document.addEventListener('click', function (e) {
     document.querySelectorAll('.hp-has.open').forEach(x => { x.classList.remove('open'); x.firstElementChild.setAttribute('aria-expanded', 'false'); });
     if (o) { li.classList.add('open'); t.setAttribute('aria-expanded', 'true'); }
 });
+
+/* Harita: yalnız onayla yükle (DSGVO, 08.12) */
+document.addEventListener('click', (e) => {
+    const b = e.target.closest('.nx-map-onay button');
+    if (!b) return;
+    const box = b.closest('.nx-map-onay');
+    const f = document.createElement('iframe');
+    f.className = 'nx-hero-img nx-hero-map';
+    f.src = box.dataset.src;
+    f.title = 'Sirius Global Essen – Google Maps';
+    f.loading = 'lazy';
+    f.referrerPolicy = 'no-referrer-when-downgrade';
+    f.allowFullscreen = true;
+    box.replaceWith(f);
+});

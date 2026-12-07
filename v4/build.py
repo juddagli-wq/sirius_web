@@ -393,7 +393,8 @@ def build_page(name):
             if rem: h.append(blocks_html(rem, name))
             h.append("</div>")
             if img and img.startswith("map:"):
-                h.append(f'<div><iframe class="nx-hero-img nx-hero-map" src="https://maps.google.com/maps?q={img[4:]}&z=15&output=embed" title="Sirius Global Essen – Google Haritalar" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>')
+                # DSGVO: harita ancak ziyaretçi onaylayınca yüklenir (2 tık), 08.12
+                h.append(f'<div><div class="nx-hero-img nx-hero-map nx-map-onay" data-src="https://maps.google.com/maps?q={img[4:]}&z=15&output=embed"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i><p>Haritayı yüklediğinizde Google’a veri (ör. IP adresiniz) aktarılır.</p><button type="button" class="nx-btn">Haritayı yükle</button><a href="https://www.google.com/maps/search/?api=1&query={img[4:]}" target="_blank" rel="noopener">Google Haritalar’da aç</a></div></div>')
             elif img: h.append(f'<div><img class="nx-hero-img" src="{img}" alt="{esc(h2 or title)}"></div>')
             h.append("</div></div></section>")
             parts.append("".join(h)); continue
