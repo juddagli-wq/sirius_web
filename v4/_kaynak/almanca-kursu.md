@@ -151,6 +151,6 @@ Anadili Almanca olan öğretmenlerle birebir veya küçük gruplarda konuşma pr
 
 ---
 
-### Ücretsiz seviye belirleme ve danışmanlık
+### Ücretsiz seviye belirleme
 
 Almanca seviyenizi ve hedefinizi öğrenelim, size en uygun programı birlikte belirleyelim. Aşağıdaki formu doldurun, danışmanlarımız sizinle iletişime geçsin.
