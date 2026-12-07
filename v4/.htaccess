@@ -41,6 +41,17 @@ AddType font/woff2 .woff2
 
 RewriteEngine On
 RewriteRule ^favicon\.ico$ /favicon-32.png [L]
+# Yeni sitenin kaldırılan eski sayfaları (08.12)
+RewriteRule ^denklik-tamamlama\.html$ /denklik-basvurusu.html [R=301,L,NC]
+RewriteRule ^tesvik-basvurusu\.html$ /isveren-bulma.html [R=301,L,NC]
+RewriteRule ^sinava-yonlendirme\.html$ /denklik-basvurusu.html [R=301,L,NC]
+RewriteRule ^urkunde-alinmasi\.html$ /oryantasyon.html [R=301,L,NC]
+RewriteRule ^resmi-daireler\.html$ /oryantasyon.html [R=301,L,NC]
+RewriteRule ^sirius-home\.html$ /konaklama.html [R=301,L,NC]
+RewriteRule ^sirius-medicare\.html$ /sirius-hemsirelik.html [R=301,L,NC]
+RewriteRule ^sirius-saglik-meslekleri\.html$ /sirius-hemsirelik.html [R=301,L,NC]
+RewriteRule ^kariyer-firsatlari\.html$ / [R=301,L,NC]
+
 # --- Eski WordPress adresleri -> yeni site (301) ---
 # Kanonik host: https + www yok (karar sizin; tersi de olabilir)
 RewriteCond %{HTTPS} off [OR]
@@ -55,9 +66,9 @@ RewriteRule ^aile-birlesimi-danismanligi/?$ /vize.html [R=301,L,NC]
 RewriteRule ^aile-birlesimi-icin-almanca/?$ /almanca-kursu.html [R=301,L,NC]
 RewriteRule ^akademi-2/?$ /almanca-kursu.html [R=301,L,NC]
 RewriteRule ^akademi/?$ /almanca-kursu.html [R=301,L,NC]
-RewriteRule ^alanlar-uzmanliklar/?$ /sirius-saglik-meslekleri.html [R=301,L,NC]
+RewriteRule ^alanlar-uzmanliklar/?$ /sirius-hemsirelik.html [R=301,L,NC]
 RewriteRule ^alanlar-uzmanliklar/diger-branslar/?$ / [R=301,L,NC]
-RewriteRule ^alanlar-uzmanliklar/saglik-profesyonelleri/?$ /sirius-saglik-meslekleri.html [R=301,L,NC]
+RewriteRule ^alanlar-uzmanliklar/saglik-profesyonelleri/?$ /sirius-hemsirelik.html [R=301,L,NC]
 RewriteRule ^alanlarimiz/?$ / [R=301,L,NC]
 RewriteRule ^b2-almanca/?$ /almanca-kursu.html [R=301,L,NC]
 RewriteRule ^basvuru-formu/?$ /iletisim.html [R=301,L,NC]
