@@ -80,14 +80,6 @@ Bildungsgutschein başvurusu bürokratik ve detaylı bir süreçtir. Sirius Glob
 
 ---
 
-### Bildungsgutschein ile C/CE Ehliyeti ve Mesleki Yeterlilik
-
-#### Bildungsgutschein nedir?
-
-Bildungsgutschein (eğitim çeki), Alman İş Ajansı'nın (Agentur für Arbeit) mesleki eğitim için verdiği bir destektir. Başvurunuz onaylanırsa eğitim masraflarınız devlet tarafından karşılanır. TIR şoförlüğü Almanya'da en çok ihtiyaç duyulan meslekler arasında olduğu için C/CE ehliyeti ve mesleki şoförlük yeterliliği (Kod 95) eğitimleri bu desteğin en sık kullanıldığı alanlardandır.
-
----
-
 ### Sirius Global ile adım adım süreç
 
 - **Almanya'ya varış ve ikamet:** Sizi havalimanında karşılıyor, konaklamanızı ayarlıyor ve ikamet kaydınızı (Anmeldung) yaptırıyoruz.
