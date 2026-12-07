@@ -37,7 +37,7 @@ Bunun için tek yapmanız gereken başvurunuzu tamamlamak. Size uygun eyaleti, d
 
 ### Almanya’da Size Uygun Eyaleti ve İşvereni Bulun
 
-Hemşirelik, fizyoterapi ve ergoterapi için Alman makamlarının ve sağlık kurumlarının standartlarına uygun, mesleğe özel hizmet sunuyoruz.
+Sağlık alanında uzman kişiler için Alman makamlarının ve sağlık kurumlarının standartlarına uygun, mesleğe özel hizmet sunuyoruz.
 
 ### İstihdam Başvurusu
 
