@@ -15,15 +15,6 @@ Sirius Global olarak, kendi dil okulumuz ve deneyimli öğretmenlerimizle sizi h
 
 ---
 
-### Kimler için?
-
-- Almanya'da diploma denkliği almak isteyen hemşireler, fizyoterapistler, ergoterapistler ve diğer sağlık çalışanları,
-- Almanya'da hekim olarak çalışmayı hedefleyen doktorlar ve diş hekimleri,
-- Hemşirelik veya hemşire yardımcılığı Ausbildung'una başlayacak adaylar,
-- Almanya'da zaten çalışan ve Almancasını mesleki açıdan geliştirmek isteyen sağlık profesyonelleri.
-
----
-
 *KURSLAR & ÜCRETLER*
 
 ### A1’den B2’ye Mesleğinize Özel Almanca
