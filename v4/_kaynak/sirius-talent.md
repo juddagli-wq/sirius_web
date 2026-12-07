@@ -310,11 +310,11 @@ Tüm vize süreçlerini hızlandırılmış nitelikli işgücü prosedürüyle y
 
 01
 
-2–5 ay
+1–2 ay
 
-#### Denklik
+#### § 81a Ön Onayı (Vorabzustimmung)
 
-Yetkili makam, belgeler eksiksiz olduğunda denklik başvurusunu genellikle 2 ila 5 ay arasında karara bağlar.
+Belgeler eksiksiz olduğunda yetkili makam önce Vereinbarung’u (anlaşmayı) gönderir ve dosyayı yetkili bir memura atar. Memur, çalışma izni için gereken son belgeleri tamamlar ve başvuruyu Agentur für Arbeit’a (iş ajansı) iletir. Çalışma izni onaylandıktan sonra iki hafta içinde ön onay gönderilir.
 
 02
 
