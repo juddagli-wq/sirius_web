@@ -47,25 +47,7 @@ Almanya'da araç servisleri, elektrik firmaları, metal atölyeleri ve sanayi i�
 
 ---
 
-### Kalıcı kadrolar
-
-Bir çalışanın yeni bir ülkede kalıcı olması, işin yanı sıra hayatının geri kalanının da düzene girmesine bağlıdır. Dil eğitimi, oryantasyon ve yerleşme desteği sayesinde çalışanlarımız bölgenize uyum sağlar ve firmanızda uzun yıllar kalır.
-
-#### İşverenlerin sık sorduğu sorular
-
-#### Kısmi denklik kararıyla gelen bir çalışan ne iş yapabilir?
-
-Çalışan, kendisinin yeterli olduğu alanlarda firmanızda çalışabilir. Eksik olduğu konuları uyum eğitimi sırasında öğrenir. Hangi görevleri vereceğinize, denklik kararına bakarak siz karar verirsiniz.
-
-#### Uyum eğitimi ne kadar sürer?
-
-Bu, denklik kararında belirtilen eksiklere bağlıdır. Eğitim planını IHK veya HWK ile birlikte hazırlıyor ve size gerçekçi bir zaman planı sunuyoruz.
-
-#### Kaynakçılar Almanya'da hemen kaynak yapabilir mi?
-
-Almanya'da birçok iş için meslek belgesine ek olarak geçerli bir kaynakçı sertifikası da gerekir. Adayın mevcut sertifikalarını kontrol ediyor ve gerekirse sertifika sınavına hazırlanmasını organize ediyoruz.
-
-#### Personel ihtiyacınızı konuşalım
+### Personel ihtiyacınızı konuşalım
 
 Firmanızın ihtiyaçlarını öğrenmek ve size özel bir plan hazırlamak için hemen görüşme talep edin.
 
