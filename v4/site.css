@@ -526,7 +526,7 @@ html[lang="de"] .footer-gn{display:block}
 
 /* Mobil ana sayfa girişi (07.12, kullanıcı isteği): fotoğraf net, küçük başlık kızın solunda */
 @media(max-width:768px){
-  .hb-banner{min-height:440px !important;align-items:center;background:linear-gradient(90deg,rgba(255,255,255,.78) 0%,rgba(255,255,255,.55) 38%,rgba(255,255,255,0) 58%),url(img/hero-sirius-3.webp) 82% center/cover no-repeat !important}
+  .hb-banner{min-height:440px !important;align-items:center;background:linear-gradient(90deg,rgba(255,255,255,.78) 0%,rgba(255,255,255,.55) 38%,rgba(255,255,255,0) 58%),url(img/hero-sirius-3.webp) 70% center/cover no-repeat !important}
   .hb-banner::before{display:none !important}
   .hb-txt{max-width:56% !important;padding:28px 0 80px !important}
   .hb-txt h1{font-size:clamp(1.15rem,5vw,1.6rem) !important;line-height:1.2;margin-bottom:10px}
