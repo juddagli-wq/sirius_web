@@ -21,7 +21,7 @@ Almanya’da yeni bir sayfa açmaya hazır mısınız?
 
 #### Mesleki Yeterlilik ve Denklik Ön Değerlendirmesi
 
-Ülkenizde hemşirelik, fizyoterapi veya ergoterapi alanında başarıyla tamamladığınız bir diplomanız var mı?
+Ülkenizde sağlık alanında başarıyla tamamladığınız bir diplomanız var mı?
 
 #### Sağlık Alanındaki Mesleki Deneyiminiz
 
@@ -41,7 +41,7 @@ Sağlık alanında uzman kişiler için Alman makamlarının ve sağlık kurumla
 
 ### İstihdam Başvurusu
 
-Almanya’da hemşire, fizyoterapist ve ergoterapist açığı her geçen gün büyüyor. Yurt dışında diploma veya tecrübe sahibi sağlık profesyonelleri için bu, yüksek standartlı ve süresiz kariyer fırsatları demek.
+Almanya’da sağlık alanında uzman kişi açığı her geçen gün büyüyor. Yurt dışında diploma veya tecrübe sahibi sağlık profesyonelleri için bu, yüksek standartlı ve süresiz kariyer fırsatları demek.
 
 ---
 
@@ -54,7 +54,7 @@ Sirius Global olarak, Almanya sağlık sektörüne attığınız ilk adımdan i�
 #### B2 Almanca ve Mesleki Almanca Kursları
 
 - A1’den B2’ye Almanca kursları
-- Hemşirelik, fizyoterapi ve ergoterapiye özel mesleki Almanca
+- Sağlık alanında uzman kişilere özel mesleki Almanca
 - Sınava ve Almanya’daki ilk iş gününe hazırlık
 
 #### Denklik Ön Başvurusu
