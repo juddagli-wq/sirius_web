@@ -524,11 +524,12 @@ html[lang="de"] .footer-gn{display:block}
 .hp-menu>a,.hp-has>a{font-size:.98rem}
 @media (max-width:1060px){ .hp-nav-in{min-height:76px} .hp-logo img{height:50px} }
 
-/* Mobil ana sayfa girişi (07.12, kullanıcı isteği): fotoğraf üstte net (beyaz perde yok), başlık altında */
+/* Mobil ana sayfa girişi (07.12, kullanıcı isteği): fotoğraf net, küçük başlık kızın solunda */
 @media(max-width:768px){
-  .hb-banner{display:block;min-height:0 !important;background:#fff !important}
-  .hb-banner::before{content:"" !important;display:block !important;position:static !important;inset:auto !important;width:100%;aspect-ratio:4/3;background:url(img/hero-sirius-3.webp) 80% 20%/cover no-repeat !important}
-  .hb-txt{padding:28px 0 90px !important;max-width:none}
-  .hb-txt h1{font-size:clamp(1.7rem,6.6vw,2.2rem)}
-  .hb-txt p{font-size:1.02rem}
+  .hb-banner{min-height:440px !important;align-items:center;background:linear-gradient(90deg,rgba(255,255,255,.78) 0%,rgba(255,255,255,.55) 38%,rgba(255,255,255,0) 58%),url(img/hero-sirius-3.webp) 82% center/cover no-repeat !important}
+  .hb-banner::before{display:none !important}
+  .hb-txt{max-width:56% !important;padding:28px 0 80px !important}
+  .hb-txt h1{font-size:clamp(1.15rem,5vw,1.6rem) !important;line-height:1.2;margin-bottom:10px}
+  .hb-txt h1::after{width:40px;height:3px;margin-top:12px}
+  .hb-txt p{font-size:.82rem !important;line-height:1.5}
 }
