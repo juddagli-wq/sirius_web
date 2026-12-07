@@ -507,3 +507,7 @@ html[lang="de"] .footer-gn{display:block}
 
 /* Başlıkların üstündeki mavi etiket kutuları kaldırıldı (07.12, kullanıcı isteği; ör. "Sirius Hekimlik Kariyeri") */
 .nx-tag, .section-tag { display: none !important; }
+
+/* Sağlık Personelleri: meslek kartları giriş bölümünün devamı gibi – aradaki çizgi yok (07.12) */
+.nx-hero:has(+ .nx-meslek-ek){border-bottom:0;padding-bottom:28px}
+.nx-meslek-ek{padding-top:8px}
