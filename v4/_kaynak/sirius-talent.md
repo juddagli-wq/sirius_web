@@ -31,7 +31,7 @@ Adayın kendi ülkesindeki seçiminden dil eğitimine, denklikten vizeye, Almany
 
 #### Adaylarımızın geldiği ülkeler
 
-Türkiye · El Salvador · Özbekistan · Arnavutluk · Kuzey Makedonya · Moldova · Mısır · Tunus · Fas · Cezayir · Kenya · İran · Azerbaycan · Türkmenistan · Afganistan · Hindistan · Sri Lanka · Nepal · Pakistan · Vietnam
+Türkiye · El Salvador · Özbekistan · Arnavutluk · Kuzey Makedonya · Moldova · Mısır · Tunus · Fas · Cezayir · Kenya · İran · Irak · Gürcistan · Azerbaycan · Türkmenistan · Afganistan · Hindistan · Sri Lanka · Nepal · Pakistan · Vietnam
 
 #### Neyi temsil ediyoruz?
 
