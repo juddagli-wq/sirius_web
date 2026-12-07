@@ -514,3 +514,6 @@ html[lang="de"] .footer-gn{display:block}
 
 /* İki satırlı başlık (07.12): alt satır bir ton açık lacivert */
 .nx-h1 .nx-alt, .nx-h2 .nx-alt { display: block; font-size: 0.6em; font-weight: 700; line-height: 1.25; margin-top: 6px; color: #3B4199 !important; -webkit-text-fill-color: #3B4199 !important; }
+
+/* Alt sayfalarda menüde Ana Sayfa butonu (07.12) */
+.hp-menu .hp-home i { margin-right: 4px; }
