@@ -77,4 +77,4 @@ Sirius Medicare ile Almanya sağlık sektörüne ilk adımı attığınız andan
 - Almanya Klinikleri ve Hastaneleri ile Doğrudan İş Sözleşmesi
 - Vize, Karşılama ve Sirius Home Konaklama Rehberliği
 
-[Buton: Ücretsiz Danışmanlık Alın]
+[Buton: Bilgi Alın]

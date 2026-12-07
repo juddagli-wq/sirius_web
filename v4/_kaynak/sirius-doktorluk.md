@@ -79,4 +79,4 @@ Almanya sağlık sektörüne ilk adımı attığınız andan klinikte göreve ba
 - Ärztekammer / Zahnärztekammer üyeliği, Ärzteversorgung ve mesleki sigorta
 - Ehliyet dönüştürme ve aile birleşimi
 
-[Buton: Ücretsiz Danışmanlık Alın]
+[Buton: Bilgi Alın]

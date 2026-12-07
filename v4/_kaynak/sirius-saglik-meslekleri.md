@@ -179,4 +179,4 @@ Sirius Global olarak, Almanya sağlık sektörüne attığınız ilk adımdan i�
 - Oturum izni, vergi ve sosyal güvenlik numarası
 - Aile birleşimi ve entegrasyon
 
-[Buton: Ücretsiz Danışmanlık Alın]
+[Buton: Bilgi Alın]
