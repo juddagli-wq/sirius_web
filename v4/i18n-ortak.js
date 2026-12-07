@@ -431,6 +431,19 @@
             }
             root.querySelectorAll("[placeholder]").forEach(function (i) { i.__phTr = i.__phTr || i.getAttribute("placeholder"); });
         });
+        // sekme başlığı, görsel açıklamaları ve erişilebilirlik etiketleri
+        if (!window.__trTitle) window.__trTitle = document.title;
+        document.querySelectorAll("[aria-label],img[alt],[title]").forEach(function (e) {
+            if (e.closest(".sirius-ai-chat-window,.sirius-ai-chat-trigger")) return;
+            if (e.__attrTr) return;
+            e.__attrTr = {};
+            ["aria-label", "alt", "title"].forEach(function (a) { var v = e.getAttribute(a); if (v && /[A-Za-zÇĞİÖŞÜçğıöşü]/.test(v)) e.__attrTr[a] = v; });
+        });
+    }
+    function cevir(t, lang) {
+        if (lang === "tr" || !t) return t;
+        var dd = LANGS[lang], ss = (window.SIRIUS_SAYFA || {})[lang];
+        return (dd && dd[t]) || (ss && ss[t]) || null;
     }
 
     var SAYFA_LANGS = { de: 1, en: 1, fr: 1, ar: 1, fa: 1 }, loading = {};
@@ -438,7 +451,7 @@
         if (SAYFA_LANGS[lang] && !(window.SIRIUS_SAYFA || {})[lang] && !loading[lang]) {
             loading[lang] = 1;
             var sc = document.createElement("script");
-            sc.src = "i18n-sayfa-" + lang + ".js?v=v92";
+            sc.src = "i18n-sayfa-" + lang + ".js?v=v93";
             sc.onload = function () { if ((localStorage.getItem("sirius_lang") || "tr") === lang) apply(lang); };
             document.head.appendChild(sc);
         }
@@ -454,6 +467,13 @@
             }
             var lead = node.nodeValue.match(/^\s*/)[0], tail = node.nodeValue.match(/\s*$/)[0];
             node.nodeValue = lead + target + tail;
+        });
+        var tt = window.__trTitle || "", parca = tt.split(" | ");
+        var tb = cevir(tt, lang) || (parca.length > 1 && cevir(parca[0], lang) ? cevir(parca[0], lang) + " | " + parca.slice(1).join(" | ") : null);
+        document.title = lang === "tr" ? tt : (tb || tt);
+        document.querySelectorAll("[aria-label],img[alt],[title]").forEach(function (e) {
+            if (!e.__attrTr) return;
+            Object.keys(e.__attrTr).forEach(function (a) { var x = e.__attrTr[a]; e.setAttribute(a, cevir(x, lang) || x); });
         });
         document.querySelectorAll("[placeholder]").forEach(function (i) {
             if (!i.__phTr) return;
