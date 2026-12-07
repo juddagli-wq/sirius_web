@@ -374,7 +374,7 @@ Farklı ülkelerden gelen çalışanlar ekibinize yeni bakış açıları, dille
 
 #### Jasmin Odabas
 
-İş Geliştirme
+Kurumsal Müşteri Yöneticisi
 
 - AdresSirius Global GmbH
 Katernberger Straße 107, 45327 Essen
