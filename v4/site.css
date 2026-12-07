@@ -517,3 +517,9 @@ html[lang="de"] .footer-gn{display:block}
 
 /* Alt sayfalarda menüde Ana Sayfa butonu (07.12) */
 .hp-menu .hp-anasayfa i { margin-right: 4px; }
+
+/* Üst menü alanı ve logo büyütüldü (07.12, kullanıcı isteği) */
+.hp-nav-in{min-height:88px}
+.hp-logo img{height:60px}
+.hp-menu>a,.hp-has>a{font-size:.98rem}
+@media (max-width:1060px){ .hp-nav-in{min-height:76px} .hp-logo img{height:50px} }
