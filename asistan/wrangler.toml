@@ -8,3 +8,7 @@ compatibility_flags = ["nodejs_compat"]
 name = "RL"
 namespace_id = "1001"
 simple = { limit = 15, period = 60 }
+
+# Cloudflare Workers AI (ücretsiz kota: günde 10.000 Neuron)
+[ai]
+binding = "AI"

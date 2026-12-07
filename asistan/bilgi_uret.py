@@ -20,7 +20,7 @@ def metin(h):
     h = re.sub(r"\n\s*\n\s*\n+", "\n\n", h)
     return "\n".join(s.strip() for s in h.splitlines()).strip()
 
-parcalar = []
+parcalar, sayfalar = [], []
 for f in sorted(V4.glob("*.html")):
     ad = f.stem
     if ad in HARIC or ad.startswith("_"):
@@ -28,9 +28,16 @@ for f in sorted(V4.glob("*.html")):
     h = f.read_text(encoding="utf-8")
     t = re.search(r"<title>(.*?)</title>", h, re.S)
     baslik = html.unescape(t.group(1)).strip() if t else ad
-    parcalar.append(f'<sayfa url="{TABAN}{ad}.html" baslik="{baslik}">\n{metin(h)}\n</sayfa>')
+    m = metin(h)
+    parcalar.append(f'<sayfa url="{TABAN}{ad}.html" baslik="{baslik}">\n{m}\n</sayfa>')
+    # yönlendirme için kısa özet: başlıklar + ilk cümleler
+    basliklar = " · ".join(re.findall(r"^## (.+)$", m, re.M)[:12])
+    sayfalar.append({"url": f"{TABAN}{ad}.html", "baslik": baslik, "ozet": basliklar[:400], "metin": m})
 
 sabit = (KOK / "sabit_bilgiler.md").read_text(encoding="utf-8")
 bilgi = sabit + "\n\n# SİTE SAYFALARI\n\n" + "\n\n".join(parcalar)
-(KOK / "src" / "bilgi.js").write_text("export const BILGI = " + json.dumps(bilgi, ensure_ascii=False) + ";\n", encoding="utf-8")
+js = ("export const BILGI = " + json.dumps(bilgi, ensure_ascii=False) + ";\n"
+      "export const SABIT = " + json.dumps(sabit, ensure_ascii=False) + ";\n"
+      "export const SAYFALAR = " + json.dumps(sayfalar, ensure_ascii=False) + ";\n")
+(KOK / "src" / "bilgi.js").write_text(js, encoding="utf-8")
 print(f"{len(parcalar)} sayfa, {len(bilgi):,} karakter (~{len(bilgi)//3:,} token)")
