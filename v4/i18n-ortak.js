@@ -35,7 +35,7 @@
         "Profesyoneller İçin Bilgiler": "Infos für Fachkräfte",
         "Doktor ve Diş Hekimi": "Ärzte und Zahnärzte",
         "Hemşire, Fizyoterapist, Ergoterapist ve Ebe, MTA, MTL, ATA, OTA": "Pflegekräfte, Physiotherapeuten, Ergotherapeuten, Hebammen, MTA, MTL, ATA, OTA", // [*]
-        "Ausbildung (Hemşire Yardımcısı ve Hemşire) ": "Ausbildung (Pflegehilfe und Pflegefachkraft)",
+        "Ausbildung (Hemşire Yardımcısı ve Hemşire)": "Ausbildung (Pflegehilfe und Pflegefachkraft)",
         "TIR Sürücüsü ve Teknik Meslekler": "Berufskraftfahrer und technische Berufe", // [*]
         "Anaokulu Öğretmenleri": "Erzieher/innen", // [*]
         "Gastronomi ve Otelcilik": "Gastronomie & Hotellerie", // [*]
@@ -84,7 +84,7 @@
         "Şartlar & Koşullar (AGB)": "AGB",
         "Çerez Tercihleri (Cookies)": "Cookie-Einstellungen",
         "Almanya Merkez": "Zentrale Deutschland",
-        "© 2026 Copyright © Sirius Global GmbH. Tüm hakları saklıdır.": "© 2026 Copyright © Sirius Global GmbH. Alle Rechte vorbehalten.",
+        "© 2026 Sirius Global GmbH. Tüm hakları saklıdır.": "© 2026 Sirius Global GmbH. Alle Rechte vorbehalten.",
         "Yapay Zekâ ile Oluşturulan Görsellere İlişkin Bilgilendirme:": "Hinweis zu KI-generierten Bildern:",
         "Web sitemizde, bilgilendirme ve tasarım amaçlarıyla kısmen yapay zekâ tarafından oluşturulmuş veya dijital olarak hazırlanmış görseller kullanılmaktadır. Bu görseller kurgusal kişi ve durumları içerebilir ve gerçek çalışanları, adayları veya müşterileri temsil etmeyebilir.": "Auf unserer Website werden zu Informations- und Gestaltungszwecken teilweise KI-generierte oder digital bearbeitete Bilder verwendet. Diese können fiktive Personen und Situationen zeigen und stellen nicht unbedingt echte Mitarbeitende, Bewerber oder Kunden dar."
     };
@@ -120,7 +120,7 @@
         "Profesyoneller İçin Bilgiler": "Information for Professionals",
         "Doktor ve Diş Hekimi": "Doctors and Dentists",
         "Hemşire, Fizyoterapist, Ergoterapist ve Ebe, MTA, MTL, ATA, OTA": "Nurses, Physiotherapists, Occupational Therapists, Midwives, MTA, MTL, ATA, OTA",
-        "Ausbildung (Hemşire Yardımcısı ve Hemşire) ": "Ausbildung (Nursing Assistant and Nurse)",
+        "Ausbildung (Hemşire Yardımcısı ve Hemşire)": "Ausbildung (Nursing Assistant and Nurse)",
         "TIR Sürücüsü ve Teknik Meslekler": "Truck Drivers and Technical Professions",
         "Anaokulu Öğretmenleri": "Kindergarten Teachers",
         "Gastronomi ve Otelcilik": "Gastronomy and Hospitality",
@@ -165,7 +165,7 @@
         "Şartlar & Koşullar (AGB)": "Terms & Conditions (AGB)",
         "Çerez Tercihleri (Cookies)": "Cookie Preferences",
         "Almanya Merkez": "Headquarters Germany",
-        "© 2026 Copyright © Sirius Global GmbH. Tüm hakları saklıdır.": "© 2026 Copyright © Sirius Global GmbH. All rights reserved.",
+        "© 2026 Sirius Global GmbH. Tüm hakları saklıdır.": "© 2026 Sirius Global GmbH. All rights reserved.",
         "Yapay Zekâ ile Oluşturulan Görsellere İlişkin Bilgilendirme:": "Notice on AI-Generated Images:",
         "Web sitemizde, bilgilendirme ve tasarım amaçlarıyla kısmen yapay zekâ tarafından oluşturulmuş veya dijital olarak hazırlanmış görseller kullanılmaktadır. Bu görseller kurgusal kişi ve durumları içerebilir ve gerçek çalışanları, adayları veya müşterileri temsil etmeyebilir.": "Our website partly uses AI-generated or digitally prepared images for information and design purposes. These images may depict fictional people and situations and may not represent real employees, candidates or clients."
     };
@@ -200,7 +200,7 @@
         "Profesyoneller İçin Bilgiler": "Informations pour les professionnels",
         "Doktor ve Diş Hekimi": "Médecins et dentistes",
         "Hemşire, Fizyoterapist, Ergoterapist ve Ebe, MTA, MTL, ATA, OTA": "Infirmiers, kinésithérapeutes, ergothérapeutes, sages-femmes, MTA, MTL, ATA, OTA",
-        "Ausbildung (Hemşire Yardımcısı ve Hemşire) ": "Ausbildung (aide-soignant et infirmier)",
+        "Ausbildung (Hemşire Yardımcısı ve Hemşire)": "Ausbildung (aide-soignant et infirmier)",
         "TIR Sürücüsü ve Teknik Meslekler": "Chauffeurs poids lourd et métiers techniques",
         "Anaokulu Öğretmenleri": "Éducateurs de jeunes enfants",
         "Gastronomi ve Otelcilik": "Restauration et hôtellerie",
@@ -245,7 +245,7 @@
         "Şartlar & Koşullar (AGB)": "Conditions générales (AGB)",
         "Çerez Tercihleri (Cookies)": "Préférences cookies",
         "Almanya Merkez": "Siège en Allemagne",
-        "© 2026 Copyright © Sirius Global GmbH. Tüm hakları saklıdır.": "© 2026 Copyright © Sirius Global GmbH. Tous droits réservés.",
+        "© 2026 Sirius Global GmbH. Tüm hakları saklıdır.": "© 2026 Sirius Global GmbH. Tous droits réservés.",
         "Yapay Zekâ ile Oluşturulan Görsellere İlişkin Bilgilendirme:": "Information sur les images générées par IA :",
         "Web sitemizde, bilgilendirme ve tasarım amaçlarıyla kısmen yapay zekâ tarafından oluşturulmuş veya dijital olarak hazırlanmış görseller kullanılmaktadır. Bu görseller kurgusal kişi ve durumları içerebilir ve gerçek çalışanları, adayları veya müşterileri temsil etmeyebilir.": "Notre site utilise en partie, à des fins d'information et de design, des images générées par intelligence artificielle ou préparées numériquement. Ces images peuvent représenter des personnes et situations fictives et ne représentent pas nécessairement de vrais employés, candidats ou clients."
     };
@@ -280,7 +280,7 @@
         "Profesyoneller İçin Bilgiler": "معلومات للمهنيين",
         "Doktor ve Diş Hekimi": "الأطباء وأطباء الأسنان",
         "Hemşire, Fizyoterapist, Ergoterapist ve Ebe, MTA, MTL, ATA, OTA": "الممرضون والمعالجون الفيزيائيون والمهنيون والقابلات وMTA وMTL وATA وOTA",
-        "Ausbildung (Hemşire Yardımcısı ve Hemşire) ": "التدريب المهني Ausbildung (مساعد تمريض وممرض)",
+        "Ausbildung (Hemşire Yardımcısı ve Hemşire)": "التدريب المهني Ausbildung (مساعد تمريض وممرض)",
         "TIR Sürücüsü ve Teknik Meslekler": "سائقو الشاحنات والمهن التقنية",
         "Anaokulu Öğretmenleri": "معلمو رياض الأطفال",
         "Gastronomi ve Otelcilik": "المطاعم والفنادق",
@@ -325,7 +325,7 @@
         "Şartlar & Koşullar (AGB)": "الشروط والأحكام (AGB)",
         "Çerez Tercihleri (Cookies)": "تفضيلات ملفات تعريف الارتباط",
         "Almanya Merkez": "المقر الرئيسي في ألمانيا",
-        "© 2026 Copyright © Sirius Global GmbH. Tüm hakları saklıdır.": "© 2026 حقوق النشر © Sirius Global GmbH. جميع الحقوق محفوظة.",
+        "© 2026 Sirius Global GmbH. Tüm hakları saklıdır.": "© 2026 حقوق النشر © Sirius Global GmbH. جميع الحقوق محفوظة.",
         "Yapay Zekâ ile Oluşturulan Görsellere İlişkin Bilgilendirme:": "تنويه بشأن الصور المُنشأة بالذكاء الاصطناعي:",
         "Web sitemizde, bilgilendirme ve tasarım amaçlarıyla kısmen yapay zekâ tarafından oluşturulmuş veya dijital olarak hazırlanmış görseller kullanılmaktadır. Bu görseller kurgusal kişi ve durumları içerebilir ve gerçek çalışanları, adayları veya müşterileri temsil etmeyebilir.": "يستخدم موقعنا لأغراض إعلامية وتصميمية صورًا أُنشئت جزئيًا بالذكاء الاصطناعي أو أُعدّت رقميًا. قد تتضمن هذه الصور أشخاصًا ومواقف خيالية ولا تمثل بالضرورة موظفين أو مرشحين أو عملاء حقيقيين."
     };
@@ -360,7 +360,7 @@
         "Profesyoneller İçin Bilgiler": "اطلاعات برای متخصصان",
         "Doktor ve Diş Hekimi": "پزشکان و دندانپزشکان",
         "Hemşire, Fizyoterapist, Ergoterapist ve Ebe, MTA, MTL, ATA, OTA": "پرستاران، فیزیوتراپیست‌ها، کاردرمانگران، ماماها، MTA، MTL، ATA، OTA",
-        "Ausbildung (Hemşire Yardımcısı ve Hemşire) ": "آوسبیلدونگ (کمک‌پرستار و پرستار)",
+        "Ausbildung (Hemşire Yardımcısı ve Hemşire)": "آوسبیلدونگ (کمک‌پرستار و پرستار)",
         "TIR Sürücüsü ve Teknik Meslekler": "رانندگان کامیون و مشاغل فنی",
         "Anaokulu Öğretmenleri": "مربیان مهدکودک",
         "Gastronomi ve Otelcilik": "رستوران‌داری و هتلداری",
@@ -405,12 +405,12 @@
         "Şartlar & Koşullar (AGB)": "شرایط و ضوابط (AGB)",
         "Çerez Tercihleri (Cookies)": "تنظیمات کوکی",
         "Almanya Merkez": "دفتر مرکزی آلمان",
-        "© 2026 Copyright © Sirius Global GmbH. Tüm hakları saklıdır.": "© 2026 کپی‌رایت © Sirius Global GmbH. تمامی حقوق محفوظ است.",
+        "© 2026 Sirius Global GmbH. Tüm hakları saklıdır.": "© 2026 Sirius Global GmbH. تمامی حقوق محفوظ است.",
         "Yapay Zekâ ile Oluşturulan Görsellere İlişkin Bilgilendirme:": "اطلاعیه درباره تصاویر ساخته‌شده با هوش مصنوعی:",
         "Web sitemizde, bilgilendirme ve tasarım amaçlarıyla kısmen yapay zekâ tarafından oluşturulmuş veya dijital olarak hazırlanmış görseller kullanılmaktadır. Bu görseller kurgusal kişi ve durumları içerebilir ve gerçek çalışanları, adayları veya müşterileri temsil etmeyebilir.": "وب‌سایت ما برای اهداف اطلاع‌رسانی و طراحی، بخشی از تصاویر را با هوش مصنوعی یا به‌صورت دیجیتال تهیه کرده است. این تصاویر ممکن است افراد و موقعیت‌های خیالی را نشان دهند و لزوماً کارکنان، داوطلبان یا مشتریان واقعی را نمایش نمی‌دهند."
     };
-    var PH = { "Örn: Dr. Ahmet Yılmaz": "z. B. Dr. Max Mustermann", "ornek@email.com": "beispiel@email.com" };
-    var PH_EN = { "Örn: Dr. Ahmet Yılmaz": "e.g. Dr. John Smith", "ornek@email.com": "example@email.com" };
+    var PH = { "Örn: Dr. Ahmet Yılmaz": "z. B. Dr. Max Mustermann", "ahmet@example.com": "max@beispiel.de", "+90 532 000 0000": "z. B. +49 170 0000000" };
+    var PH_EN = { "Örn: Dr. Ahmet Yılmaz": "e.g. Dr. John Smith", "ahmet@example.com": "john@example.com", "+90 532 000 0000": "e.g. +44 7700 000000" };
     var AREAS = ".top-bar, .marquee-strip, header, .site-header, .mega-dropdown-panel, .marquee, .marquee-container, .marquee-wrapper, #contact-modal, footer, .site-footer, main";
     var items = [];
 
@@ -451,7 +451,7 @@
         if (SAYFA_LANGS[lang] && !(window.SIRIUS_SAYFA || {})[lang] && !loading[lang]) {
             loading[lang] = 1;
             var sc = document.createElement("script");
-            sc.src = "i18n-sayfa-" + lang + ".js?v=v103";
+            sc.src = "i18n-sayfa-" + lang + ".js?v=v105";
             sc.onload = function () { if ((localStorage.getItem("sirius_lang") || "tr") === lang) apply(lang); };
             document.head.appendChild(sc);
         }
@@ -459,7 +459,7 @@
             var dict = LANGS[lang], sd = (window.SIRIUS_SAYFA || {})[lang];
             var ozel = it.el.getAttribute && it.el.getAttribute("data-ceviri");
             var target = lang === "tr" ? it.tr : ((ozel && sd && sd[ozel]) || (dict && dict[it.tr]) || (sd && sd[it.tr]) || null);
-            if (!target) return;
+            if (!target) target = it.tr;  // bu dilde çeviri yoksa önceki dilde kalmasın
             var node = it.el.childNodes[it.idx];
             if (!node || node.nodeType !== 3) {
                 var texts = Array.prototype.filter.call(it.el.childNodes, function (c) { return c.nodeType === 3 && c.nodeValue.trim(); });

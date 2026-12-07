@@ -429,7 +429,7 @@ def build_page(name):
         gp = os.path.join(HERE, "_galeri_" + name + ".html")
         if os.path.exists(gp) and any("Essen Genel Merkezimiz" in l for l in ls):
             parts.append(open(gp, encoding="utf-8").read())
-    page = HEAD.replace("{{TITLE}}", esc(title)).replace("{{DESC}}", html.escape(desc_of(secs), quote=True)) + '<main id="main-content" role="main" class="nx">\n' + "\n".join(parts) + "\n</main>" + REST
+    page = HEAD.replace("{{TITLE}}", esc(title)).replace("{{DESC}}", html.escape(desc_of(secs), quote=True)) + '<main id="main-content" role="main" class="nx"' + ({"agb": ' lang="de"', "impressum": ' lang="de"', "legal-notice": ' lang="en"'}.get(name, "")) + '>\n' + "\n".join(parts) + "\n</main>" + REST
     if name in LEGAL:
         page = page.replace('content="noindex, nofollow"> <!-- TASLAK', 'content="noindex, follow"> <!-- TASLAK')
     if name != "index": page = MARQ.sub("", page)
@@ -441,7 +441,12 @@ def desc_of(secs):
     for ls in secs:
         for l in ls:
             if len(l) > 80 and not l.startswith(("#", "-", "[", "*", "|")):
-                t = re.sub(r"\*\*|\*|\[|\]\([^)]*\)", "", l); return t[:157] + ("…" if len(t) > 157 else "")
+                t = re.sub(r"\*\*|\*|\[|\]\([^)]*\)", "", l).strip()
+                if len(t) <= 160: return t
+                # cümle sonunda kes; olmazsa kelime sınırında
+                cut = max(t.rfind(". ", 0, 160), t.rfind("! ", 0, 160), t.rfind("? ", 0, 160))
+                if cut >= 70: return t[:cut + 1]
+                return t[:155].rsplit(" ", 1)[0].rstrip(",;:–-") + "…"
     return "Sirius Global – Almanya'da kariyer, denklik, vize ve relokasyon."
 
 if __name__ == "__main__":

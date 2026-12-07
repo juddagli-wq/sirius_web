@@ -44,7 +44,3 @@ We are not willing or obliged to participate in dispute resolution proceedings b
 
 As a service provider, we are responsible for our own content on these pages in accordance with the general laws pursuant to § 7 Para. 1 DDG. However, according to §§ 8 to 10 DDG, we are not obliged as a service provider to monitor transmitted or stored third-party information or to investigate circumstances that indicate illegal activity.
 
-### Concept, Design & Implementation
-
-UMB AJANS
-Email: [atakan@ajansumb.com](mailto:atakan@ajansumb.com) | Web: [www.ajansumb.com](http://www.ajansumb.com)
