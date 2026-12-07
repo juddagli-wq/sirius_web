@@ -6,11 +6,10 @@ Dosya: `sirius-hemsirelik.html`
 
 ## Sağlık Alanındaki Uzmanlığınızı Almanya’da Geleceğe Taşıyın
 
-**Sirius Global**, Almanya’daki nitelikli sağlık personeli açığını kapatmak için sağlık kurumlarını dünyanın dört bir yanındaki hemşire, fizyoterapist ve ergoterapistlerle buluşturan *uluslararası bir köprüdür*.
+**Sirius Global**, Almanya’daki nitelikli sağlık personeli açığını kapatmak için sağlık kurumlarını dünyanın dört bir yanındaki sağlık profesyonelleriyle buluşturan uluslararası bir köprüdür. Hemşirelikten terapi mesleklerine, ebelikten ameliyathane, anestezi, laboratuvar ve radyoloji gibi teknik sağlık mesleklerine kadar geniş bir alanda adaylara destek veriyoruz.
 
 Sağlık alanında uzman ve güvenilir partneriniz olarak, sağlık sektöründe deneyim sahibi olan ya da bu alanda kariyerine yeni başlamak isteyen tüm adaylara Almanya’da nitelikli iş fırsatları sunuyoruz.
 
-[Buton: Yol Haritamı Oluştur]
 
 ---
 
