@@ -552,3 +552,4 @@ h1,h2,.nx-h1,.nx-h2,.hero-title{overflow-wrap:anywhere;hyphens:auto}
   .g-chain{transform:scale(.7);transform-origin:center}
   #contact-modal .modal-container{width:calc(100% - 24px);padding:28px 18px;border-radius:20px}
 }
+@media(max-width:600px){#contact-modal [style*="grid-template-columns: 1fr 1fr"]{grid-template-columns:1fr!important}}

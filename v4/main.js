@@ -1496,7 +1496,9 @@ function initModalControls() {
                 formData.append("Şehir / Bölge", v('form-city'));
                 formData.append("Not", v('form-note'));
             } else {
-                formData.append("_subject", "Yeni aday başvurusu");
+                const konu = appForm.dataset.konu || '';
+                formData.append("_subject", konu ? "Yeni aday başvurusu – " + konu : "Yeni aday başvurusu");
+                if (konu) formData.append("Konu", konu);
                 formData.append("Uzmanlık", v('form-profession'));
                 formData.append("Almanca Seviyesi", v('form-german'));
             }
@@ -1512,7 +1514,10 @@ function initModalControls() {
                 },
                 body: formData
             })
-            .then(response => response.json())
+            .then(response => response.json().then(data => {
+                if (!response.ok || data.success === false || data.success === "false") throw new Error(data.message || response.status);
+                return data;
+            }))
             .then(data => {
                 closeModal();
                 showToast(siriusUI('ok')(name));
@@ -1552,6 +1557,8 @@ function openModal(type = 'candidate', role = '') {
     if (roleSelect) roleSelect.required = !isEmp;
     ['form-company', 'form-position'].forEach(id => { const el = document.getElementById(id); if (el) el.required = isEmp; });
     if (fm) fm.dataset.mode = isEmp ? 'employer' : 'candidate';
+    // seçenek olmayan bağlam (ör. 'Vize - § 81a') e-postada konu olarak gider
+    if (fm) fm.dataset.konu = (role && !(roleSelect && [...roleSelect.options].some(o => o.value === role))) ? role : '';
 
     if (modalOverlay) modalOverlay.classList.add('active');
 }
