@@ -13,7 +13,7 @@ Informationen über die Erhebung, Verarbeitung und Nutzung Ihrer personenbezogen
 Verantwortlicher im Sinne der DSGVO ist:
 **Sirius Global GmbH**
 Katernberger Straße 107, 45327 Essen, Deutschland
-Telefon: +49 (0) 2043 6023427
+Telefon: +49 (0) 2013 2076856
 E-Mail: [datenschutz@siriusglobal.de](mailto:datenschutz@siriusglobal.de)
 
 ### 2. Datenerfassung auf unserer Website
