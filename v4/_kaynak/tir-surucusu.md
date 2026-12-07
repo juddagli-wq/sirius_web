@@ -74,20 +74,13 @@ Bildungsgutschein başvurusu bürokratik ve detaylı bir süreçtir. Sirius Glob
 - **İşveren bulma:** Sizi yabancı şoför istihdam eden güvenilir Alman nakliye firmalarıyla buluşturuyor, mülakatlara hazırlıyoruz.
 - **Sözleşme:** İş sözleşmenizin hazırlanması ve imzalanması sürecinde yanınızdayız.
 - **Vize başvurusu:** Çalışma vizesi için gereken tüm belgeleri hazırlıyor, randevu sürecini takip ediyoruz.
-- **Ehliyet çevirme ve yeterlilik:** Alman ehliyeti sınavlarına ve IHK yeterlilik sınavına hazırlanmanız için sizi doğru kurumlara yönlendiriyoruz.
 - **Varış ve yerleşme:** Sizi havalimanında karşılıyor, konaklamanızı ayarlıyor, belediyeye kayıt (Anmeldung), banka hesabı açma ve sağlık sigortası gibi resmi işlemlerde destek oluyoruz.
-- **Uyum ve takip:** İlk günden itibaren sorularınız için yanınızdayız.
-
----
-
-### Sirius Global ile adım adım süreç
-
-- **Almanya'ya varış ve ikamet:** Sizi havalimanında karşılıyor, konaklamanızı ayarlıyor ve ikamet kaydınızı (Anmeldung) yaptırıyoruz.
 - **Sürücü kursuna kayıt:** Sizi devlet onaylı (AZAV sertifikalı) bir sürücü kursuna kaydediyoruz.
 - **Bildungsgutschein başvurusu:** Agentur für Arbeit'a yapılacak başvurunuzu hazırlıyor ve süreci baştan sona takip ediyoruz.
 - **C/CE ehliyeti:** Sürücü kursunda Alman C/CE ehliyeti için teorik ve pratik sınavlara hazırlanırsınız.
 - **Mesleki yeterlilik (Kod 95):** IHK'da (Sanayi ve Ticaret Odası) mesleki şoförlük yeterlilik sınavına girersiniz.
 - **İşe başlama:** Belgelerinizi aldığınızda işvereninizde TIR şoförü olarak çalışmaya başlarsınız.
+- **Uyum ve takip:** İlk günden itibaren sorularınız için yanınızdayız.
 
 ---
 
