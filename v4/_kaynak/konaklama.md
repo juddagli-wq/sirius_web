@@ -6,9 +6,7 @@ Dosya: `konaklama.html`
 
 ## Konaklama Hizmetleri
 
-Sirius Home konaklama seçeneklerimizle, Almanya'daki ilk aylarınızda veya kalıcı olarak güvenli, konforlu ve eşyalı dairelerde yaşama imkanı sunuyoruz.
-
-*SIRIUS HOME*
+Konaklama seçeneklerimizle, Almanya'daki ilk aylarınızda veya kalıcı olarak güvenli, konforlu ve eşyalı dairelerde yaşama imkanı sunuyoruz.
 
 ### Almanya’daki Evinizi Birlikte Buluyoruz
 
