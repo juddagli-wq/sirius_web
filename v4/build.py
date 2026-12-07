@@ -60,6 +60,7 @@ def _fmt(s):
     return s
 
 TEK_RENK = {"Genel ve Mesleki Almanca Kursu", "Mesleki Almanca (Fachsprache)", "Günlük Hayat Almancası (Alltagssprache)", "Mesleki Simülasyonlar", "Anadili Almanca Olan Öğretmenlerle Konuşma Pratiği"}  # tek renk (lacivert) kalacak başlıklar
+TEK_RENK |= {"1. Veri sorumlusu ve iletişim", "10. Denetim makamına şikâyet hakkı", "11. Bu metindeki değişiklikler", "2. Web sitemizi ziyaret ettiğinizde", "3. Çerezler ve yerel depolama", "4. Başvuru, kurs kaydı ve iletişim formları", "5. Verilerinizi kimlerle paylaşıyoruz?", "6. AB dışına veri aktarımı", "7. Verilerinizi ne kadar saklıyoruz?", "8. Haklarınız", "9. Türkiye’deki adaylar için (KVKK)", "Gizlilik Politikası"}  # Gizlilik Politikası başlıkları tek parça
 
 # Üstte ana başlık, altta bir ton açık lacivert ikinci satır (07.12, kullanıcı isteği)
 IKI_SATIR = {"Ausbildung (Hemşire Yardımcılığı ve Hemşirelik)": ("Ausbildung", "(Hemşire Yardımcılığı ve Hemşirelik)"),
