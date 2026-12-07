@@ -91,25 +91,6 @@ Bildungsgutschein başvurusu bürokratik ve detaylı bir süreçtir. Sirius Glob
 
 ---
 
-### Bildungsgutschein'ın faydaları
-
-#### Şoförler için:
-
-- **Kurs masraflarını siz ödemezsiniz:** Başvurunuz onaylanırsa C/CE ehliyeti ve yeterlilik eğitiminin kurs ücretleri karşılanır. Normalde bu eğitimler birkaç bin euroya mal olur.
-- **Tanınmış ve kaliteli eğitim:** Bildungsgutschein yalnızca devlet onaylı kurslarda geçerlidir.
-- **Hızlı başlangıç:** Eğitim birkaç ay sürer ve sonunda sizi bekleyen bir iş vardır.
-- **Tek elden takip:** Kurs kaydından devlet başvurusuna kadar bütün işlemleri sizin için biz yürütürüz.
-
----
-
-### İşverenler için:
-
-- **Düşük maliyet:** Şoför adaylarının eğitim masrafları büyük ölçüde devlet desteğiyle karşılanır.
-- **Daha az bürokrasi:** Eğitim süreci baştan sona Sirius Global tarafından organize edilir ve takip edilir.
-- **Kalifiye personel:** Eğitimini Almanya'da almış, Alman ehliyetine ve mesleki yeterliliğe sahip şoförler kazanırsınız.
-
----
-
 ### Sınava ve Almanya'daki Hayata Hazırlık
 
 #### IHK sınavı için deneme sınavları
