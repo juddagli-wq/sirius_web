@@ -368,18 +368,18 @@ Farklı ülkelerden gelen çalışanlar ekibinize yeni bakış açıları, dille
 
 ---
 
-*IHR ANSPRECHPARTNER*
+*İLETİŞİM KİŞİNİZ*
 
-### Kontaktieren Sie uns
+### Bizimle İletişime Geçin
 
 #### Jasmin Odabas
 
-Business Development
+İş Geliştirme
 
-- AdresseSirius Global GmbH
+- AdresSirius Global GmbH
 Katernberger Straße 107, 45327 Essen
-- Tel.[+49 201 32076856](tel:+4920132076856)
-- Mobil[+49 178 491 99 54](tel:+491784919954)
-- E-Mail[jasmin.odabas@siriusglobal.de](mailto:jasmin.odabas@siriusglobal.de)
+- Mobil[+49 178 491 99 54](tel:+491784919954)  
+[+49 176 61645770](tel:+4917661645770)
+- E-posta[jasmin.odabas@siriusglobal.de](mailto:jasmin.odabas@siriusglobal.de)
 
 [Buton: Termin vereinbaren]
