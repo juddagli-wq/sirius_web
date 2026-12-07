@@ -68,14 +68,6 @@ Ehliyet ve Kod 95 sınavlarını geçtiğinizde Almanya'da tanınmış bir Beruf
 Bildungsgutschein başvurusu bürokratik ve detaylı bir süreçtir. Sirius Global, bu başvuruyu adaylar adına baştan sona yürüten Almanya'daki az sayıdaki şirketten biridir. Siz eğitiminize odaklanın, bürokrasiyi biz halledelim.
 ---
 
-### Almanya'ya gelmenin iki yolu
-
-1. Doğrudan istihdam: AB ehliyetiniz ve mesleki yeterliliğiniz zaten varsa, iş sözleşmenizle doğrudan çalışma vizesine başvurur ve Almanya'ya geldiğiniz gibi işe başlarsınız.
-
-2. Almanya'da belgeleri tamamlayarak istihdam: Bu belgeler sizde yoksa da Almanya'ya gelebilirsiniz. İşvereniniz, iş sözleşmesinde Alman ehliyetini ve mesleki yeterliliği almanızı destekleyeceğini taahhüt eder. Belgeleri Almanya'da tamamlarsınız ve ardından TIR şoförü olarak çalışmaya başlarsınız.
-
----
-
 ### Sirius Global olarak yönettiğimiz süreçler
 
 - **Ücretsiz ön değerlendirme:** Ehliyetinizi, tecrübenizi ve belgelerinizi inceleyip sizin için hangi yolun uygun olduğunu belirliyoruz.
