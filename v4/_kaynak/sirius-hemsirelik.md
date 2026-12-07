@@ -79,4 +79,3 @@ Sirius Global olarak, Almanya sağlık sektörüne attığınız ilk adımdan i�
 - Ev bulma, kira sözleşmesi ve anahtar teslimi
 - Havaalanından karşılama, onboarding ve resmi işlemler
 
-[Buton: Bilgi Alın]
