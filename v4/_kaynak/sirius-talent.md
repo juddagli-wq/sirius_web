@@ -101,10 +101,6 @@ Pflegefachfrau / Pflegefachmann
 
 Hastane, huzurevi ve ayakta bakım hizmetleri için genel, çocuk ve yaşlı bakımında deneyimli hemşireler.
 
-Anpassungsmaßnahme
-
-Denklik zorunludur. Defizitbescheid sonrası Anpassungsmaßnahme: Anpassungslehrgang veya Kenntnisprüfung.
-
 Reglementiert
 
 #### Fizyoterapist
@@ -112,10 +108,6 @@ Reglementiert
 Physiotherapeut/in
 
 Klinik, rehabilitasyon merkezi ve muayenehaneler için ortopedi, nöroloji ve kardiyopulmoner rehabilitasyonda deneyimli fizyoterapistler.
-
-Anpassungsmaßnahme
-
-Denklik zorunludur. Eksik görülen alanlar için Anpassungslehrgang veya Kenntnisprüfung.
 
 Reglementiert
 
@@ -125,10 +117,6 @@ Ergotherapeut/in
 
 Nöroloji, psikiyatri, pediatri ve geriatri alanlarında hastaların günlük yaşam becerilerini geri kazanmasına destek olan ergoterapistler.
 
-Anpassungsmaßnahme
-
-Denklik zorunludur. Eksik görülen alanlar için Anpassungslehrgang veya Kenntnisprüfung.
-
 Reglementiert
 
 #### Ebe
@@ -136,10 +124,6 @@ Reglementiert
 Hebamme / Entbindungspfleger
 
 Doğumhane, kadın doğum servisi ve lohusa bakımı için doğum yönetiminde deneyimli ebeler.
-
-Anpassungsmaßnahme
-
-Denklik zorunludur. Eksik görülen alanlar için Anpassungslehrgang veya Kenntnisprüfung.
 
 Reglementiert
 
@@ -149,10 +133,6 @@ Operationstechnische/r Assistent/in
 
 Ameliyathanede steril alet hemşireliği ve cerrahi asistanlık yapan, sterilizasyon süreçlerine hâkim ameliyathane teknikerleri.
 
-Anpassungsmaßnahme
-
-Denklik zorunludur. Eksik görülen alanlar için Anpassungslehrgang veya Kenntnisprüfung.
-
 Reglementiert
 
 #### ATA
@@ -160,10 +140,6 @@ Reglementiert
 Anästhesietechnische/r Assistent/in
 
 Anestezi hazırlığı, ameliyat sırasında hasta izlemi ve uyandırma odasında görev alan anestezi teknikerleri.
-
-Anpassungsmaßnahme
-
-Denklik zorunludur. Eksik görülen alanlar için Anpassungslehrgang veya Kenntnisprüfung.
 
 Reglementiert
 
@@ -173,10 +149,6 @@ Medizinische/r Technologe/Technologin für Laboratoriumsanalytik (MTL)
 
 Hastane ve özel laboratuvarlarda klinik kimya, hematoloji ve mikrobiyoloji analizleri yapan laboratuvar teknologları.
 
-Anpassungsmaßnahme
-
-Denklik zorunludur. Eksik görülen alanlar için Anpassungslehrgang veya Kenntnisprüfung.
-
 Reglementiert
 
 #### MTR (Radyoloji)
@@ -184,10 +156,6 @@ Reglementiert
 Medizinische/r Technologe/Technologin für Radiologie
 
 Röntgen, BT, MR, nükleer tıp ve radyoterapide görev alan radyoloji teknologları.
-
-Anpassungsmaßnahme
-
-Denklik zorunludur. Eksik görülen alanlar için Anpassungslehrgang veya Kenntnisprüfung.
 
 Reglementiert
 
@@ -197,10 +165,6 @@ Staatlich anerkannte/r Erzieher/in
 
 Kreş, anaokulu ve gündüz bakım kurumları için okul öncesi eğitimde deneyimli eğitimciler.
 
-Anpassungsmaßnahme
-
-Eyalet düzeyinde denklik gerekir. Eksik görülen alanlar için Anpassungslehrgang veya Eignungsprüfung.
-
 Nicht reglementiert
 
 #### Auszubildende
@@ -208,10 +172,6 @@ Nicht reglementiert
 Pflege ve diğer sağlık meslekleri
 
 Bakım ve sağlık mesleklerinde Ausbildung yapmak isteyen motive adaylar. B1 veya B2 sertifikasıyla size tanıtılır.
-
-Denklik ve Vize
-
-Denklik gerekmez. Ausbildungsvertrag ve dil sertifikası ile vize başvurusu yapılır.
 
 Nicht reglementiert
 
@@ -221,10 +181,6 @@ Berufskraftfahrer/in (Kl. C/CE)
 
 Lojistik firmaları için ağır vasıta ehliyetine ve sürüş deneyimine sahip TIR şoförleri.
 
-Denklik ve Vize
-
-Meslek denkliği gerekmez. Ehliyetin Almanya'da tanınması ve Berufskraftfahrerqualifikation (Modul 95) sürecini organize ederiz.
-
 Nicht reglementiert
 
 #### Aşçı
@@ -232,10 +188,6 @@ Nicht reglementiert
 Koch / Köchin
 
 Hastane mutfakları, toplu beslenme ve gastronomi için mesleki eğitim almış ve deneyimli aşçılar.
-
-Denklik ve Vize
-
-Reglemente bir meslek değildir. Vize için IHK FOSA'da denklik tespiti (Gleichwertigkeitsfeststellung) yapılır, gerekirse Anpassungsqualifizierung planlanır.
 
 ---
 
