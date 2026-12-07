@@ -27,4 +27,3 @@ tesvik-basvurusu	img/tesvik.webp
 tir-surucusu	img/tir.webp
 urkunde-alinmasi	img/denklik.webp
 vize	../assets/images/fizyoterapist/ilayda_dizyo_vizesini_aldi.webp
-sanayi	img/sanayi.webp
