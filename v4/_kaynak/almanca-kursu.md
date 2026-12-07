@@ -30,26 +30,6 @@ Sirius Global olarak, partner dil okullarımız ve deneyimli öğretmenlerimizle
 
 A1–B2 Almanca kurslarımız ve mesleki Almanca kursumuz mesleğinize göre şekillenir. Genel Almancanın yanında, mesleğinizde her gün kullanacağınız kelimeleri, kalıpları ve iletişim durumlarını da öğrenirsiniz. Böylece hem sınava hem de Almanya’daki ilk iş gününüze hazırlanırsınız.
 
-#### Hemşirelik
-
-Hasta bakımı, bakım dokümantasyonu, vardiya devri (Übergabe)
-
-#### Fizyoterapi
-
-Anamnez, hareket ve egzersiz talimatları, tedavi planı
-
-#### Ergoterapi
-
-Günlük yaşam aktiviteleri, terapi hedefleri, hasta ve yakınlarıyla iletişim
-
-#### MTRA (Radyoloji)
-
-Hastayı çekime hazırlama, çekim talimatları, radyasyondan korunma
-
-#### TIR Sürücüleri
-
-Yükleme ve boşaltma, teslimat belgeleri, depo ve müşteriyle iletişim, yol ve trafik durumları
-
 A1
 10 Hafta
 
@@ -135,13 +115,13 @@ Fiyat talep üzerine
 
 Programımız genel Almancayı, Goethe, ÖSD ve telc sınavlarına hazırlığı ve Almanya’da günlük hayatta ihtiyaç duyacağınız Almancayı bir araya getirir. Ünite sınavları ve aylık seviye belirleme sınavlarıyla ilerlemenizi düzenli olarak ölçer, her zaman doğru seviyede öğrenmenizi sağlarız.
 
-#### 1. A1–B2 Genel Almanca (Allgemeinsprache)
+#### A1–B2 Genel Almanca (Allgemeinsprache)
 
 Dilbilgisi, okuma, dinleme, yazma ve konuşma becerilerinizi B2 seviyesine taşıyoruz. Kurs, telc veya Goethe gibi resmi olarak tanınan B2 sınavlarına hazırlık niteliğindedir.
 
 ---
 
-### 2. Mesleki Almanca (Fachsprache)
+### Mesleki Almanca (Fachsprache)
 
 #### Sağlık alanında her gün kullanacağınız dili öğrenirsiniz:
 
@@ -153,19 +133,19 @@ Dilbilgisi, okuma, dinleme, yazma ve konuşma becerilerinizi B2 seviyesine taş�
 
 ---
 
-### 3. Günlük Hayat Almancası (Alltagssprache)
+### Günlük Hayat Almancası (Alltagssprache)
 
 Almanya'da işin dışındaki hayat da önemlidir. Resmi kurumlarda, bankada, ev ararken, doktorda veya çocuğunuzun okulunda kendinizi rahatça ifade edebilmeniz için gerçek hayattan durumlarla çalışıyoruz.
 
 ---
 
-### 4. Mesleki Simülasyonlar
+### Mesleki Simülasyonlar
 
 - **Öğrendiklerinizi gerçekçi senaryolarla uyguluyoruz:** Hasta görüşmeleri, vardiya devri, acil durumlar ve hasta yakınlarıyla zor konuşmalar gibi. Böylece işe başladığınız ilk gün, kendinizi hazır hissedersiniz.
 
 ---
 
-### 5. Anadili Almanca Olan Öğretmenlerle Konuşma Pratiği
+### Anadili Almanca Olan Öğretmenlerle Konuşma Pratiği
 
 Anadili Almanca olan öğretmenlerle birebir veya küçük gruplarda konuşma pratiği yapıyorsunuz. Doğal telaffuzu, günlük ifadeleri ve Almanların gerçekte nasıl konuştuğunu bu derslerde öğrenirsiniz. Konuşma çekinceniz zamanla azalır.
 

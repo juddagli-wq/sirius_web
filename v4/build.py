@@ -59,9 +59,12 @@ def _fmt(s):
     s = re.sub(r"(?<![\w*])\*([^*]+?)\*(?![\w*])", r"<em>\1</em>", s)
     return s
 
+TEK_RENK = {"Mesleki Almanca (Fachsprache)", "Günlük Hayat Almancası (Alltagssprache)", "Mesleki Simülasyonlar", "Anadili Almanca Olan Öğretmenlerle Konuşma Pratiği"}  # tek renk (lacivert) kalacak başlıklar
+
 def split_title(t):
     """Başlığın vurgulanacak kısmını <span> içine al (: sonrası veya son 2 kelime)."""
     t = t.strip()
+    if t in TEK_RENK: return esc(t)
     if ":" in t and not t.endswith(":"):
         a, b = t.split(":", 1); return f"{esc(a)}: <span>{esc(b.strip())}</span>"
     w = t.split()
