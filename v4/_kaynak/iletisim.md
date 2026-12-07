@@ -6,7 +6,7 @@ Dosya: `iletisim.html`
 
 ## Bize Ulaşın
 
-Katernberger Str. 107, 45327 Essen, Almanya
+Katernberger Str. 107, 45327 Essen-Stadtbezirke VI
 
 Pazartesi - Cumartesi: 08:00 - 16:00
 
@@ -16,4 +16,4 @@ Pazartesi - Cumartesi: 08:00 - 16:00
 
 [info@siriusglobal.de](mailto:info@siriusglobal.de)
 
-[Google Maps'te Aç / Haritada Yol Tarifi Al](https://maps.google.com/?q=Katernberger+Str.+107,+45327+Essen,+Germany)
+[Google Maps'te Aç / Haritada Yol Tarifi Al](https://maps.google.com/?q=Katernberger+Str.+107,+45327+Essen-Stadtbezirke+VI)

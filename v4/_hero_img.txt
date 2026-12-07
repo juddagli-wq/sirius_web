@@ -3,7 +3,7 @@ ausbildung	img/ausbildung-sinif.webp
 denklik-basvurusu	../assets/images/fizyoterapist/tutku_fizyo_denklik.webp
 denklik-tamamlama	img/sinav.webp
 hakkimizda	img/hakkimizda-kopru.webp
-iletisim	map:Katernberger+Str.+107,+45327+Essen,+Germany
+iletisim	map:Katernberger+Str.+107,+45327+Essen-Stadtbezirke+VI
 index	../assets/sirius_in_hospital.webp
 isveren-ausbildung	img/ausbildung-sinif.webp
 isveren-doktor	img/doktor.webp
