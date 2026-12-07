@@ -25,4 +25,6 @@ for p in sorted(glob.glob(os.path.join(HERE, "*.html"))):
         page = page.replace('    <section id="partner-ulkeler"', "    " + mq + '\n\n    <section id="partner-ulkeler"', 1)
     if n == "sirius-talent":  # işveren sayfasında sağ üstteki Başvur butonu yok
         page = re.sub(r'\s*<button type="button" class="btn btn-orange hp-cta"[^>]*>.*?</button>', "", page, count=1, flags=re.S)
+        # üst çubuk: sabit hat (…56) yerine +49 178 491 99 54, altında (sonrasında) …70 mobil (kullanıcı 07.12)
+        page = page.replace('                <a href="tel:+4920132076856" class="top-contact-item" aria-label="Telefon: +49 2013 2076856">\n                    <i class="fa-solid fa-phone" aria-hidden="true"></i> +49 2013 2076856\n                </a>', '                <a href="tel:+491784919954" class="top-contact-item" aria-label="Mobil: +49 178 491 99 54">\n                    <i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i> +49 178 491 99 54\n                </a>', 1)
     open(p, "w", encoding="utf-8").write(page); print("kabuk:", n)
