@@ -18,7 +18,7 @@
         "Diyetisyen, Ebe, MTA, MTL, ATA, OTA": "Diätassistenten, Hebammen, MTA, MTL, ATA, OTA", // [*]
         "Ausbildung (Hemşire Yardımcısı ve Hemşire)": "Ausbildung (Pflegehilfe und Pflegefachkraft)", // [*]
         "Almanya'da TIR Şoförlüğü (Berufskraftfahrer)": "LKW-Fahrer in Deutschland (Berufskraftfahrer)", // [*]
-        "Almanca B2 Kursu ve Mesleki Almanca": "Deutschkurs B2 und berufsbezogenes Deutsch", // [*]
+        "Genel Almanca Kursu ve Mesleki Almanca": "Allgemeiner Deutschkurs und berufsbezogenes Deutsch", // [*]
         "Hizmetler ve Bilgiler": "Dienstleistungen & Infos",
         "Denklik Ön Başvurusu": "Anerkennungsverfahren (Bescheid)",
         "İşveren Bulma & Mülakat": "Arbeitgebersuche & Interview",
@@ -103,7 +103,7 @@
         "Diyetisyen, Ebe, MTA, MTL, ATA, OTA": "Dietitians, Midwives, MTA, MTL, ATA, OTA",
         "Ausbildung (Hemşire Yardımcısı ve Hemşire)": "Ausbildung (Nursing Assistant and Nurse)",
         "Almanya'da TIR Şoförlüğü (Berufskraftfahrer)": "Truck Driving in Germany (Berufskraftfahrer)",
-        "Almanca B2 Kursu ve Mesleki Almanca": "German B2 Course and Professional German",
+        "Genel Almanca Kursu ve Mesleki Almanca": "General German Course and Professional German",
         "Hizmetler ve Bilgiler": "Services & Information",
         "Denklik Ön Başvurusu": "Recognition Pre-Application",
         "İşveren Bulma & Mülakat": "Employer Search & Interview",
@@ -182,7 +182,7 @@
         "Diyetisyen, Ebe, MTA, MTL, ATA, OTA": "Diététiciens, sages-femmes, MTA, MTL, ATA, OTA",
         "Ausbildung (Hemşire Yardımcısı ve Hemşire)": "Ausbildung (aide-soignant et infirmier)",
         "Almanya'da TIR Şoförlüğü (Berufskraftfahrer)": "Chauffeur poids lourd en Allemagne (Berufskraftfahrer)",
-        "Almanca B2 Kursu ve Mesleki Almanca": "Cours d'allemand B2 et allemand professionnel",
+        "Genel Almanca Kursu ve Mesleki Almanca": "Cours d'allemand général et allemand professionnel",
         "Hizmetler ve Bilgiler": "Services & informations",
         "Denklik Ön Başvurusu": "Pré-demande d'équivalence",
         "İşveren Bulma & Mülakat": "Recherche d'employeur & entretien",
@@ -261,7 +261,7 @@
         "Diyetisyen, Ebe, MTA, MTL, ATA, OTA": "أخصائيو التغذية والقابلات وMTA وMTL وATA وOTA",
         "Ausbildung (Hemşire Yardımcısı ve Hemşire)": "التدريب المهني Ausbildung (مساعد تمريض وممرض)",
         "Almanya'da TIR Şoförlüğü (Berufskraftfahrer)": "قيادة الشاحنات في ألمانيا (Berufskraftfahrer)",
-        "Almanca B2 Kursu ve Mesleki Almanca": "دورة اللغة الألمانية B2 والألمانية المهنية",
+        "Genel Almanca Kursu ve Mesleki Almanca": "دورة اللغة الألمانية العامة والألمانية المهنية",
         "Hizmetler ve Bilgiler": "الخدمات والمعلومات",
         "Denklik Ön Başvurusu": "الطلب المبدئي لمعادلة الشهادة",
         "İşveren Bulma & Mülakat": "البحث عن صاحب عمل والمقابلة",
@@ -340,7 +340,7 @@
         "Diyetisyen, Ebe, MTA, MTL, ATA, OTA": "متخصصان تغذیه، ماماها، MTA، MTL، ATA، OTA",
         "Ausbildung (Hemşire Yardımcısı ve Hemşire)": "آوسبیلدونگ (کمک‌پرستار و پرستار)",
         "Almanya'da TIR Şoförlüğü (Berufskraftfahrer)": "رانندگی کامیون در آلمان (Berufskraftfahrer)",
-        "Almanca B2 Kursu ve Mesleki Almanca": "دوره زبان آلمانی B2 و آلمانی تخصصی",
+        "Genel Almanca Kursu ve Mesleki Almanca": "دوره آلمانی عمومی و آلمانی تخصصی",
         "Hizmetler ve Bilgiler": "خدمات و اطلاعات",
         "Denklik Ön Başvurusu": "پیش‌درخواست ارزشیابی مدرک",
         "İşveren Bulma & Mülakat": "یافتن کارفرما و مصاحبه",
@@ -433,7 +433,7 @@
         if (SAYFA_LANGS[lang] && !(window.SIRIUS_SAYFA || {})[lang] && !loading[lang]) {
             loading[lang] = 1;
             var sc = document.createElement("script");
-            sc.src = "i18n-sayfa-" + lang + ".js?v=v70";
+            sc.src = "i18n-sayfa-" + lang + ".js?v=v71";
             sc.onload = function () { if ((localStorage.getItem("sirius_lang") || "tr") === lang) apply(lang); };
             document.head.appendChild(sc);
         }

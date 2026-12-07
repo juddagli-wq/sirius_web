@@ -57,7 +57,7 @@ const translations = {
         mega_t_col1_3: "Ausbildung (Hemşire Yardımcısı ve Hemşire)",
         mega_t_col1_4: "Almanya'da TIR Şoförlüğü (Berufskraftfahrer)",
         mega_t_col1_5: "Diyetisyen, Ebe, MTA, MTL, ATA, OTA",
-        mega_t_col1_6: "Almanca B2 Kursu ve Mesleki Almanca",
+        mega_t_col1_6: "Genel Almanca Kursu ve Mesleki Almanca",
         mega_t_col2_title: "Hizmetler ve Bilgiler",
         mega_t_col2_1: "Sirius Global Programı",
         mega_t_col2_2: "Almanca Dil Okullarımız",
