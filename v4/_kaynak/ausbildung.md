@@ -9,11 +9,41 @@ Dosya: `ausbildung.html`
 
 ---
 
-### Ausbildung nedir?
+### Ausbildung ile Almanya'da Hemşire (Pflegefachfrau/Pflegefachmann) Olun
 
-Ausbildung, Almanya'nın meslek eğitim sistemidir. Teorik dersleri meslek okulunda, pratik eğitimi ise hastane, bakım evi veya evde bakım hizmetlerinde çalışarak alırsınız. Eğitim boyunca her ay maaş (Ausbildungsvergütung) alırsınız, okul ücreti ödemezsiniz.
+Sağlık alanında kariyer yapmak istiyor ama henüz hemşirelik eğitiminiz yok mu? Almanya'daki üç yıllık hemşirelik eğitimiyle (Ausbildung), eğitim boyunca her ay maaş alarak mesleğinizi Almanya'da öğrenirsiniz. Eğitimi tamamladığınızda Pflegefachfrau/Pflegefachmann unvanını alırsınız. Bu diploma tüm AB'de tanınır.
 
-Yurtdışından gelen adaylar için Ausbildung, Almanya'ya yerleşmenin en güvenli yollarından biridir. Eğitime özel bir vize ile gelirsiniz. Eğitimi başarıyla tamamladığınızda devlet tarafından tanınan bir diplomanız olur ve Almanya'da kalıcı olarak çalışma imkânı elde edersiniz.
+#### Eğitim Nasıl İlerler?
+
+- **Süre:** 3 yıl (tam zamanlı)
+- **Teori ve pratik bir arada:** Okulda derslere katılır, hastane, bakım evi ve evde bakım gibi farklı alanlarda uygulamalı çalışırsınız.
+- **Maaşlı eğitim:** Okul ücreti ödemezsiniz, eğitim boyunca her ay maaş alırsınız.
+- **Devlet sınavı:** Eğitim, yazılı, sözlü ve uygulamalı bir devlet sınavıyla tamamlanır.
+
+#### Eğitimden Sonra Görevleriniz
+
+- Hastanın bakım ihtiyacını belirler, ona özel bir bakım planı hazırlarsınız.
+- Vücut bakımı, beslenme, hareket ve yara bakımında hastalara destek olursunuz.
+- İlaç, enjeksiyon ve infüzyon uygular, pansuman yapar, tıbbi cihazları kullanırsınız.
+- Tedavi sürecinde hekimle birlikte çalışır, vizitlerde destek verirsiniz.
+- Bakım sürecini kayıt altına alır (Pflegedokumentation), vardiya devrini (Übergabe) yaparsınız.
+- Hastaları ve yakınlarını bilgilendirirsiniz.
+- Acil durumlarda ilk müdahaleyi yaparsınız.
+- Hemşire yardımcılarına ve stajyerlere rehberlik edersiniz.
+
+#### Nerede Çalışabilirsiniz?
+
+Hastaneler · Klinikler · Rehabilitasyon merkezleri · Bakım evleri · Evde bakım hizmetleri
+
+#### Kimler Başvurabilir?
+
+- Lise diploması (ya da eşdeğeri)
+- Okula ve işverene göre genellikle B1 veya B2 seviyesinde Almanca
+- Sağlık alanında çalışma isteği ve insanlarla çalışmaktan keyif almak
+
+#### Sirius Global ile Ausbildung'a Başlayın
+
+Dil kursundan okul ve işveren bulmaya, sözleşmeden Ausbildung vizesine ve Almanya'daki ilk günlerinize kadar tüm süreçte yanınızdayız.
 
 ---
 
@@ -26,18 +56,6 @@ Pflegefachassistenz eğitimi, sağlık sektörüne hızlı bir giriş yapmak ist
 - **Görevler:** Hemşirelere destek olmak, hastaların günlük bakımına, beslenmesine ve hareket etmesine yardımcı olmak, gözlem yapıp kayıt tutmak.
 - **Maaş:** Eğitim boyunca aylık maaş ödenir.
 - **Sonrası:** Mezun olunca hemşire yardımcısı olarak çalışabilir ya da kısaltılmış bir Pflegefachkraft eğitimiyle hemşire olabilirsiniz.
-
----
-
-### Pflegefachkraft (Hemşirelik / Pflegefachfrau – Pflegefachmann)
-
-Bu eğitim sonunda Almanya'da tam yetkili hemşire olursunuz.
-
-- **Süre:** Tam zamanlı olarak 3 yıl.
-- **Kapsam:** Eğitim genelci (generalistik) bir yapıdadır. Hastanede akut bakım, yaşlı bakımı, çocuk bakımı ve evde bakım alanlarının hepsini öğrenirsiniz.
-- **Maaş:** Kamu sektörü tarifesine göre eğitimin 1. yılında aylık brüt yaklaşık 1.490 €, 3. yılında yaklaşık 1.650 € alırsınız. Özel kurumlarda bu rakamlar farklı olabilir.
-- **Kariyer:** Diplomanız tüm Almanya'da ve AB'de tanınır. Mezuniyetten sonra hemşire olarak çalışabilir, yoğun bakım, anestezi veya yöneticilik gibi alanlarda uzmanlaşabilirsiniz.
-- **Dil şartı:** Okullar genellikle B2 seviyesinde Almanca bekler.
 
 ---
 
