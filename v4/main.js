@@ -82,7 +82,7 @@ const translations = {
         mega_e_col2_1: "Nitelikli Personel Vermittlung",
         mega_e_col2_2: "İnterkültürel Atölyeler",
         mega_e_col2_3: "Vize & Denklik Hizmetleri",
-        mega_e_col2_4: "Gütesiegel & Etik İşe Alım",
+        mega_e_col2_4: "Etik İşe Alım",
         mega_e_col3_title: "İşveren Görüşmesi",
         mega_e_col3_desc: "Kurumunuz için uzman mı arıyorsunuz?",
         mega_e_col3_btn: "Görüşme Talebi Alın",
@@ -94,7 +94,7 @@ const translations = {
         mega_a_col1_1: "Vizyon & Misyonumuz",
         mega_a_col1_2: "Essen Genel Merkezimiz",
         mega_a_col2_title: "Kalite & Etik",
-        mega_a_col2_1: "Gütesiegel Etik İşe Alım",
+        mega_a_col2_1: "Etik İşe Alım",
         mega_a_col2_2: "Basın & Medya",
         mega_a_col3_title: "İletişim",
         mega_a_col3_desc: "Bizimle doğrudan iletişime geçin.",
@@ -208,7 +208,7 @@ const translations = {
         mega_e_col2_1: "Qualifizierte Personalvermittlung",
         mega_e_col2_2: "Interkulturelle Workshops",
         mega_e_col2_3: "Visum & Anerkennungsservice",
-        mega_e_col2_4: "Gütesiegel & Ethisches Recruiting",
+        mega_e_col2_4: "Ethisches Recruiting",
         mega_e_col3_title: "Arbeitgeber-Gespräch",
         mega_e_col3_desc: "Suchen Sie Fachkräfte für Ihre Einrichtung?",
         mega_e_col3_btn: "Beratung anfordern",
@@ -220,7 +220,7 @@ const translations = {
         mega_a_col1_1: "Vision & Mission",
         mega_a_col1_2: "Standort Essen",
         mega_a_col2_title: "Qualität & Ethik",
-        mega_a_col2_1: "Gütesiegel Faire Anwerbung",
+        mega_a_col2_1: "Ethische Anwerbung",
         mega_a_col2_2: "Presse & Medien",
         mega_a_col3_title: "Kontakt",
         mega_a_col3_desc: "Kontaktieren Sie uns direkt.",
@@ -244,7 +244,7 @@ const translations = {
         
         hero_tag_employer: `<i class="fa-solid fa-building-hospital" aria-hidden="true"></i> PERSONAL- UND RECRUITING-LÖSUNGEN`,
         hero_title_employer: `Qualifizierte internationale Fachkräfte <span class="highlight">mit ethischer Anwerbung</span>`,
-        hero_desc_employer: `Wir decken den Fachkräftebedarf deutscher Kliniken und Pflegeeinrichtungen nachhaltig. Mit Gütesiegel 'Faire Anwerbung Pflege Deutschland' garantieren wir volle Transparenz und Qualität.`,
+        hero_desc_employer: `Wir decken den Fachkräftebedarf deutscher Kliniken und Pflegeeinrichtungen nachhaltig. garantieren wir volle Transparenz und Qualität.`,
         
         cta_wizard: `<i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> Eignungstest starten`,
         cta_jobs: `<i class="fa-solid fa-briefcase" aria-hidden="true"></i> Stellenangebote entdecken`,
@@ -334,7 +334,7 @@ const translations = {
         mega_e_col2_1: "Qualified Staff Placement",
         mega_e_col2_2: "Intercultural Workshops",
         mega_e_col2_3: "Visa & Recognition Services",
-        mega_e_col2_4: "Quality Seal & Ethical Recruiting",
+        mega_e_col2_4: "Ethical Recruiting",
         mega_e_col3_title: "Employer Meeting",
         mega_e_col3_desc: "Looking for specialists for your institution?",
         mega_e_col3_btn: "Request Consultation",
@@ -346,7 +346,7 @@ const translations = {
         mega_a_col1_1: "Vision & Mission",
         mega_a_col1_2: "Essen HQ Office",
         mega_a_col2_title: "Quality & Ethics",
-        mega_a_col2_1: "Fair Recruitment Quality Seal",
+        mega_a_col2_1: "Ethical Recruitment",
         mega_a_col2_2: "Press & Media",
         mega_a_col3_title: "Contact",
         mega_a_col3_desc: "Get in touch with us directly.",
@@ -370,7 +370,7 @@ const translations = {
         
         hero_tag_employer: `<i class="fa-solid fa-building-hospital" aria-hidden="true"></i> HEALTHCARE RECRUITMENT SOLUTIONS`,
         hero_title_employer: `Qualified International Talent <span class="highlight">with Ethical Recruitment</span>`,
-        hero_desc_employer: `We manage end-to-end recruitment for German hospitals and clinics. Backed by the 'Fair Recruitment' seal, we ensure 100% compliance, language competence, and long-term retention.`,
+        hero_desc_employer: `We manage end-to-end recruitment for German hospitals and clinics. we ensure 100% compliance, language competence, and long-term retention.`,
         
         cta_wizard: `<i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> Start Eligibility Test`,
         cta_jobs: `<i class="fa-solid fa-briefcase" aria-hidden="true"></i> Explore Open Positions`,
@@ -457,7 +457,7 @@ const translations = {
         mega_e_col2_1: "Recrutement Qualifié",
         mega_e_col2_2: "Ateliers Interculturels",
         mega_e_col2_3: "Service Visa & Homologation",
-        mega_e_col2_4: "Label Éthique de Recrutement",
+        mega_e_col2_4: "Recrutement éthique",
         mega_e_col3_title: "Rendez-vous Employeur",
         mega_e_col3_desc: "Vous cherchez des spécialistes?",
         mega_e_col3_btn: "Demander un Conseil",
@@ -468,7 +468,7 @@ const translations = {
         mega_a_col1_1: "Vision & Mission",
         mega_a_col1_2: "Bureau d'Essen",
         mega_a_col2_title: "Qualité & Éthique",
-        mega_a_col2_1: "Label de Recrutement Équitable",
+        mega_a_col2_1: "Recrutement éthique",
         mega_a_col2_2: "Presse & Médias",
         mega_a_col3_title: "Contact",
         mega_a_col3_desc: "Contactez-nous directement.",
@@ -487,7 +487,7 @@ const translations = {
         
         hero_tag_employer: `<i class="fa-solid fa-building-hospital" aria-hidden="true"></i> SOLUTIONS DE RECRUTEMENT DE SANTÉ`,
         hero_title_employer: `Talents internationaux qualifiés <span class="highlight">avec recrutement éthique</span>`,
-        hero_desc_employer: `Nous répondons durablement aux besoins en personnel des hôpitaux allemands avec le label 'Faire Anwerbung'.`,
+        hero_desc_employer: `Nous répondons durablement aux besoins en personnel des hôpitaux allemands.`,
         
         cta_wizard: `<i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> Test d'Éligibilité`,
         cta_jobs: `<i class="fa-solid fa-briefcase" aria-hidden="true"></i> Explorer les Offres`,
@@ -573,7 +573,7 @@ const translations = {
         mega_e_col2_1: "تأمين الكوادر المؤهلة",
         mega_e_col2_2: "ورش العمل الثقافية",
         mega_e_col2_3: "خدمات التأشيرة والمعادلة",
-        mega_e_col2_4: "علامة التوظيف الأخلاقي",
+        mega_e_col2_4: "التوظيف الأخلاقي",
         mega_e_col3_title: "استشارة أصحاب العمل",
         mega_e_col3_desc: "هل تبحث عن كوادر لمؤسستك؟",
         mega_e_col3_btn: "طلب استشارة",
@@ -584,7 +584,7 @@ const translations = {
         mega_a_col1_1: "الرؤية والرسالة",
         mega_a_col1_2: "مقراتنا في إيسن وبرلين",
         mega_a_col2_title: "الجودة والأخلاقيات",
-        mega_a_col2_1: "معيار التوظيف العادل",
+        mega_a_col2_1: "التوظيف الأخلاقي",
         mega_a_col2_2: "الصحافة والإعلام",
         mega_a_col3_title: "التواصل",
         mega_a_col3_desc: "تواصل معنا مباشرة.",
@@ -700,7 +700,7 @@ const translations = {
         mega_a_col1_1: "چشم‌انداز و ماموریت",
         mega_a_col1_2: "دفاتر اسن و برلین",
         mega_a_col2_title: "کیفیت و اخلاق",
-        mega_a_col2_1: "گواهی استخدام عادلانه",
+        mega_a_col2_1: "استخدام اخلاقی",
         mega_a_col2_2: "مطبوعات و رسانه‌ها",
         mega_a_col3_title: "ارتباط با ما",
         mega_a_col3_desc: "مستقیماً با ما در تماس باشید.",
@@ -1698,4 +1698,14 @@ document.addEventListener('click', (e) => {
     f.referrerPolicy = 'no-referrer-when-downgrade';
     f.allowFullscreen = true;
     box.replaceWith(f);
+});
+
+/* Escape: form penceresini ve açık mobil menüyü kapat (08.12) */
+document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    const m = document.getElementById('contact-modal');
+    if (m && m.classList.contains('active')) { closeModal(); return; }
+    const menu = document.querySelector('.hp-menu.open');
+    if (menu) { menu.classList.remove('open'); const b = document.querySelector('.hp-burger'); if (b) { b.setAttribute('aria-expanded', 'false'); b.focus(); } }
+    document.querySelectorAll('.lang-selector-dropdown.open').forEach(d => d.classList.remove('open'));
 });
