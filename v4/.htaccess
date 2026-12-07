@@ -1,0 +1,212 @@
+# Sirius Global – IONOS (Apache) ayarları. 08.12.2026
+# Bu dosya site köküne (siriusglobal.de/) v4 klasörünün içeriğiyle birlikte yüklenir.
+# GitHub Pages bu dosyayı yok sayar; yalnız IONOS'ta etkilidir. Yayından sonra 404 kayıtlarını izleyin.
+
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header always set Strict-Transport-Security "max-age=31536000" env=HTTPS
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType text/css "access plus 7 days"
+  ExpiresByType application/javascript "access plus 7 days"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml text/plain application/xml
+</IfModule>
+
+AddType font/woff2 .woff2
+
+# Gizli/yardımcı dosyalar dışarı verilmez
+<FilesMatch "^(_.*|.*\.(md|py|txt\.bak))$">
+  Require all denied
+</FilesMatch>
+<FilesMatch "^(robots\.txt|llms\.txt)$">
+  Require all granted
+</FilesMatch>
+
+RewriteEngine On
+RewriteRule ^favicon\.ico$ /favicon-32.png [L]
+# --- Eski WordPress adresleri -> yeni site (301) ---
+# Kanonik host: https + www yok (karar sizin; tersi de olabilir)
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^(.*)$ https://siriusglobal.de/$1 [R=301,L]
+
+RewriteRule ^adaylar/?$ / [R=301,L,NC]
+RewriteRule ^adaylar/sirius-dil-okullarimiz/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^adaylar/sirius-hemsirelik-istihdam-programi/?$ /sirius-hemsirelik.html [R=301,L,NC]
+RewriteRule ^adaylar/yetkinlik-ve-nitelik-kazandirma/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^aile-birlesimi-danismanligi/?$ /vize.html [R=301,L,NC]
+RewriteRule ^aile-birlesimi-icin-almanca/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^akademi-2/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^akademi/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^alanlar-uzmanliklar/?$ /sirius-saglik-meslekleri.html [R=301,L,NC]
+RewriteRule ^alanlar-uzmanliklar/diger-branslar/?$ / [R=301,L,NC]
+RewriteRule ^alanlar-uzmanliklar/saglik-profesyonelleri/?$ /sirius-saglik-meslekleri.html [R=301,L,NC]
+RewriteRule ^alanlarimiz/?$ / [R=301,L,NC]
+RewriteRule ^b2-almanca/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^basvuru-formu/?$ /iletisim.html [R=301,L,NC]
+RewriteRule ^de/8324-2(/.*)?/?$ / [R=301,L,NC]
+RewriteRule ^de/8341-2(/.*)?/?$ / [R=301,L,NC]
+RewriteRule ^de/anfrageformular-2(/.*)?/?$ /iletisim.html [R=301,L,NC]
+RewriteRule ^de/anfrageformular(/.*)?/?$ /iletisim.html [R=301,L,NC]
+RewriteRule ^de/arbeitsvermittlungsberatung(/.*)?/?$ /isveren-bulma.html [R=301,L,NC]
+RewriteRule ^de/b2-deutsch(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^de/bewerbungsberatung(/.*)?/?$ /isveren-bulma.html [R=301,L,NC]
+RewriteRule ^de/crashkurs-fuer-gesundheitsberufe(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^de/datenschutz(/.*)?/?$ /datenschutz.html [R=301,L,NC]
+RewriteRule ^de/deutsch-fuer-aerzte(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^de/deutsch-fuer-familienzusammenfuehrung(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^de/deutsch-fuer-gesundheitsberufe(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^de/erster-schritt-beratung-2(/.*)?/?$ / [R=301,L,NC]
+RewriteRule ^de/erster-schritt-beratung(/.*)?/?$ / [R=301,L,NC]
+RewriteRule ^de/familienzusammenfuehrungsberatung(/.*)?/?$ /vize.html [R=301,L,NC]
+RewriteRule ^de/impressum(/.*)?/?$ /impressum.html [R=301,L,NC]
+RewriteRule ^de/initiativebewerbung(/.*)?/?$ /iletisim.html [R=301,L,NC]
+RewriteRule ^de/jobboerse(/.*)?/?$ / [R=301,L,NC]
+RewriteRule ^de/kontaktformular(/.*)?/?$ /iletisim.html [R=301,L,NC]
+RewriteRule ^de/online-deutschkurse(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^de/sirius-academy(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^de/sirius-doctor-2(/.*)?/?$ /sirius-doktorluk.html [R=301,L,NC]
+RewriteRule ^de/sirius-karriereberatung(/.*)?/?$ /isveren-bulma.html [R=301,L,NC]
+RewriteRule ^de/sirius-medicare-3(/.*)?/?$ /sirius-hemsirelik.html [R=301,L,NC]
+RewriteRule ^de/sirius-partner-3(/.*)?/?$ /sirius-talent.html [R=301,L,NC]
+RewriteRule ^de/sirius-pflege(/.*)?/?$ /sirius-hemsirelik.html [R=301,L,NC]
+RewriteRule ^de/sirius-physiotherapeuten(/.*)?/?$ /sirius-hemsirelik.html [R=301,L,NC]
+RewriteRule ^de/sirius-talent-3(/.*)?/?$ /sirius-talent.html [R=301,L,NC]
+RewriteRule ^de/sirius-wohnung(/.*)?/?$ /konaklama.html [R=301,L,NC]
+RewriteRule ^de/siriustalks-3(/.*)?/?$ / [R=301,L,NC]
+RewriteRule ^de/startseite(/.*)?/?$ / [R=301,L,NC]
+RewriteRule ^de/ueber-uns(/.*)?/?$ /hakkimizda.html [R=301,L,NC]
+RewriteRule ^de/unsere-allgemeine-deutschkurse(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^de/unsere-bereiche(/.*)?/?$ / [R=301,L,NC]
+RewriteRule ^de/visa-beratung(/.*)?/?$ /vize.html [R=301,L,NC]
+RewriteRule ^doktorlar-icin-almanca/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^en/about-us(/.*)?/?$ /hakkimizda.html [R=301,L,NC]
+RewriteRule ^en/academy(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^en/application-form(/.*)?/?$ /iletisim.html [R=301,L,NC]
+RewriteRule ^en/career-opportunities(/.*)?/?$ / [R=301,L,NC]
+RewriteRule ^en/contact-us(/.*)?/?$ /iletisim.html [R=301,L,NC]
+RewriteRule ^en/crash-course-for-healthcare-professions(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^en/family-reunification-consultancy-2(/.*)?/?$ /vize.html [R=301,L,NC]
+RewriteRule ^en/family-reunification-consultancy(/.*)?/?$ /vize.html [R=301,L,NC]
+RewriteRule ^en/first-step-consultancy(/.*)?/?$ / [R=301,L,NC]
+RewriteRule ^en/german-for-doctors(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^en/german-for-family-reunification(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^en/german-for-healthcare-professions(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^en/german-level-b2(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^en/homepage(/.*)?/?$ / [R=301,L,NC]
+RewriteRule ^en/job-application-consultancy(/.*)?/?$ /isveren-bulma.html [R=301,L,NC]
+RewriteRule ^en/job-placement-consultancy(/.*)?/?$ /isveren-bulma.html [R=301,L,NC]
+RewriteRule ^en/legal-notice(/.*)?/?$ /legal-notice.html [R=301,L,NC]
+RewriteRule ^en/online-german-courses(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^en/our-general-german-courses(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^en/our-services(/.*)?/?$ / [R=301,L,NC]
+RewriteRule ^en/privacy(/.*)?/?$ /datenschutz.html [R=301,L,NC]
+RewriteRule ^en/professional-equivalence-consultancy(/.*)?/?$ /denklik-basvurusu.html [R=301,L,NC]
+RewriteRule ^en/request-form(/.*)?/?$ /iletisim.html [R=301,L,NC]
+RewriteRule ^en/sirius-career-consultancy(/.*)?/?$ /isveren-bulma.html [R=301,L,NC]
+RewriteRule ^en/sirius-doctor(/.*)?/?$ /sirius-doktorluk.html [R=301,L,NC]
+RewriteRule ^en/sirius-home-2(/.*)?/?$ /konaklama.html [R=301,L,NC]
+RewriteRule ^en/sirius-medicare-2(/.*)?/?$ /sirius-hemsirelik.html [R=301,L,NC]
+RewriteRule ^en/sirius-nurse-program(/.*)?/?$ /sirius-hemsirelik.html [R=301,L,NC]
+RewriteRule ^en/sirius-nursing-assistant-vocational-training(/.*)?/?$ /ausbildung.html [R=301,L,NC]
+RewriteRule ^en/sirius-nursing(/.*)?/?$ /sirius-hemsirelik.html [R=301,L,NC]
+RewriteRule ^en/sirius-partner-2(/.*)?/?$ /sirius-talent.html [R=301,L,NC]
+RewriteRule ^en/sirius-physiotherapy(/.*)?/?$ /sirius-hemsirelik.html [R=301,L,NC]
+RewriteRule ^en/sirius-talent-2(/.*)?/?$ /sirius-talent.html [R=301,L,NC]
+RewriteRule ^en/sirius-vocational-training(/.*)?/?$ /ausbildung.html [R=301,L,NC]
+RewriteRule ^en/siriustalks-2(/.*)?/?$ / [R=301,L,NC]
+RewriteRule ^en/visa-consultancy(/.*)?/?$ /vize.html [R=301,L,NC]
+RewriteRule ^gizlilik-politikasi/?$ /datenschutz.html [R=301,L,NC]
+RewriteRule ^hakkimizda/?$ /hakkimizda.html [R=301,L,NC]
+RewriteRule ^iletisim/?$ /iletisim.html [R=301,L,NC]
+RewriteRule ^ilk-adim-danismanligi/?$ / [R=301,L,NC]
+RewriteRule ^is-basvuru-danismanligi/?$ /isveren-bulma.html [R=301,L,NC]
+RewriteRule ^ise-yerlestirme-danismanligi/?$ /isveren-bulma.html [R=301,L,NC]
+RewriteRule ^kariyer-firsatlari/?$ / [R=301,L,NC]
+RewriteRule ^kunye/?$ /impressum.html [R=301,L,NC]
+RewriteRule ^magaza/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^mesleki-almanca-kurslarimiz/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^mesleki-denklik-danismanligi/?$ /denklik-basvurusu.html [R=301,L,NC]
+RewriteRule ^odeme/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^online-almanca-kursu/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^ru/академия-sirius(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^ru/вакансии(/.*)?/?$ / [R=301,L,NC]
+RewriteRule ^ru/визовая-консультация(/.*)?/?$ /vize.html [R=301,L,NC]
+RewriteRule ^ru/главная-страница(/.*)?/?$ / [R=301,L,NC]
+RewriteRule ^ru/интенсивные-курсы-для-медицинского-п(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^ru/консультации-по-воссоединению-семьи(/.*)?/?$ /vize.html [R=301,L,NC]
+RewriteRule ^ru/консультации-по-трудоустройству(/.*)?/?$ /isveren-bulma.html [R=301,L,NC]
+RewriteRule ^ru/консультация-по-подготовке-заявки-на(/.*)?/?$ /isveren-bulma.html [R=301,L,NC]
+RewriteRule ^ru/консультирование-по-профессионально(/.*)?/?$ /denklik-basvurusu.html [R=301,L,NC]
+RewriteRule ^ru/контакты(/.*)?/?$ /iletisim.html [R=301,L,NC]
+RewriteRule ^ru/немецкий-для-воссоединения-семьи(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^ru/немецкий-для-медицинского-персонала(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^ru/немецкий-язык-для-врачей(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^ru/о-нас(/.*)?/?$ /hakkimizda.html [R=301,L,NC]
+RewriteRule ^ru/общие-курсы-немецкого-языка(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^ru/онлайн-курсы-немецкого-языка(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^ru/первоэтапная-консультация(/.*)?/?$ / [R=301,L,NC]
+RewriteRule ^ru/профессиональное-обучение-компании-siriu(/.*)?/?$ /ausbildung.html [R=301,L,NC]
+RewriteRule ^ru/профессиональное-обучение-помощника(/.*)?/?$ /ausbildung.html [R=301,L,NC]
+RewriteRule ^ru/профессиональное-обучение-sirius(/.*)?/?$ /ausbildung.html [R=301,L,NC]
+RewriteRule ^ru/профессиональное-сестринское-образо(/.*)?/?$ /ausbildung.html [R=301,L,NC]
+RewriteRule ^ru/сестринское-дело-sirius(/.*)?/?$ /sirius-hemsirelik.html [R=301,L,NC]
+RewriteRule ^ru/сириус-карьерное-консультирование(/.*)?/?$ /isveren-bulma.html [R=301,L,NC]
+RewriteRule ^ru/сферы-работы(/.*)?/?$ / [R=301,L,NC]
+RewriteRule ^ru/уровень-в2-немецкого-языка(/.*)?/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^ru/форма-заявки-3(/.*)?/?$ /iletisim.html [R=301,L,NC]
+RewriteRule ^ru/форма-заявки(/.*)?/?$ /iletisim.html [R=301,L,NC]
+RewriteRule ^ru/sirius-врач(/.*)?/?$ /sirius-doktorluk.html [R=301,L,NC]
+RewriteRule ^ru/sirius-дома(/.*)?/?$ /konaklama.html [R=301,L,NC]
+RewriteRule ^ru/sirius-физиотерапия(/.*)?/?$ /sirius-hemsirelik.html [R=301,L,NC]
+RewriteRule ^ru/sirius-medicare-4(/.*)?/?$ /sirius-hemsirelik.html [R=301,L,NC]
+RewriteRule ^ru/sirius-partner-4(/.*)?/?$ /sirius-talent.html [R=301,L,NC]
+RewriteRule ^ru/sirius-talent-4(/.*)?/?$ /sirius-talent.html [R=301,L,NC]
+RewriteRule ^ru/sirius-talks(/.*)?/?$ / [R=301,L,NC]
+RewriteRule ^saglik-personeli-icin-almanca/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^saglik-personeli-icin-craschkurs/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^sepet/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^shop/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^shop/cart/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^shop/checkout/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^shop/my-account/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^sirius-akademi-almanca-ogren/?$ /almanca-kursu.html [R=301,L,NC]
+RewriteRule ^sirius-doktor/?$ /sirius-doktorluk.html [R=301,L,NC]
+RewriteRule ^sirius-fizyo-istihdam-ve-hazirlik-programi/?$ /sirius-hemsirelik.html [R=301,L,NC]
+RewriteRule ^sirius-fizyoterapi/?$ /sirius-hemsirelik.html [R=301,L,NC]
+RewriteRule ^sirius-hemsirelik/?$ /sirius-hemsirelik.html [R=301,L,NC]
+RewriteRule ^sirius-home/?$ /konaklama.html [R=301,L,NC]
+RewriteRule ^sirius-kariyer-danismanligi/?$ /isveren-bulma.html [R=301,L,NC]
+RewriteRule ^sirius-medicare/?$ /sirius-hemsirelik.html [R=301,L,NC]
+RewriteRule ^sirius-mesleki-egitim/?$ /ausbildung.html [R=301,L,NC]
+RewriteRule ^sirius-partner/?$ /sirius-talent.html [R=301,L,NC]
+RewriteRule ^sirius-talent/?$ /sirius-talent.html [R=301,L,NC]
+RewriteRule ^siriusblog/?$ / [R=301,L,NC]
+RewriteRule ^siriustalks/?$ / [R=301,L,NC]
+RewriteRule ^talep-formu/?$ /iletisim.html [R=301,L,NC]
+RewriteRule ^vize-danismanligi/?$ /vize.html [R=301,L,NC]
+
+# Güvenlik ağı: listede olmayan eski dil yolları
+RewriteRule ^ru(/.*)?$ / [R=301,L]
+# DİKKAT: ileride /de/ ve /en/ statik dil klasörleri açılırsa aşağıdaki iki satırı kaldırın/daraltın
+RewriteRule ^de/[^/]+/[^/]+/?$ / [R=301,L]
+RewriteRule ^en/[^/]+/[^/]+/?$ / [R=301,L]
+# WordPress kalıntıları
+RewriteRule ^(wp-admin|wp-login\.php|wp-content|feed|w-panel)(/.*)?$ - [G,L]

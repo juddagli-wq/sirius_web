@@ -432,6 +432,8 @@ def build_page(name):
     if name in LEGAL:
         page = page.replace('content="noindex, nofollow"> <!-- TASLAK', 'content="noindex, follow"> <!-- TASLAK')
     if name != "index": page = MARQ.sub("", page)
+    if name == "404":  # sunucu bu sayfayı her adreste gösterir; göreli yollar kökten çözülsün (IONOS)
+        page = page.replace("<head>", '<head>\n    <base href="/">', 1)
     open(os.path.join(HERE, name + ".html"), "w", encoding="utf-8").write(page)
 
 def desc_of(secs):

@@ -1,0 +1,18 @@
+# Sirius Global – siriusglobal.de
+User-agent: *
+Allow: /
+Disallow: /_kaynak/
+
+# Yapay zekâ arama botları da izinli
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://siriusglobal.de/sitemap.xml
