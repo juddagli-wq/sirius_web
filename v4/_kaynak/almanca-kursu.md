@@ -1,10 +1,10 @@
-# Genel Almanca Kursu ve Mesleki Almanca | Sirius Global
+# Genel ve Mesleki Almanca Kursu | Sirius Global
 
 Dosya: `almanca-kursu.html`
 
 *ALMANYA'DA ÇALIŞMAK*
 
-## Genel Almanca Kursu ve Mesleki Almanca
+## Genel ve Mesleki Almanca Kursu
 
 - **Almanya'da kariyerinizin anahtarı:** Almanca
 

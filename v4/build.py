@@ -59,7 +59,7 @@ def _fmt(s):
     s = re.sub(r"(?<![\w*])\*([^*]+?)\*(?![\w*])", r"<em>\1</em>", s)
     return s
 
-TEK_RENK = {"Mesleki Almanca (Fachsprache)", "Günlük Hayat Almancası (Alltagssprache)", "Mesleki Simülasyonlar", "Anadili Almanca Olan Öğretmenlerle Konuşma Pratiği"}  # tek renk (lacivert) kalacak başlıklar
+TEK_RENK = {"Genel ve Mesleki Almanca Kursu", "Mesleki Almanca (Fachsprache)", "Günlük Hayat Almancası (Alltagssprache)", "Mesleki Simülasyonlar", "Anadili Almanca Olan Öğretmenlerle Konuşma Pratiği"}  # tek renk (lacivert) kalacak başlıklar
 
 # Üstte ana başlık, altta bir ton açık lacivert ikinci satır (07.12, kullanıcı isteği)
 IKI_SATIR = {"Ausbildung (Hemşire Yardımcılığı ve Hemşirelik)": ("Ausbildung", "(Hemşire Yardımcılığı ve Hemşirelik)"),
