@@ -133,7 +133,7 @@ Fiyat talep üzerine
 
 ### Kurs programımız
 
-#### 1. B2 Genel Almanca (Allgemeinsprache)
+#### 1. A1–B2 Genel Almanca (Allgemeinsprache)
 
 Dilbilgisi, okuma, dinleme, yazma ve konuşma becerilerinizi B2 seviyesine taşıyoruz. Kurs, telc veya Goethe gibi resmi olarak tanınan B2 sınavlarına hazırlık niteliğindedir.
 
