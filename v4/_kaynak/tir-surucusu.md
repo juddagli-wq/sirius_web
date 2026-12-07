@@ -17,6 +17,55 @@ Almanya, Avrupa'nın lojistik merkezidir ve ülkede on binlerce kamyon şoförü
 - **AB ehliyeti (C/CE sınıfı):** Türkiye'de aldığınız ehliyet Almanya'da kalıcı olarak geçerli değildir, Alman ehliyetine çevrilmesi gerekir. Bunun için Almanya'da teorik ve pratik sınava girersiniz. Sürücü kursuna gitme zorunluluğu yoktur.
 - **Mesleki şoförlük yeterliliği (Grundqualifikation / Kod 95):** Ticari şoförlerin IHK'da (Sanayi ve Ticaret Odası) girdikleri bir yeterlilik sınavıdır. Sınavı geçenlere Fahrerqualifizierungsnachweis (FQN) adlı bir belge verilir.
 
+
+---
+
+### Bildungsgutschein ile C/CE Ehliyeti ve Mesleki Yeterlilik
+
+#### Bildungsgutschein nedir?
+
+Bildungsgutschein, Alman İş Ajansı'nın (Agentur für Arbeit) mesleki eğitim için verdiği karşılıksız bir burstur. Geri ödemesi yoktur. Başvurunuz onaylanırsa eğitim masraflarınızın %100'ü devlet tarafından karşılanır.
+
+TIR şoförlüğü Almanya'da en çok ihtiyaç duyulan meslekler arasındadır. Bu yüzden C/CE ehliyeti ve mesleki şoförlük yeterliliği (Kod 95) eğitimleri bu bursun en sık verildiği alanlardandır.
+
+#### Burs hangi masrafları karşılar?
+
+- C/CE ehliyet eğitimi: teorik ve pratik dersler
+- Mesleki yeterlilik eğitimi (Kod 95) ve IHK sınavı
+- Sınav ve başvuru ücretleri
+- Duruma göre yol masrafları ve gerekirse konaklama desteği
+
+---
+
+### Yurt dışından gelen adaylar için nasıl işler?
+
+Almanya'ya geldiğiniz andan itibaren süreci sizin için yönetiyoruz:
+
+#### Almanya'ya varış ve ikamet
+
+Ev bulma, ikamet kaydı (Anmeldung) ve oturum işlemlerinizde size destek oluruz.
+
+#### Agentur für Arbeit kaydı
+
+Sizi Agentur für Arbeit'ın sistemine kaydeder, ilk görüşmeye birlikte hazırlanırız.
+
+#### Burs başvurusu
+
+İkametiniz tamamlandığı an Bildungsgutschein başvurunuzu sizin adınıza başlatır ve takip ederiz.
+
+#### Eğitim
+
+Burs onaylandığında sizi uygun eğitim kurumuna yerleştiririz.
+
+#### Almanya'da tanınmış Berufskraftfahrer olun
+
+Ehliyet ve Kod 95 sınavlarını geçtiğinizde Almanya'da tanınmış bir Berufskraftfahrer (profesyonel sürücü) olursunuz ve resmi olarak sürüş yetkisi kazanırsınız. Böylece işvereninizin yanında hemen direksiyon başına geçebilirsiniz.
+
+---
+
+### Neden Sirius Global?
+
+Bildungsgutschein başvurusu bürokratik ve detaylı bir süreçtir. Sirius Global, bu başvuruyu adaylar adına baştan sona yürüten Almanya'daki az sayıdaki şirketten biridir. Siz eğitiminize odaklanın, bürokrasiyi biz halledelim.
 ---
 
 ### Almanya'ya gelmenin iki yolu
