@@ -34,19 +34,6 @@ Almanya'da araç servisleri, elektrik firmaları, metal atölyeleri ve sanayi i�
 
 ---
 
-### Hangi şartlarda aday sunuyoruz?
-
-#### Size sunduğumuz her aday aşağıdaki şartları karşılar:
-
-- **Mesleki yeterlilik belgesi:** Kendi ülkesinde devlet tarafından tanınan bir meslek belgesi. Bu genellikle kalfalık veya ustalık belgesidir.
-- **Resmi denklik kararı:** Her adayın IHK veya HWK'nın yetkili denklik biriminden alınmış bir kararı vardır. Bu karar ya tam denklik kararı ya da eksikleri tek tek gösteren kısmi denklik kararı olur. Böylece adayın hangi şartlarla çalışmaya başlayabileceğini daha mülakattan önce bilirsiniz.
-- **En az A2 seviyesinde Almanca:** Bütün adaylarımız Almanya'ya en az A2 seviyesinde Almanca ile gelir ve Almanya'da mesleki Almanca kurslarıyla dillerini geliştirmeye devam eder.
-- **Mesleki deneyim:** Kendi alanında belgelenmiş iş deneyimi.
-- **Eksiksiz belgeler:** Meslek belgesi, deneyim belgeleri ve kimlik belgeleri önceden kontrol edilir.
-- **Motivasyon ve uyum:** Almanya'da uzun vadeli bir kariyer ve hayat kurmaya kararlı adaylar.
-
----
-
 ### Personel ihtiyacınızı konuşalım
 
 Firmanızın ihtiyaçlarını öğrenmek ve size özel bir plan hazırlamak için hemen görüşme talep edin.
