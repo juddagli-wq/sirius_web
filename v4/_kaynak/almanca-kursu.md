@@ -133,6 +133,8 @@ Fiyat talep üzerine
 
 ### Kurs programımız
 
+Programımız genel Almancayı, Goethe, ÖSD ve telc sınavlarına hazırlığı ve Almanya’da günlük hayatta ihtiyaç duyacağınız Almancayı bir araya getirir. Ünite sınavları ve aylık seviye belirleme sınavlarıyla ilerlemenizi düzenli olarak ölçer, her zaman doğru seviyede öğrenmenizi sağlarız.
+
 #### 1. A1–B2 Genel Almanca (Allgemeinsprache)
 
 Dilbilgisi, okuma, dinleme, yazma ve konuşma becerilerinizi B2 seviyesine taşıyoruz. Kurs, telc veya Goethe gibi resmi olarak tanınan B2 sınavlarına hazırlık niteliğindedir.
