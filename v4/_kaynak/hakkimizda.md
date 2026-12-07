@@ -32,6 +32,6 @@ Aday süreçlerimizi, Dünya Sağlık Örgütü'nün (WHO) uluslararası sağlı
 
 Sirius Akademi bünyesinde A1'den C1 FSP tıp Almancasına kadar anadili Almanca olan sertifikalı eğitmenlerle çalışırız.
 
-#### 360° Relokasyon Desteği
+#### Şeffaflık ve Dürüstlük
 
-Sirius Home ile adaylarımızın Almanya'daki konaklama, resmi daire kaydı (Anmeldung) ve sosyal uyumunu garanti altına alırız.
+Adaylarımıza ve işverenlerimize süreçler, süreler ve şartlar hakkında baştan açık ve dürüst bilgi veririz. Gerçekçi olmayan vaatlerde bulunmayız. Hedefimiz hızlı bir yerleştirme değil, Almanya'da uzun vadeli ve kalıcı bir iş birliğidir.
