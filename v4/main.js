@@ -1659,7 +1659,7 @@ document.addEventListener('click', function (e) {
         ar: ['نموذج التسجيل في دورة اللغة الألمانية', 'املأ النموذج وسنتواصل معك.'],
         fa: ['فرم ثبت‌نام دوره زبان آلمانی', 'فرم را پر کنید، با شما تماس می‌گیریم.']
     }[L] || null;
-    openModal('candidate');
+    openModal('candidate', 'kurs');
     const t = document.getElementById('modal-title'), d = document.getElementById('modal-desc');
     if (T && t) t.textContent = T[0];
     if (T && d) { if (!d.dataset.orig) d.dataset.orig = d.textContent; d.textContent = T[1]; }

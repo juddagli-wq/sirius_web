@@ -409,7 +409,10 @@ def build_page(name):
         ep = os.path.join(HERE, "_ekip_" + name + ".html")
         if EKIP_GOSTER and os.path.exists(ep) and any("Essen Genel Merkezimiz" in l for l in ls):
             parts.append(open(ep, encoding="utf-8").read())
-        h = [f'<section class="nx-section{" nx-alt" if alt else ""}"><div class="nx-wrap">']
+        # sayfa içi bağlantı hedefleri (hero butonları #programlar, #meslekler)
+        BOLUM_ID = {("sirius-medicare", "Niteliklerinize Uygun Almanya Programını Seçin"): "programlar", ("sirius-saglik-meslekleri", "Almanya’da Size Uygun Eyaleti ve İşvereni Bulun"): "meslekler"}
+        sid = BOLUM_ID.get((name, h2 or ""))
+        h = [f'<section{f" id=\"{sid}\"" if sid else ""} class="nx-section{" nx-alt" if alt else ""}"><div class="nx-wrap">']
         if tag or h2:
             h.append('<div class="nx-head">' + (f'<div class="nx-tag">{esc(tag)}</div>' if tag else "") + (f'<h2 class="nx-h2">{split_title(h2)}</h2>' if h2 else ""))
             # başlığın hemen altındaki ilk paragraf(lar) başlık bloğuna
