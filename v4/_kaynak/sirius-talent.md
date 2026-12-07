@@ -2,7 +2,7 @@
 
 Dosya: `sirius-talent.html`
 
-*SİRİUS TALENT & PARTNER (FÜR ARBEITGEBER)*
+*İŞVEREN PARTNERLER İÇİN SİRİUS*
 
 ## Personel İhtiyacınıza Sürdürülebilir Çözüm
 
