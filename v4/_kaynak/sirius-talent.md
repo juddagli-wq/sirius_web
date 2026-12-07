@@ -310,11 +310,11 @@ Tüm vize süreçlerini hızlandırılmış nitelikli işgücü prosedürüyle y
 
 01
 
-2 ay
+2–5 ay
 
 #### Denklik
 
-Yetkili makam, belgeler eksiksiz olduğunda denklik başvurusunu genellikle iki ay içinde karara bağlar.
+Yetkili makam, belgeler eksiksiz olduğunda denklik başvurusunu genellikle 2 ila 5 ay arasında karara bağlar.
 
 02
 
