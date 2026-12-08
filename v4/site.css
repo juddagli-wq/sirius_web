@@ -577,3 +577,6 @@ h1,h2,.nx-h1,.nx-h2,.hero-title{overflow-wrap:anywhere;hyphens:auto}
 
 /* Dil seçilince menü kapanır (08.12) */
 .lang-selector-dropdown.kapat .lang-dropdown-menu{opacity:0!important;visibility:hidden!important}
+
+/* Başlık üst küçük satır (08.12) */
+.nx-h1 .nx-ust{display:block;font-size:.5em;font-weight:700;line-height:1.25;margin-bottom:6px;color:#3B4199!important;-webkit-text-fill-color:#3B4199!important}

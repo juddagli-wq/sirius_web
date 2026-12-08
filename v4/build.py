@@ -67,9 +67,13 @@ IKI_SATIR = {"Ausbildung (Hemşire Yardımcılığı ve Hemşirelik)": ("Ausbild
              "Pflegefachassistenz (Hemşire Yardımcılığı)": ("Pflegefachassistenz", "(Hemşire Yardımcılığı)"),
              "Almanya'da TIR Şoförlüğü (Berufskraftfahrer)": ("Almanya'da TIR Şoförlüğü", "(Berufskraftfahrer)")}
 
+# Üstte küçük satır, altta ana başlık (08.12, kullanıcı isteği)
+UST_SATIR = {"Genel ve Mesleki Almanca Kursu": ("Genel ve Mesleki", "Almanca Kursu")}
+
 def split_title(t):
     """Başlığın vurgulanacak kısmını <span> içine al (: sonrası veya son 2 kelime)."""
     t = t.strip()
+    if t in UST_SATIR: a, b = UST_SATIR[t]; return f'<span class="nx-ust">{esc(a)}</span> {esc(b)}'
     if t in IKI_SATIR: a, b = IKI_SATIR[t]; return f'{esc(a)} <span class="nx-alt">{esc(b)}</span>'
     if t in TEK_RENK: return esc(t)
     if ":" in t and not t.endswith(":"):
