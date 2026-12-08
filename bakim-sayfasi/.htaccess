@@ -1,0 +1,18 @@
+# Sirius Global – yapım aşaması (geçici bakım)
+# Tüm adresler 503 + bakim.html döner; Google eski sayfaları silmez, sonra tekrar gelir.
+# Yeni site yayına girince bu dosya 301 yönlendirmeli .htaccess ile değiştirilecek.
+
+ErrorDocument 503 /bakim.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Sayfanın kendisi, logo, favicon ve robots.txt normal açılsın
+  RewriteCond %{REQUEST_URI} !^/(bakim\.html|logo\.png|favicon\.png|robots\.txt)$
+  RewriteRule ^ - [R=503,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set Retry-After "86400"
+  Header always set Cache-Control "no-store"
+</IfModule>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sirius Global GmbH – Website im Aufbau</title>
+<meta name="description" content="Sirius Global GmbH, Essen – unsere neue Website ist bald online. Kontakt: info@siriusglobal.de">
+<link rel="icon" href="/favicon.png" type="image/png">
+<style>
+  :root{--b1:#00a5ff;--b2:#1391f0;--b3:#349ded;--btn:#0571C3;--ink:#0b2540;--muted:#5b6b7d;--bg:#f4f9ff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);min-height:100vh;display:flex;flex-direction:column}
+  .top{height:6px;background:linear-gradient(90deg,var(--b1),var(--b2),var(--b3))}
+  main{flex:1;display:flex;align-items:center;justify-content:center;padding:40px 16px}
+  .card{background:#fff;max-width:720px;width:100%;border-radius:20px;box-shadow:0 10px 40px rgba(5,113,195,.12);padding:48px 32px;text-align:center}
+  .logo{width:160px;height:auto;margin-bottom:24px}
+  h1{font-size:1.9rem;line-height:1.25;margin-bottom:8px}
+  .sub{color:var(--muted);font-size:1.05rem;margin-bottom:4px}
+  .langs{margin:28px 0;display:grid;gap:14px}
+  .langs p{font-size:.98rem;color:var(--muted)}
+  .langs strong{color:var(--ink)}
+  .bar{width:100%;height:6px;background:#e3f1ff;border-radius:6px;overflow:hidden;margin:8px 0 28px}
+  .bar span{display:block;height:100%;width:40%;background:linear-gradient(90deg,var(--b1),var(--b2));border-radius:6px;animation:move 1.8s ease-in-out infinite}
+  @keyframes move{0%{transform:translateX(-100%)}100%{transform:translateX(250%)}}
+  @media (prefers-reduced-motion:reduce){.bar span{animation:none;width:100%}}
+  .contact{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+  .btn{display:inline-block;background:var(--btn);color:#fff;text-decoration:none;padding:12px 22px;border-radius:999px;font-weight:600}
+  .btn:hover{background:#0560A6}
+  .btn.o{background:#fff;color:var(--btn);border:2px solid var(--btn)}
+  .btn.o:hover{background:var(--btn);color:#fff}
+  footer{font-size:.8rem;color:var(--muted);text-align:center;padding:24px 16px 32px;line-height:1.6}
+  footer h2{font-size:.85rem;color:var(--ink);margin-bottom:4px}
+</style>
+</head>
+<body>
+<div class="top"></div>
+<main>
+  <div class="card">
+    <img class="logo" src="/logo.png" alt="Sirius Global GmbH" width="160" height="160">
+    <h1>Unsere neue Website ist bald online</h1>
+    <p class="sub">Wir arbeiten gerade an unserem neuen Auftritt.</p>
+    <div class="bar" aria-hidden="true"><span></span></div>
+    <div class="langs">
+      <p lang="tr"><strong>Yeni web sitemiz çok yakında yayında.</strong> Bu süreçte bize aşağıdaki iletişim kanallarından ulaşabilirsiniz.</p>
+      <p lang="en"><strong>Our new website is coming soon.</strong> In the meantime, you can reach us via the contact options below.</p>
+    </div>
+    <div class="contact">
+      <a class="btn" href="mailto:info@siriusglobal.de">info@siriusglobal.de</a>
+      <a class="btn o" href="tel:+4920132076856">+49 (0) 2013 2076856</a>
+      <a class="btn o" href="https://wa.me/4917661645770">WhatsApp</a>
+    </div>
+  </div>
+</main>
+<footer>
+  <h2>Impressum</h2>
+  Sirius Global GmbH · Katernberger Straße 107 · 45327 Essen · Deutschland<br>
+  Vertreten durch die Geschäftsführerin Yasemin Acar · Telefon: +49 (0) 2013 2076856 · E-Mail: info@siriusglobal.de<br>
+  Registergericht: Amtsgericht Essen · HRB 37319 · USt-IdNr.: DE362023214<br>
+  Verantwortlich für den Inhalt: Yasemin Acar, Anschrift wie oben<br>
+  Diese Seite verwendet keine Cookies und erhebt keine personenbezogenen Daten.
+</footer>
+</body>
+</html>
