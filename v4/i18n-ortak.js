@@ -25,7 +25,7 @@
         "İşveren Bulma & Mülakat": "Arbeitgebersuche & Interview",
         "Vize ve Aile Birleşimi": "Visum & Familiennachzug", // [*]
         "Konaklama": "Unterkunft",
-        "Oryantasyon": "Orientierung",
+        "Oryantasyon": "Onboarding",
         "Başvuru": "Bewerbung",
         "Almanya'da çalışmaya hazır mısınız?": "Bereit, in Deutschland zu arbeiten?",
         "Size Nasıl Yardımcı Olabiliriz?": "Wie können wir helfen?",
@@ -451,7 +451,7 @@
         if (SAYFA_LANGS[lang] && !(window.SIRIUS_SAYFA || {})[lang] && !loading[lang]) {
             loading[lang] = 1;
             var sc = document.createElement("script");
-            sc.src = "i18n-sayfa-" + lang + ".js?v=v114";
+            sc.src = "i18n-sayfa-" + lang + ".js?v=v115";
             sc.onload = function () { if ((localStorage.getItem("sirius_lang") || "tr") === lang) apply(lang); };
             document.head.appendChild(sc);
         }
