@@ -325,7 +325,7 @@
         "Şartlar & Koşullar (AGB)": "الشروط والأحكام (AGB)",
         "Çerez Tercihleri (Cookies)": "تفضيلات ملفات تعريف الارتباط",
         "Almanya Merkez": "المقر الرئيسي في ألمانيا",
-        "© 2026 Sirius Global GmbH. Tüm hakları saklıdır.": "© 2026 حقوق النشر © Sirius Global GmbH. جميع الحقوق محفوظة.",
+        "© 2026 Sirius Global GmbH. Tüm hakları saklıdır.": "© 2026 Sirius Global GmbH. جميع الحقوق محفوظة.",
         "Yapay Zekâ ile Oluşturulan Görsellere İlişkin Bilgilendirme:": "تنويه بشأن الصور المُنشأة بالذكاء الاصطناعي:",
         "Web sitemizde, bilgilendirme ve tasarım amaçlarıyla kısmen yapay zekâ tarafından oluşturulmuş veya dijital olarak hazırlanmış görseller kullanılmaktadır. Bu görseller kurgusal kişi ve durumları içerebilir ve gerçek çalışanları, adayları veya müşterileri temsil etmeyebilir.": "يستخدم موقعنا لأغراض إعلامية وتصميمية صورًا أُنشئت جزئيًا بالذكاء الاصطناعي أو أُعدّت رقميًا. قد تتضمن هذه الصور أشخاصًا ومواقف خيالية ولا تمثل بالضرورة موظفين أو مرشحين أو عملاء حقيقيين."
     };
@@ -451,7 +451,7 @@
         if (SAYFA_LANGS[lang] && !(window.SIRIUS_SAYFA || {})[lang] && !loading[lang]) {
             loading[lang] = 1;
             var sc = document.createElement("script");
-            sc.src = "i18n-sayfa-" + lang + ".js?v=v110";
+            sc.src = "i18n-sayfa-" + lang + ".js?v=v111";
             sc.onload = function () { if ((localStorage.getItem("sirius_lang") || "tr") === lang) apply(lang); };
             document.head.appendChild(sc);
         }

@@ -1025,10 +1025,7 @@ function switchLanguage(lang, notify = true) {
     }
 
     // 3f. Header CTA Button
-    const headerCtaBtn = document.querySelector('header .btn-orange[onclick*="openModal"]');
-    if (headerCtaBtn) {
-        headerCtaBtn.innerHTML = dict.header_cta + ' <i class="fa-regular fa-face-smile" aria-hidden="true"></i>';
-    }
+    // (08.12) Başvur butonu artık burada değiştirilmiyor; metnini i18n-ortak.js çeviriyor (eski kod gülen yüz ikonu ekliyordu)
 
     // 3g. Floating Badges on Hero
     const badge1Sub = document.getElementById('floating-badge-1-sub');
@@ -1105,18 +1102,7 @@ function switchLanguage(lang, notify = true) {
     }
 
     // 6. Footer
-    const footerDesc = document.querySelector('.footer-brand-desc');
-    if (footerDesc) footerDesc.textContent = dict.footer_brand_desc;
-
-    const footerTitles = document.querySelectorAll('.footer-title');
-    if (footerTitles.length >= 3) {
-        footerTitles[0].textContent = dict.footer_services_title;
-        footerTitles[1].textContent = dict.footer_legal_title;
-        footerTitles[2].textContent = dict.footer_contact_title;
-    }
-
-    const footerBottom = document.querySelector('.footer-bottom div');
-    if (footerBottom) footerBottom.textContent = dict.footer_rights;
+    // (08.12) Footer artık burada değiştirilmiyor; metinlerini i18n-ortak.js çeviriyor (eski sözlükte 'Essen ve Berlin' vardı)
 
     // 7. Universal data-i18n Automatic Element Translation Loop
     const i18nElements = document.querySelectorAll('[data-i18n]');
