@@ -10,8 +10,6 @@ Dosya: `sirius-doktorluk.html`
 
 Denklik (Approbation) başvurunuzdan istihdamınıza, dil okuluna yönlendirmeden FSP kursu ayarlamaya, hospitasyondan konaklamaya ve tüm resmi prosedürlere kadar sürecin her adımını tek elden yönetiyoruz. Siz mesleğinizi icra etmeye odaklanın, gerisini biz planlayalım.
 
-[Buton: Yol Haritamı Oluştur]
-
 ---
 
 *UZMAN DANIŞMANLIK & KARİYER PLANLAMA*

@@ -544,7 +544,7 @@ html{overflow-x:clip}
   .hp-lang-m .lang-option-btn.active{background:#1A1F71;border-color:#1A1F71;color:#fff}
 }
 .marquee-strip{overflow:hidden}
-h1,h2,.nx-h1,.nx-h2,.hero-title{overflow-wrap:anywhere;hyphens:auto}
+h1,h2,h3,h4,.nx-h1,.nx-h2,.hero-title{overflow-wrap:break-word;-webkit-hyphens:manual;hyphens:manual}
 @media(max-width:600px){
   .footer-grid{grid-template-columns:1fr!important;gap:28px}
   .footer-grid a,.footer-grid p{overflow-wrap:anywhere}
