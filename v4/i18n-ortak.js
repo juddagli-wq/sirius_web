@@ -57,7 +57,7 @@
         "Vize": "Visum",
         // Başvuru formu (modal)
         "Almanya Kariyer & Başvuru Formu": "Karriere- & Bewerbungsformular Deutschland",
-        "Formu doldurun, Sirius Global danışmanlarımız 24 saat içinde sizinle iletişime geçsin.": "Füllen Sie das Formular aus – unsere Berater melden sich innerhalb von 24 Stunden bei Ihnen.",
+        "Formu doldurun, Sirius Global danışmanlarımız 24 saat içinde sizinle iletişime geçsin.": "Füllen Sie das Formular aus. Unsere Berater melden sich innerhalb von 24 Stunden bei Ihnen.",
         "Adınız Soyadınız *": "Vor- und Nachname *",
         "E-posta Adresiniz *": "E-Mail-Adresse *",
         "Telefon Numaranız *": "Telefonnummer *",
@@ -75,7 +75,7 @@
         "CV Dosyanızı Buraya Sürükleyin veya Seçin": "CV hierher ziehen oder auswählen",
         "Başvurumu Gönder": "Bewerbung absenden",
         // Footer (tablo)
-        "Sirius Global GmbH – Essen merkezli global ağımızla; sağlık sektöründe sürdürülebilir uluslararası personel istihdamı ve Dil Akademisi çözümlerinde güvenilir iş ortağınız.": "Sirius Global GmbH – mit unserem globalen Netzwerk aus Essen Ihr verlässlicher Partner für nachhaltige internationale Personalgewinnung im Gesundheitswesen und für Sprachakademie-Lösungen.",
+        "Sirius Global GmbH – Essen merkezli global ağımızla; sağlık sektöründe sürdürülebilir uluslararası personel istihdamı ve Dil Akademisi çözümlerinde güvenilir iş ortağınız.": "Sirius Global GmbH, mit unserem globalen Netzwerk aus Essen Ihr verlässlicher Partner für nachhaltige internationale Personalgewinnung im Gesundheitswesen und für Sprachakademie-Lösungen.",
         "Bağlantılar": "Links",
         "Sirius Dil Akademisi": "Sirius Sprachakademie",
         "Mevzuat & Yasal (EU/DE)": "Rechtliches & Gesetzliches (EU/DE)",
@@ -451,7 +451,7 @@
         if (SAYFA_LANGS[lang] && !(window.SIRIUS_SAYFA || {})[lang] && !loading[lang]) {
             loading[lang] = 1;
             var sc = document.createElement("script");
-            sc.src = "i18n-sayfa-" + lang + ".js?v=v113";
+            sc.src = "i18n-sayfa-" + lang + ".js?v=v114";
             sc.onload = function () { if ((localStorage.getItem("sirius_lang") || "tr") === lang) apply(lang); };
             document.head.appendChild(sc);
         }

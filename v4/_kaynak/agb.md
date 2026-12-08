@@ -6,7 +6,7 @@ Dosya: `agb.html`
 
 ## Allgemeine Geschäftsbedingungen (AGB)
 
-Stand: 2026 – Sirius Global GmbH, Essen
+Stand: 2026, Sirius Global GmbH, Essen
 
 ### § 1 Geltungsbereich
 
