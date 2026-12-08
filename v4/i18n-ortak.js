@@ -425,7 +425,7 @@
                 if (!t || seen.has(n)) continue;
                 seen.add(n);
                 var el = n.parentElement;
-                if (!el || el.closest("script,style")) continue;
+                if (!el || el.closest("script,style,#current-lang-label,.lang-option-btn,.hp-lang-m")) continue;  // dil seçici main.js yönetir
                 var idx = Array.prototype.indexOf.call(el.childNodes, n);
                 items.push({ el: el, idx: idx, tr: t, orig: n.nodeValue, single: el.childNodes.length === 1 });
             }
@@ -451,7 +451,7 @@
         if (SAYFA_LANGS[lang] && !(window.SIRIUS_SAYFA || {})[lang] && !loading[lang]) {
             loading[lang] = 1;
             var sc = document.createElement("script");
-            sc.src = "i18n-sayfa-" + lang + ".js?v=v105";
+            sc.src = "i18n-sayfa-" + lang + ".js?v=v106";
             sc.onload = function () { if ((localStorage.getItem("sirius_lang") || "tr") === lang) apply(lang); };
             document.head.appendChild(sc);
         }
