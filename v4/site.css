@@ -592,3 +592,11 @@ h1,h2,.nx-h1,.nx-h2,.hero-title{overflow-wrap:anywhere;hyphens:auto}
 .nx-map-kaynak{margin:8px 4px 0;text-align:right;font-size:.75rem}
 .nx-map-kaynak a{color:#64748B}
 [dir=rtl] .nx-map-kaynak{text-align:left}
+
+/* Ana sayfa giriş başlığı: kelimeler bölünmesin, uzun dillerde yazı küçük (08.12) */
+.hb-txt h1{hyphens:manual!important;overflow-wrap:normal!important}
+html[lang=de] .hb-txt h1,html[lang=en] .hb-txt h1,html[lang=fr] .hb-txt h1{font-size:clamp(1.7rem,3vw,2.5rem)}
+@media(max-width:600px){
+  html[lang=en] .hb-txt h1,html[lang=fr] .hb-txt h1{font-size:clamp(.95rem,3.6vw,1.25rem)!important}
+  html[lang=de] .hb-txt h1{font-size:clamp(.8rem,3.6vw,1.25rem)!important}
+}
