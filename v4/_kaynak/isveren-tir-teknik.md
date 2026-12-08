@@ -106,9 +106,7 @@ Evet. AB ehliyeti ve mesleki yeterliliği olan adaylar da vize süreci tamamlan�
 
 Firmanızın ihtiyaçlarını öğrenmek ve size özel bir plan hazırlamak için hemen görüşme talep edin.
 
-[Buton: Görüşme Talep Edin]
-
-**Yasemin Acar, Kurucu & CEO** · [+49 176 61645770](tel:+4917661645770) · [info@siriusglobal.de](mailto:info@siriusglobal.de)
+**Yasemin Acar, CEO** · [+49 176 61645770](tel:+4917661645770) · [info@siriusglobal.de](mailto:info@siriusglobal.de)
 
 ---
 
@@ -179,6 +177,4 @@ Almanya'da birçok iş için meslek belgesine ek olarak geçerli bir kaynakçı 
 
 Firmanızın ihtiyaçlarını öğrenmek ve size özel bir plan hazırlamak için hemen görüşme talep edin.
 
-[Buton: Görüşme Talep Edin]
-
-**Yasemin Acar, Kurucu & CEO** · [+49 176 61645770](tel:+4917661645770) · [info@siriusglobal.de](mailto:info@siriusglobal.de)
+**Yasemin Acar, CEO** · [+49 176 61645770](tel:+4917661645770) · [info@siriusglobal.de](mailto:info@siriusglobal.de)
