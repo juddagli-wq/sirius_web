@@ -604,3 +604,7 @@ html[lang=de] .hb-txt h1,html[lang=en] .hb-txt h1,html[lang=fr] .hb-txt h1{font-
 /* İşveren (Talent) giriş başlığı, Almanca: kelime bölünmesin, ":" sonrası alt satırda, yazı küçük (08.12) */
 html[lang=de] .hero-title.ht-talent{font-size:clamp(1.7rem,3.2vw,2.6rem);hyphens:manual!important;overflow-wrap:normal!important}
 html[lang=de] .hero-title.ht-talent .highlight{display:block}
+
+/* DE: sağdaki turuncu buton işveren formunu açar, metni "Kontaktieren Sie uns" (kullanıcı isteği 08.12); menü aynı kalır */
+html:not([lang=de]) .hp-cta .hp-cta-de{display:none}
+html[lang=de] .hp-cta .hp-cta-genel{display:none}

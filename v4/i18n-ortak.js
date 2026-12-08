@@ -40,6 +40,7 @@
         "Anaokulu Öğretmenleri": "Erzieher/innen", // [*]
         "Gastronomi ve Otelcilik": "Gastronomie & Hotellerie", // [*]
         "Hizmetlerimiz": "Leistungen",
+        "İşveren İletişim": "Kontaktieren Sie uns",
         "Her Şey Dahil Hizmet": "All-Inclusive Service",
         "Seçilmiş Hizmetler": "Ausgewählte Services",
         "İşveren Görüşmesi": "Arbeitgebergespräch",
