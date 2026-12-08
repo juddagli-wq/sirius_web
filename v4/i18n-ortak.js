@@ -21,7 +21,7 @@
         "Almanya'da TIR Şoförlüğü (Berufskraftfahrer)": "LKW-Fahrer in Deutschland (Berufskraftfahrer)", // [*]
         "Genel Almanca Kursu ve Mesleki Almanca": "Allgemeiner Deutschkurs und berufsbezogenes Deutsch", // [*]
         "Hizmetler ve Bilgiler": "Dienstleistungen & Infos",
-        "Denklik Ön Başvurusu": "Anerkennungs-Vorabantrag",
+        "Denklik Ön Başvurusu": "Vorprüfung der Gleichwertigkeit",
         "İşveren Bulma & Mülakat": "Arbeitgebersuche & Interview",
         "Vize ve Aile Birleşimi": "Visum & Familiennachzug", // [*]
         "Konaklama": "Unterkunft",
@@ -451,7 +451,7 @@
         if (SAYFA_LANGS[lang] && !(window.SIRIUS_SAYFA || {})[lang] && !loading[lang]) {
             loading[lang] = 1;
             var sc = document.createElement("script");
-            sc.src = "i18n-sayfa-" + lang + ".js?v=v120";
+            sc.src = "i18n-sayfa-" + lang + ".js?v=v121";
             sc.onload = function () { if ((localStorage.getItem("sirius_lang") || "tr") === lang) apply(lang); };
             document.head.appendChild(sc);
         }
