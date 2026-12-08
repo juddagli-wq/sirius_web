@@ -1717,3 +1717,28 @@ document.addEventListener('click', (e) => {
     if (document.activeElement && dd.contains(document.activeElement)) document.activeElement.blur();
     dd.addEventListener('mouseleave', () => dd.classList.remove('kapat'), { once: true });
 });
+
+
+/* Başlık sığdırma: kelimeler asla bölünmez; sığmayan başlığın yazısı küçültülür (kullanıcı isteği 08.12) */
+(function () {
+    var calisiyor = false, zaman = null;
+    function sigdir() {
+        calisiyor = true;
+        document.querySelectorAll('h1,h2,h3,h4').forEach(function (h) {
+            h.style.removeProperty('font-size');
+            if (!h.clientWidth) return;
+            var fs = parseFloat(getComputedStyle(h).fontSize), min = fs * 0.55, i = 0;
+            while (h.scrollWidth > h.clientWidth + 1 && fs > min && i < 40) {
+                fs -= 0.5; i++;
+                h.style.setProperty('font-size', fs + 'px', 'important');
+            }
+        });
+        setTimeout(function () { calisiyor = false; }, 0);
+    }
+    function planla() { if (calisiyor) return; clearTimeout(zaman); zaman = setTimeout(sigdir, 60); }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', planla); else planla();
+    window.addEventListener('load', planla);
+    window.addEventListener('resize', planla);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(planla);
+    new MutationObserver(planla).observe(document.body, { childList: true, characterData: true, subtree: true });
+})();
