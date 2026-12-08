@@ -111,7 +111,7 @@
         "İşveren Bulma & Mülakat": "Employer Search & Interview",
         "Vize ve Aile Birleşimi": "Visa & Family Reunification",
         "Konaklama": "Accommodation",
-        "Oryantasyon": "Orientation",
+        "Oryantasyon": "Onboarding",
         "Başvuru": "Application",
         "Almanya'da çalışmaya hazır mısınız?": "Ready to work in Germany?",
         "Size Nasıl Yardımcı Olabiliriz?": "How Can We Help You?",
@@ -451,7 +451,7 @@
         if (SAYFA_LANGS[lang] && !(window.SIRIUS_SAYFA || {})[lang] && !loading[lang]) {
             loading[lang] = 1;
             var sc = document.createElement("script");
-            sc.src = "i18n-sayfa-" + lang + ".js?v=v128";
+            sc.src = "i18n-sayfa-" + lang + ".js?v=v129";
             sc.onload = function () { if ((localStorage.getItem("sirius_lang") || "tr") === lang) apply(lang); };
             document.head.appendChild(sc);
         }
