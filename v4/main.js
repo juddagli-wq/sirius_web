@@ -1718,3 +1718,16 @@ document.addEventListener('keydown', (e) => {
     if (menu) { menu.classList.remove('open'); const b = document.querySelector('.hp-burger'); if (b) { b.setAttribute('aria-expanded', 'false'); b.focus(); } }
     document.querySelectorAll('.lang-selector-dropdown.open').forEach(d => d.classList.remove('open'));
 });
+
+// Dil seçilince açılır dil menüsünü kapat (08.12)
+document.addEventListener('click', (e) => {
+    const opt = e.target.closest && e.target.closest('.lang-selector-dropdown .lang-option-btn');
+    if (!opt) return;
+    const dd = opt.closest('.lang-selector-dropdown');
+    dd.classList.remove('open');
+    dd.classList.add('kapat');
+    const b = dd.querySelector('.lang-dropdown-btn');
+    if (b) b.setAttribute('aria-expanded', 'false');
+    if (document.activeElement && dd.contains(document.activeElement)) document.activeElement.blur();
+    dd.addEventListener('mouseleave', () => dd.classList.remove('kapat'), { once: true });
+});
