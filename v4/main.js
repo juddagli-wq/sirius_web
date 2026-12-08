@@ -867,7 +867,7 @@ function switchLanguage(lang, notify = true) {
         const href = link.getAttribute('href');
         const text = link.textContent;
         
-        if (href === 'index.html' && isTranslatable('nav_home', text)) link.textContent = dict.nav_home;
+        if ((href === 'index.html' || href === './') && isTranslatable('nav_home', text)) link.textContent = dict.nav_home;
         if (href === 'hakkimizda.html' && isTranslatable('nav_about', text)) link.textContent = dict.nav_about;
         if (href === 'sirius-medicare.html' && isTranslatable('nav_medicare', text)) link.textContent = dict.nav_medicare;
         if (href === 'sirius-doktorluk.html' && isTranslatable('mega_t_col1_1', text)) link.textContent = dict.mega_t_col1_1;

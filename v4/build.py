@@ -433,12 +433,13 @@ def build_page(name):
         gp = os.path.join(HERE, "_galeri_" + name + ".html")
         if os.path.exists(gp) and any("Essen Genel Merkezimiz" in l for l in ls):
             parts.append(open(gp, encoding="utf-8").read())
-    page = HEAD.replace("{{TITLE}}", esc(title)).replace("{{DESC}}", html.escape(desc_of(secs), quote=True)) + '<main id="main-content" role="main" class="nx"' + ({"agb": ' lang="de"', "impressum": ' lang="de"', "legal-notice": ' lang="en"'}.get(name, "")) + '>\n' + "\n".join(parts) + "\n</main>" + REST
+    page = HEAD.replace("{{CANON}}", name + ".html").replace("{{TITLE}}", esc(title)).replace("{{DESC}}", html.escape(desc_of(secs), quote=True)) + '<main id="main-content" role="main" class="nx"' + ({"agb": ' lang="de"', "impressum": ' lang="de"', "legal-notice": ' lang="en"'}.get(name, "")) + '>\n' + "\n".join(parts) + "\n</main>" + REST
     if name in LEGAL:
         page = page.replace('content="noindex, nofollow"> <!-- TASLAK', 'content="noindex, follow"> <!-- TASLAK')
     if name != "index": page = MARQ.sub("", page)
     if name == "404":  # sunucu bu sayfayı her adreste gösterir; göreli yollar kökten çözülsün (IONOS)
         page = page.replace("<head>", '<head>\n    <base href="/">', 1)
+        page = re.sub(r'\n    <link rel="canonical"[^>]*>', "", page)  # 404'te canonical olmaz
     open(os.path.join(HERE, name + ".html"), "w", encoding="utf-8").write(page)
 
 def desc_of(secs):

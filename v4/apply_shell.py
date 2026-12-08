@@ -17,14 +17,14 @@ for p in sorted(glob.glob(os.path.join(HERE, "*.html"))):
     after = s[m.end():]
     extra = "".join(x for x in re.findall(r"<script\b.*?</script>", after, re.S)
                     if not re.search(r"main\.js|chatbot\.js|i18n-ortak\.js|fbq|gtag|cookie|sirius_lang", x))
-    page = HEAD.replace("{{TITLE}}", t).replace("{{DESC}}", d) + m.group(0) + REST.replace("</body>", extra + "\n</body>")
+    page = HEAD.replace("{{CANON}}", "" if n == "index" else n + ".html").replace("{{TITLE}}", t).replace("{{DESC}}", d) + m.group(0) + REST.replace("</body>", extra + "\n</body>")
     if n != "index": page = MARQ.sub("", page)
     else:  # ana sayfada kayan yazı "Biz Kimiz?" bölümünün hemen üstünde
         mq = MARQ.search(page).group(0).strip()
         page = MARQ.sub("", page)
         page = page.replace('    <section id="partner-ulkeler"', "    " + mq + '\n\n    <section id="partner-ulkeler"', 1)
     if n == "index":  # ana sayfada "Ana Sayfa" butonu gereksiz
-        page = re.sub(r'\s*<a href="index.html" class="hp-anasayfa">.*?</a>', "", page, count=1, flags=re.S)
+        page = re.sub(r'\s*<a href="\./" class="hp-anasayfa">.*?</a>', "", page, count=1, flags=re.S)
     if n == "sirius-talent":  # işveren sayfasında sağ üstteki Başvur butonu yok
         page = re.sub(r'\s*<button type="button" class="btn btn-orange hp-cta"[^>]*>.*?</button>', "", page, count=1, flags=re.S)
     open(p, "w", encoding="utf-8").write(page); print("kabuk:", n)

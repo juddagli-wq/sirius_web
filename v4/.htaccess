@@ -53,6 +53,9 @@ RewriteRule ^sirius-saglik-meslekleri\.html$ /sirius-hemsirelik.html [R=301,L,NC
 RewriteRule ^kariyer-firsatlari\.html$ / [R=301,L,NC]
 
 # --- Eski WordPress adresleri -> yeni site (301) ---
+# /index.html -> / (tek ana sayfa adresi; sadece tarayicinin dogrudan istedigi adres, ic DirectoryIndex dongu yapmaz) 09.12
+RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
+RewriteRule ^(.*/)?index\.html$ https://siriusglobal.de/$1 [R=301,L,NC]
 # Kanonik host: https + www yok (karar sizin; tersi de olabilir)
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\. [NC]
