@@ -785,6 +785,7 @@ function initLanguageSwitcher() {
             const targetBtn = e.target.closest('.lang-btn, .lang-option-btn');
             if (targetBtn) {
                 const selectedLang = targetBtn.dataset.lang;
+                if (selectedLang) try { localStorage.setItem('sirius_lang_secim', '1'); } catch (_) {}  // menüden seçilen dil hatırlanır
                 if (selectedLang && dilSayfasinaGit(selectedLang)) return;
                 if (selectedLang) {
                     switchLanguage(selectedLang);
