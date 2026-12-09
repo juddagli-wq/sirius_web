@@ -28,11 +28,11 @@ A1
 
 Başlangıç seviye · mesleğe özel derslerle
 
-300 €
+350 €
 / kur
 
-- Peşin (%10 indirim)270 €
-- 2 taksit (indirimsiz)2 × 150 €
+- Peşin (%10 indirim)315 €
+- 2 taksit (indirimsiz)2 × 175 €
 
 A2
 10 Hafta
