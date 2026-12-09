@@ -763,6 +763,20 @@ const translations = {
     }
 };
 
+/* Dil adresleri (09.12): TR kökte, DE /de/, EN /en/ statik sayfalar. FR/AR/FA kök sayfada anlık çeviri. */
+function dilSayfasinaGit(lang) {
+    const STATIK = { tr: '', de: 'de/', en: 'en/' };
+    const pl = document.documentElement.getAttribute('data-sayfa-dil') || 'tr';
+    if (lang === pl) return false;
+    if (pl === 'tr' && !(lang in STATIK)) return false;   // kökte FR/AR/FA: anlık çeviri
+    const parts = location.pathname.split('/');
+    const file = parts.pop();
+    if (pl !== 'tr') parts.pop();                         // 'de' / 'en' klasörünü çıkar
+    localStorage.setItem('sirius_lang', lang);
+    location.href = parts.join('/') + '/' + (STATIK[lang] || '') + file + location.hash;
+    return true;
+}
+
 function initLanguageSwitcher() {
     const langBtns = document.querySelectorAll('.lang-btn, .lang-option-btn');
     
@@ -771,6 +785,7 @@ function initLanguageSwitcher() {
             const targetBtn = e.target.closest('.lang-btn, .lang-option-btn');
             if (targetBtn) {
                 const selectedLang = targetBtn.dataset.lang;
+                if (selectedLang && dilSayfasinaGit(selectedLang)) return;
                 if (selectedLang) {
                     switchLanguage(selectedLang);
                 }

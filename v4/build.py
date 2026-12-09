@@ -439,7 +439,7 @@ def build_page(name):
     if name != "index": page = MARQ.sub("", page)
     if name == "404":  # sunucu bu sayfayı her adreste gösterir; göreli yollar kökten çözülsün (IONOS)
         page = page.replace("<head>", '<head>\n    <base href="/">', 1)
-        page = re.sub(r'\n    <link rel="canonical"[^>]*>', "", page)  # 404'te canonical olmaz
+        page = re.sub(r'\n    <link rel="(canonical|alternate)"[^>]*>', "", page)  # 404'te canonical olmaz
     open(os.path.join(HERE, name + ".html"), "w", encoding="utf-8").write(page)
 
 def desc_of(secs):
