@@ -765,10 +765,10 @@ const translations = {
 
 /* Dil adresleri (09.12): TR kökte, DE /de/, EN /en/ statik sayfalar. FR/AR/FA kök sayfada anlık çeviri. */
 function dilSayfasinaGit(lang) {
-    const STATIK = { tr: '', de: 'de/', en: 'en/' };
+    const STATIK = { tr: '', de: 'de/', en: 'en/', fr: 'fr/', ar: 'ar/', fa: 'fa/' };
     const pl = document.documentElement.getAttribute('data-sayfa-dil') || 'tr';
     if (lang === pl) return false;
-    if (pl === 'tr' && !(lang in STATIK)) return false;   // kökte FR/AR/FA: anlık çeviri
+    if (!(lang in STATIK)) return false;
     const parts = location.pathname.split('/');
     const file = parts.pop();
     if (pl !== 'tr') parts.pop();                         // 'de' / 'en' klasörünü çıkar

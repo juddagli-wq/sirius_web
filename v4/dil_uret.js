@@ -1,10 +1,10 @@
-// DE/EN statik dil sayfalarını üretir (09.12).
+// DE/EN/FR/AR/FA statik dil sayfalarını üretir (09.12; FR/AR/FA eklendi).
 // Kullanım: v4 klasöründe `python3 -m http.server 8765 --bind 127.0.0.1` açıkken `node dil_uret.js`
-// Her TR sayfası görünmez Chrome'da sirius_lang=de/en ile açılır, çevrilmiş hâli de/ ve en/ altına yazılır.
+// Her TR sayfası görünmez Chrome'da sirius_lang=<dil> ile açılır, çevrilmiş hâli <dil>/ altına yazılır.
 // Sıra: python3 apply_shell.py && python3 build.py && node dil_uret.js
 const fs = require('fs'), path = require('path');
 const puppeteer = require(process.env.PUPPETEER || '/Users/Agency/.npm/_npx/702923228c2ce1e6/node_modules/puppeteer-core');
-const HERE = __dirname, PORT = 8765, LANGS = ['de', 'en'];
+const HERE = __dirname, PORT = 8765, LANGS = (process.env.LANGS || 'de,en,fr,ar,fa').split(',');
 const SKIP = new Set(['404']);   // 404 tüm dillerde ortak
 
 (async () => {
@@ -26,7 +26,7 @@ const SKIP = new Set(['404']);   // 404 tüm dillerde ortak
         d.querySelectorAll('#sirius-cookie-banner, #sirius-toast, .sirius-toast, #modal-desc-kurs').forEach(x => x.remove());
         d.querySelectorAll('.lang-option-btn, .lang-btn').forEach(x => x.classList.toggle('active', x.dataset.lang === lang));
         const h = d.documentElement;
-        h.setAttribute('lang', lang); h.setAttribute('data-sayfa-dil', lang); h.removeAttribute('dir');
+        h.setAttribute('lang', lang); h.setAttribute('data-sayfa-dil', lang); if (lang === 'ar' || lang === 'fa') h.setAttribute('dir', 'rtl'); else h.removeAttribute('dir');
         const c = d.querySelector('link[rel="canonical"]'); if (c) c.href = `https://siriusglobal.de/${lang}/${canon}`;
         // meta açıklama
         const ss = (window.SIRIUS_SAYFA || {})[lang] || {}, md = d.querySelector('meta[name="description"]');
