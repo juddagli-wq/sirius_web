@@ -1,12 +1,12 @@
 
 /* Çok dilli kısa metinler: çerez bandı, bildirimler, form başlıkları (06.12) */
 const SIRIUS_UI = {
-    tr: { sending: "Gönderiliyor...", ck_title: "Çerez Tercihleri (DSGVO & TDDDG)", ck_text: 'Sitemiz analiz veya reklam çerezi kullanmaz; tarayıcınızda yalnızca sitenin çalışması için gerekli bilgiler (dil ve çerez tercihiniz) saklanır. Ayrıntılar için <a href="datenschutz.html">Gizlilik Politikası</a> ve <a href="impressum.html">Künye</a> sayfalarımıza bakabilirsiniz.', ck_ess: "Sadece zorunlu", ck_all: "Tümünü kabul et", ck_saved: "Çerez tercihleriniz kaydedildi.", ck_essok: "Sadece zorunlu çerezler etkinleştirildi.", ok: n => `Teşekkürler ${n}! Başvurunuz başarıyla iletildi.`, err: "Gönderim sırasında bir hata oluştu. Lütfen daha sonra tekrar deneyin.", lang: "Dil değiştirildi: Türkçe", t_emp: "İşveren Danışmanlık ve İnsan Kaynağı Talebi", t_cand: "Almanya Kariyer ve Dil Kursu Başvurusu" },
-    de: { sending: "Wird gesendet...", ck_title: "Cookie-Einstellungen (DSGVO & TDDDG)", ck_text: 'Wir verwenden keine Analyse- oder Marketing-Cookies; in Ihrem Browser werden nur technisch notwendige Angaben (Sprache und Cookie-Auswahl) gespeichert. Weitere Informationen finden Sie in unserer <a href="datenschutz.html">Datenschutzerklärung</a> und unserem <a href="impressum.html">Impressum</a>.', ck_ess: "Nur essenzielle", ck_all: "Alle akzeptieren", ck_saved: "Cookie-Einstellungen gespeichert.", ck_essok: "Nur essenzielle Cookies aktiviert.", ok: n => `Vielen Dank, ${n}! Ihre Anfrage wurde erfolgreich gesendet.`, err: "Beim Senden ist ein Fehler aufgetreten. Bitte versuchen Sie es später erneut.", lang: "Sprache gewechselt: Deutsch", t_emp: "Arbeitgeberanfrage & Personalbedarf", t_cand: "Bewerbung für Karriere in Deutschland" },
-    en: { sending: "Sending...", ck_title: "Cookie Settings (GDPR & TDDDG)", ck_text: 'We do not use analytics or marketing cookies; only technically necessary information (your language and cookie choice) is stored in your browser. For more information, see our <a href="datenschutz.html">Privacy Policy</a> and <a href="legal-notice.html">Legal Notice</a>.', ck_ess: "Essential only", ck_all: "Accept all", ck_saved: "Cookie settings saved.", ck_essok: "Only essential cookies enabled.", ok: n => `Thank you, ${n}! Your application has been sent successfully.`, err: "An error occurred while sending. Please try again later.", lang: "Language changed: English", t_emp: "Employer Consultation & Staff Request", t_cand: "Germany Career Application" },
-    fr: { sending: "Envoi en cours...", ck_title: "Paramètres des cookies (RGPD & TDDDG)", ck_text: 'Nous n’utilisons aucun cookie d’analyse ou de marketing ; seules les informations techniquement nécessaires (langue et choix des cookies) sont enregistrées dans votre navigateur. Plus d’informations dans notre <a href="datenschutz.html">politique de confidentialité</a> et nos <a href="legal-notice.html">mentions légales</a>.', ck_ess: "Essentiels uniquement", ck_all: "Tout accepter", ck_saved: "Paramètres des cookies enregistrés.", ck_essok: "Seuls les cookies essentiels sont activés.", ok: n => `Merci, ${n} ! Votre candidature a bien été envoyée.`, err: "Une erreur est survenue lors de l’envoi. Veuillez réessayer plus tard.", lang: "Langue changée : Français", t_emp: "Demande employeur & besoin en personnel", t_cand: "Candidature pour une carrière en Allemagne" },
-    ar: { sending: "جارٍ الإرسال...", ck_title: "إعدادات ملفات تعريف الارتباط (DSGVO & TDDDG)", ck_text: 'لا نستخدم ملفات تعريف الارتباط للتحليل أو التسويق؛ يُحفظ في متصفحك فقط ما هو ضروري تقنيًا (اللغة واختيارك بشأن ملفات تعريف الارتباط). لمزيد من المعلومات راجع <a href="datenschutz.html">سياسة الخصوصية</a> و<a href="legal-notice.html">البيانات القانونية</a>.', ck_ess: "الضرورية فقط", ck_all: "قبول الكل", ck_saved: "تم حفظ إعدادات ملفات تعريف الارتباط.", ck_essok: "تم تفعيل ملفات تعريف الارتباط الضرورية فقط.", ok: n => `شكرًا ${n}! تم إرسال طلبك بنجاح.`, err: "حدث خطأ أثناء الإرسال. يرجى المحاولة لاحقًا.", lang: "تم تغيير اللغة: العربية", t_emp: "طلب صاحب العمل والاحتياج من الموظفين", t_cand: "طلب للعمل والمسيرة المهنية في ألمانيا" },
-    fa: { sending: "در حال ارسال...", ck_title: "تنظیمات کوکی (DSGVO & TDDDG)", ck_text: 'ما از کوکی‌های تحلیلی یا تبلیغاتی استفاده نمی‌کنیم؛ فقط اطلاعات ضروری فنی (زبان و انتخاب کوکی شما) در مرورگرتان ذخیره می‌شود. برای اطلاعات بیشتر <a href="datenschutz.html">سیاست حریم خصوصی</a> و <a href="legal-notice.html">اطلاعات حقوقی</a> را ببینید.', ck_ess: "فقط ضروری", ck_all: "پذیرش همه", ck_saved: "تنظیمات کوکی ذخیره شد.", ck_essok: "فقط کوکی‌های ضروری فعال شدند.", ok: n => `سپاس ${n}! درخواست شما با موفقیت ارسال شد.`, err: "هنگام ارسال خطایی رخ داد. لطفاً بعداً دوباره تلاش کنید.", lang: "زبان تغییر کرد: فارسی", t_emp: "درخواست کارفرما و نیاز به نیرو", t_cand: "درخواست برای کار و آینده شغلی در آلمان" }
+    tr: { sending: "Gönderiliyor...", ck_title: "Çerez Tercihleri (DSGVO & TDDDG)", ck_text: 'Dil ve çerez tercihiniz gibi zorunlu bilgilerin yanı sıra, onay verirseniz reklamlarımızın etkisini ölçmek için Meta Pixel ile Google Analytics ve Google Ads kullanırız; bu sırada veriler ABD’ye de aktarılabilir. “Reddet” seçerseniz bu araçlar yüklenmez. Onayınızı sayfanın altındaki “Çerez Tercihleri” bağlantısından istediğiniz zaman geri alabilirsiniz. Ayrıntılar: <a href="datenschutz.html">Gizlilik Politikası</a>.', ck_ess: "Reddet", ck_all: "Kabul et", ck_saved: "Çerez tercihleriniz kaydedildi.", ck_essok: "Çerezler reddedildi; takip araçları yüklenmeyecek.", ok: n => `Teşekkürler ${n}! Başvurunuz başarıyla iletildi.`, err: "Gönderim sırasında bir hata oluştu. Lütfen daha sonra tekrar deneyin.", lang: "Dil değiştirildi: Türkçe", t_emp: "İşveren Danışmanlık ve İnsan Kaynağı Talebi", t_cand: "Almanya Kariyer ve Dil Kursu Başvurusu" },
+    de: { sending: "Wird gesendet...", ck_title: "Cookie-Einstellungen (DSGVO & TDDDG)", ck_text: 'Neben technisch notwendigen Angaben (Sprache und Cookie-Auswahl) verwenden wir mit Ihrer Einwilligung Meta Pixel sowie Google Analytics und Google Ads, um die Wirkung unserer Werbung zu messen; dabei können Daten auch in die USA übermittelt werden. Wenn Sie „Ablehnen“ wählen, werden diese Dienste nicht geladen. Ihre Einwilligung können Sie jederzeit über „Cookie-Einstellungen“ am Seitenende widerrufen. Mehr in unserer <a href="datenschutz.html">Datenschutzerklärung</a>.', ck_ess: "Ablehnen", ck_all: "Akzeptieren", ck_saved: "Cookie-Einstellungen gespeichert.", ck_essok: "Abgelehnt: Es werden keine Tracking-Dienste geladen.", ok: n => `Vielen Dank, ${n}! Ihre Anfrage wurde erfolgreich gesendet.`, err: "Beim Senden ist ein Fehler aufgetreten. Bitte versuchen Sie es später erneut.", lang: "Sprache gewechselt: Deutsch", t_emp: "Arbeitgeberanfrage & Personalbedarf", t_cand: "Bewerbung für Karriere in Deutschland" },
+    en: { sending: "Sending...", ck_title: "Cookie Settings (GDPR & TDDDG)", ck_text: 'In addition to technically necessary information (language and cookie choice), with your consent we use Meta Pixel as well as Google Analytics and Google Ads to measure the effectiveness of our advertising; data may also be transferred to the USA. If you choose “Reject”, these services are not loaded. You can withdraw your consent at any time via “Cookie Preferences” at the bottom of the page. More in our <a href="datenschutz.html">Privacy Policy</a>.', ck_ess: "Reject", ck_all: "Accept", ck_saved: "Cookie settings saved.", ck_essok: "Rejected: no tracking services will be loaded.", ok: n => `Thank you, ${n}! Your application has been sent successfully.`, err: "An error occurred while sending. Please try again later.", lang: "Language changed: English", t_emp: "Employer Consultation & Staff Request", t_cand: "Germany Career Application" },
+    fr: { sending: "Envoi en cours...", ck_title: "Paramètres des cookies (RGPD & TDDDG)", ck_text: 'Outre les informations techniquement nécessaires (langue et choix des cookies), nous utilisons, avec votre consentement, Meta Pixel ainsi que Google Analytics et Google Ads pour mesurer l’efficacité de nos publicités ; des données peuvent alors être transférées aux États-Unis. Avec « Refuser », ces services ne sont pas chargés. Vous pouvez retirer votre consentement à tout moment via « Préférences cookies » en bas de page. Plus d’informations dans notre <a href="datenschutz.html">politique de confidentialité</a>.', ck_ess: "Refuser", ck_all: "Accepter", ck_saved: "Paramètres des cookies enregistrés.", ck_essok: "Refusé : aucun outil de suivi ne sera chargé.", ok: n => `Merci, ${n} ! Votre candidature a bien été envoyée.`, err: "Une erreur est survenue lors de l’envoi. Veuillez réessayer plus tard.", lang: "Langue changée : Français", t_emp: "Demande employeur & besoin en personnel", t_cand: "Candidature pour une carrière en Allemagne" },
+    ar: { sending: "جارٍ الإرسال...", ck_title: "إعدادات ملفات تعريف الارتباط (DSGVO & TDDDG)", ck_text: 'إلى جانب المعلومات الضرورية تقنيًا (اللغة واختيارك بشأن ملفات تعريف الارتباط)، نستخدم بموافقتك Meta Pixel وGoogle Analytics وGoogle Ads لقياس فعالية إعلاناتنا؛ وقد تُنقل البيانات أيضًا إلى الولايات المتحدة. إذا اخترت «رفض» فلن تُحمَّل هذه الخدمات. يمكنك سحب موافقتك في أي وقت عبر «تفضيلات ملفات تعريف الارتباط» أسفل الصفحة. لمزيد من المعلومات راجع <a href="datenschutz.html">سياسة الخصوصية</a>.', ck_ess: "رفض", ck_all: "قبول", ck_saved: "تم حفظ إعدادات ملفات تعريف الارتباط.", ck_essok: "تم الرفض: لن تُحمَّل أي أدوات تتبع.", ok: n => `شكرًا ${n}! تم إرسال طلبك بنجاح.`, err: "حدث خطأ أثناء الإرسال. يرجى المحاولة لاحقًا.", lang: "تم تغيير اللغة: العربية", t_emp: "طلب صاحب العمل والاحتياج من الموظفين", t_cand: "طلب للعمل والمسيرة المهنية في ألمانيا" },
+    fa: { sending: "در حال ارسال...", ck_title: "تنظیمات کوکی (DSGVO & TDDDG)", ck_text: 'علاوه بر اطلاعات ضروری فنی (زبان و انتخاب کوکی شما)، با رضایت شما از Meta Pixel و Google Analytics و Google Ads برای سنجش اثربخشی تبلیغاتمان استفاده می‌کنیم؛ در این فرایند ممکن است داده‌ها به ایالات متحده نیز منتقل شوند. اگر «رد کردن» را انتخاب کنید، این سرویس‌ها بارگذاری نمی‌شوند. می‌توانید هر زمان از طریق «تنظیمات کوکی» در پایین صفحه رضایت خود را پس بگیرید. اطلاعات بیشتر در <a href="datenschutz.html">سیاست حریم خصوصی</a>.', ck_ess: "رد کردن", ck_all: "پذیرش", ck_saved: "تنظیمات کوکی ذخیره شد.", ck_essok: "رد شد: هیچ ابزار ردیابی بارگذاری نمی‌شود.", ok: n => `سپاس ${n}! درخواست شما با موفقیت ارسال شد.`, err: "هنگام ارسال خطایی رخ داد. لطفاً بعداً دوباره تلاش کنید.", lang: "زبان تغییر کرد: فارسی", t_emp: "درخواست کارفرما و نیاز به نیرو", t_cand: "درخواست برای کار و آینده شغلی در آلمان" }
 };
 function siriusUI(k) { const L = localStorage.getItem('sirius_lang') || 'tr'; return (SIRIUS_UI[L] || SIRIUS_UI.tr)[k]; }
 /* ==========================================
@@ -1147,14 +1147,77 @@ function switchLanguage(lang, notify = true) {
 /* ==========================================
    DSGVO / GDPR COOKIE CONSENT BANNER
    ========================================== */
+/* Takip araçları (10.12): yalnızca "Kabul et" sonrası yüklenir (DSGVO Md. 6/1 a, TDDDG § 25/1).
+   Eski 'sirius_cookie_consent' kaydı takip yokken verildiği için geçersiz; herkese bant yeniden sorulur. */
+const SIRIUS_TAKIP = {
+    metaPixel: '1803571027304733',   // Sirius Meta Pixel
+    ga4: '',                          // Google Analytics 4 ölçüm kimliği (G-XXXXXXX) – hesap açılınca
+    googleAds: '',                    // Google Ads etiket kimliği (AW-XXXXXXXXX) – hesap açılınca
+    googleAdsLead: ''                 // Google Ads "Lead" dönüşüm etiketi (AW-.../xxxx sonrası kısım)
+};
+const SIRIUS_ONAY_KEY = 'sirius_consent_v2';
+function siriusOnay() { try { return localStorage.getItem(SIRIUS_ONAY_KEY); } catch (e) { return null; } }
+function siriusBotMu() {
+    return !!(window.__SIRIUS_RENDER || navigator.webdriver ||
+        /bot|crawl|spider|slurp|google|bing|yandex|baidu|duckduck|facebookexternal|lighthouse|headless|preview/i.test(navigator.userAgent));
+}
+function siriusTakipYukle() {
+    if (window.__siriusTakip || siriusOnay() !== 'all' || siriusBotMu()) return;
+    window.__siriusTakip = true;
+    const T = SIRIUS_TAKIP;
+    if (T.metaPixel) {
+        !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', T.metaPixel);
+        fbq('track', 'PageView');
+    }
+    if (T.ga4 || T.googleAds) {
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () { dataLayer.push(arguments); };
+        gtag('consent', 'default', { ad_storage: 'granted', analytics_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted' });
+        const sc = document.createElement('script'); sc.async = true;
+        sc.src = 'https://www.googletagmanager.com/gtag/js?id=' + (T.ga4 || T.googleAds);
+        document.head.appendChild(sc);
+        gtag('js', new Date());
+        if (T.ga4) gtag('config', T.ga4);
+        if (T.googleAds) gtag('config', T.googleAds);
+    }
+}
+/* Olaylar: Lead = form gönderildi, Contact = telefon/e-posta bağlantısı tıklandı (form içeriği gönderilmez) */
+function siriusOlay(ad, veri) {
+    if (siriusOnay() !== 'all' || !window.__siriusTakip) return;
+    const T = SIRIUS_TAKIP;
+    try {
+        if (window.fbq) fbq('track', ad, veri || {});
+        if (window.gtag) {
+            if (ad === 'Lead') {
+                gtag('event', 'generate_lead', veri || {});
+                if (T.googleAds && T.googleAdsLead) gtag('event', 'conversion', { send_to: T.googleAds + '/' + T.googleAdsLead });
+            } else if (ad === 'Contact') gtag('event', 'contact', veri || {});
+        }
+    } catch (e) {}
+}
+function siriusTakipSil() {   // onay geri alınınca takip çerezlerini sil
+    const host = location.hostname.replace(/^www\./, '');
+    document.cookie.split(';').map(c => c.split('=')[0].trim())
+        .filter(n => /^(_fbp|_fbc|_ga|_ga_.*|_gid|_gcl_.*)$/.test(n))
+        .forEach(n => ['', host, '.' + host].forEach(d =>
+            document.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + (d ? '; domain=' + d : '')));
+}
+
 function initCookieBanner() {
-    const consent = localStorage.getItem('sirius_cookie_consent');
-    if (!consent) {
+    if (!siriusOnay()) {
         showCookieBanner();
     }
+    siriusTakipYukle();
+    document.addEventListener('click', (e) => {
+        const a = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="mailto:"]');
+        if (a) siriusOlay('Contact', { content_name: a.getAttribute('href').startsWith('tel:') ? 'telefon' : 'e-posta' });
+    });
 
     document.addEventListener('click', (e) => {
-        if (e.target && (e.target.id === 'footer-cookie-trigger' || e.target.closest('#footer-cookie-trigger'))) {
+        if (e.target && (e.target.id === 'footer-cookie-trigger' || e.target.closest('#footer-cookie-trigger, .cookie-ayar-ac'))) {
             e.preventDefault();
             showCookieBanner(true);
         }
@@ -1177,7 +1240,7 @@ function showCookieBanner(force = false) {
                     <span class="ck-text">${siriusUI('ck_text')}</span>
                 </div>
                 <div class="cookie-actions">
-                    <button class="btn btn-outline" style="padding: 10px 18px; font-size: 0.88rem;" id="btn-cookie-essential" type="button">${siriusUI('ck_ess')}</button>
+                    <button class="btn btn-orange" style="padding: 10px 22px; font-size: 0.88rem;" id="btn-cookie-essential" type="button">${siriusUI('ck_ess')}</button>
                     <button class="btn btn-orange" style="padding: 10px 22px; font-size: 0.88rem;" id="btn-cookie-accept" type="button">${siriusUI('ck_all')}</button>
                 </div>
             </div>
@@ -1201,15 +1264,18 @@ function showCookieBanner(force = false) {
         }); }
 
         document.getElementById('btn-cookie-accept')?.addEventListener('click', () => {
-            localStorage.setItem('sirius_cookie_consent', 'accepted_all');
+            localStorage.setItem(SIRIUS_ONAY_KEY, 'all');
             banner.remove();
+            siriusTakipYukle();
             showToast(siriusUI('ck_saved'));
         });
 
         document.getElementById('btn-cookie-essential')?.addEventListener('click', () => {
-            localStorage.setItem('sirius_cookie_consent', 'essential_only');
+            const oncekiTam = siriusOnay() === 'all';
+            localStorage.setItem(SIRIUS_ONAY_KEY, 'essential');
             banner.remove();
             showToast(siriusUI('ck_essok'));
+            if (oncekiTam) { siriusTakipSil(); if (window.__siriusTakip) setTimeout(() => location.reload(), 1200); }
         });
     }
 }
@@ -1526,6 +1592,7 @@ function initModalControls() {
             .then(data => {
                 closeModal();
                 showToast(siriusUI('ok')(name));
+                siriusOlay('Lead', { content_name: isEmp ? 'isveren' : (appForm.dataset.konu || 'aday') });
                 appForm.reset();
                 if(fileNameDisplay) fileNameDisplay.textContent = '';
                 btn.innerHTML = oldText;

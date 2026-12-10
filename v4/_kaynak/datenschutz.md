@@ -44,7 +44,19 @@ Instagram, LinkedIn, TikTok ve YouTube simgeleri ile “Google Haritalar’da a�
 
 ### 3. Çerezler ve yerel depolama
 
-Sitemiz analiz, reklam veya takip çerezi kullanmaz; Google Analytics, Meta Pixel ve benzeri araçlar kullanılmaz. Tarayıcınızda yalnızca dil tercihiniz ve çerez seçiminiz yerel depolama (localStorage) ile saklanır. Bu kayıt, sitenin istediğiniz şekilde çalışması için zorunludur (§ 25/2 TDDDG, Md. 6/1 f DSGVO) ve tarayıcı ayarlarınızdan istediğiniz zaman silinebilir.
+Tarayıcınızda dil tercihiniz ve çerez seçiminiz yerel depolama (localStorage) ile saklanır. Bu kayıt, sitenin istediğiniz şekilde çalışması için zorunludur (§ 25/2 TDDDG, Md. 6/1 f DSGVO). Analiz ve reklam araçları ise yalnızca çerez bandında “Kabul et” seçeneğini tıklarsanız yüklenir; hukuki dayanak onayınızdır (Md. 6/1 a DSGVO, § 25/1 TDDDG). “Reddet” seçeneğinde bu araçlar hiç yüklenmez.
+
+#### a) Meta Pixel
+
+Onayınızla Meta Platforms Ireland Limited’in (Merrion Road, Dublin 4, İrlanda) Meta Pixel aracını kullanırız. Pixel; sayfa görüntülemelerini, form gönderimlerini ve telefon veya e-posta bağlantılarına tıklamaları Meta’ya bildirir. Böylece Facebook ve Instagram reklamlarımızın etkisini ölçer ve reklamlarımızı ilgilenebilecek kişilere gösteririz. Bu sırada IP adresiniz, tarayıcı bilgileriniz ve çerez kimlikleri (_fbp, en fazla 3 ay) işlenir. Form içerikleri (adınız, iletişim bilgileriniz, belgeleriniz) Meta’ya gönderilmez. Verilerin toplanması ve Meta’ya iletilmesinden Meta ile birlikte sorumluyuz (Md. 26 DSGVO); sonraki işlemlerden Meta sorumludur.
+
+#### b) Google Analytics ve Google Ads
+
+Onayınızla Google Ireland Limited’in (Gordon House, Barrow Street, Dublin 4, İrlanda) Google Analytics 4 ve Google Ads dönüşüm ölçümü hizmetlerini kullanırız. Bu hizmetler sitemizin nasıl kullanıldığını ve Google reklamlarımızdan kaç başvuru geldiğini ölçer. Bu sırada tarayıcı bilgileriniz ve çerez kimlikleri (_ga en fazla 2 yıl, _gcl_au en fazla 3 ay) işlenir; Google Analytics 4 IP adreslerini kaydetmez.
+
+#### c) ABD’ye aktarım ve onayın geri alınması
+
+Meta ve Google verileri ABD’deki ana şirketlerine de aktarabilir. Bu aktarım, her iki şirketin de sertifikalı olduğu AB-ABD Veri Gizliliği Çerçevesi’ne (Md. 45 DSGVO) dayanır. Onayınızı gelecek için istediğiniz zaman geri alabilirsiniz: sayfanın altındaki “Çerez Tercihleri” bağlantısına tıklayıp “Reddet” seçeneğini seçmeniz yeterlidir. Bu durumda takip çerezleri silinir ve araçlar artık yüklenmez.
 
 ### 4. Başvuru, kurs kaydı ve iletişim formları
 

@@ -604,3 +604,8 @@ html[lang=de] .hb-txt h1,html[lang=en] .hb-txt h1,html[lang=fr] .hb-txt h1{font-
 /* İşveren (Talent) giriş başlığı, Almanca: kelime bölünmesin, ":" sonrası alt satırda, yazı küçük (08.12) */
 html[lang=de] .hero-title.ht-talent{font-size:clamp(1.7rem,3.2vw,2.6rem);hyphens:manual!important;overflow-wrap:normal!important}
 html[lang=de] .hero-title.ht-talent .highlight{display:block}
+
+/* Çerez bandı (10.12): Reddet ve Kabul et eşit görünümde, lacivert zeminde görünür marka mavisi */
+#sirius-cookie-banner .cookie-actions .btn{ background:#00B0EA !important; border:2px solid #00B0EA !important; color:#fff !important; box-shadow:none !important; min-width:140px; justify-content:center; }
+#sirius-cookie-banner .cookie-actions .btn:hover{ background:#0095C7 !important; border-color:#0095C7 !important; }
+@media (max-width:600px){ #sirius-cookie-banner .cookie-actions{ width:100%; } #sirius-cookie-banner .cookie-actions .btn{ flex:1; min-width:0; } }
