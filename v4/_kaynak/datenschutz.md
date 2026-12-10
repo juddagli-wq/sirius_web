@@ -83,7 +83,7 @@ Verilerinizi yalnızca süreciniz için gerekli olduğu ölçüde ve yalnızca �
 - Dil kursu, sınav merkezleri, tercümanlar ve konaklama sağlayıcıları gibi hizmet ortaklarımız – yalnızca ilgili hizmeti aldığınızda
 - Barındırma, e-posta ve form iletimi gibi teknik hizmet sağlayıcılar – talimatlarımız doğrultusunda
 
-Verilerinizi satmayız ve reklam amacıyla kullanmayız.
+Form üzerinden verdiğiniz bilgileri satmayız ve reklam amacıyla kullanmayız.
 
 ### 6. AB dışına veri aktarımı
 
