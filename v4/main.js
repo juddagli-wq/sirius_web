@@ -1151,6 +1151,7 @@ function switchLanguage(lang, notify = true) {
    Eski 'sirius_cookie_consent' kaydı takip yokken verildiği için geçersiz; herkese bant yeniden sorulur. */
 const SIRIUS_TAKIP = {
     metaPixel: '1803571027304733',   // Sirius Meta Pixel
+    gtm: 'GTM-KWCHK832',              // Google Tag Manager kapsayıcısı (15.12, Google Ads) – yalnız onaydan sonra yüklenir
     ga4: '',                          // Google Analytics 4 ölçüm kimliği (G-XXXXXXX) – hesap açılınca
     googleAds: '',                    // Google Ads etiket kimliği (AW-XXXXXXXXX) – hesap açılınca
     googleAdsLead: ''                 // Google Ads "Lead" dönüşüm etiketi (AW-.../xxxx sonrası kısım)
@@ -1172,6 +1173,15 @@ function siriusTakipYukle() {
         fbq('init', T.metaPixel);
         fbq('track', 'PageView');
     }
+    if (T.gtm) {
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = window.gtag || function () { dataLayer.push(arguments); };
+        gtag('consent', 'default', { ad_storage: 'granted', analytics_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted' });
+        dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+        const g = document.createElement('script'); g.async = true;
+        g.src = 'https://www.googletagmanager.com/gtm.js?id=' + T.gtm;
+        document.head.appendChild(g);
+    }
     if (T.ga4 || T.googleAds) {
         window.dataLayer = window.dataLayer || [];
         window.gtag = function () { dataLayer.push(arguments); };
@@ -1190,6 +1200,8 @@ function siriusOlay(ad, veri) {
     const T = SIRIUS_TAKIP;
     try {
         if (window.fbq) fbq('track', ad, veri || {});
+        /* GTM tetikleyicileri için: Özel etkinlik adı "generate_lead" (form) / "contact" (tel/e-posta tıklaması) */
+        if (T.gtm && window.dataLayer) dataLayer.push({ event: ad === 'Lead' ? 'generate_lead' : (ad === 'Contact' ? 'contact' : ad) });
         if (window.gtag) {
             if (ad === 'Lead') {
                 gtag('event', 'generate_lead', veri || {});
