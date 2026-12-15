@@ -1153,7 +1153,7 @@ const SIRIUS_TAKIP = {
     metaPixel: '1803571027304733',   // Sirius Meta Pixel
     gtm: 'GTM-KWCHK832',              // Sirius Google etiketi (Google Ads AW-18627211816'ya bağlı) – yalnız onaydan sonra yüklenir
     adsLeadSendTo: 'AW-18627211816/Eom6CKmVj80dEKjkkrJF', // Google Ads dönüşümü "Site formu - başvuru" (15.12)
-    ga4: '',                          // Google Analytics 4 ölçüm kimliği (G-XXXXXXX) – hesap açılınca
+    ga4: 'G-7NZVET60RG',              // Google Analytics 4 "siriusglobal.de" (hesap Sirius Global GmbH, 16.12) – yalnız onaydan sonra
     googleAds: '',                    // Google Ads etiket kimliği (AW-XXXXXXXXX) – hesap açılınca
     googleAdsLead: ''                 // Google Ads "Lead" dönüşüm etiketi (AW-.../xxxx sonrası kısım)
 };
