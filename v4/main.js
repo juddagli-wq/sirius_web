@@ -1838,3 +1838,33 @@ document.addEventListener('click', (e) => {
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(planla);
     new MutationObserver(planla).observe(document.body, { childList: true, characterData: true, subtree: true });
 })();
+
+/* WhatsApp butonu (16.12): Türkçe sayfalarda TR numarası, diğer dillerde (de/en/fr/ar/fa) DE numarası.
+   Yalnızca wa.me bağlantısı; tıklamadan önce hiçbir dış istek yapılmaz. */
+(function () {
+    var WA_TR = '905421333526', WA_DIGER = '4917661645770';
+    function waNumara() {
+        var l = (document.documentElement.lang || 'tr').toLowerCase().slice(0, 2);
+        if (/^\/(de|en|fr|ar|fa)\//.test(location.pathname)) return WA_DIGER;
+        return l === 'tr' ? WA_TR : WA_DIGER;
+    }
+    function waKur() {
+        var a = document.querySelector('a.whatsapp-float-btn');
+        if (!a) {
+            a = document.createElement('a');
+            a.className = 'whatsapp-float-btn';
+            a.target = '_blank';
+            a.rel = 'noopener';
+            a.innerHTML = '<i class="fa-brands fa-whatsapp" aria-hidden="true"></i>';
+            document.body.appendChild(a);
+        }
+        a.href = 'https://wa.me/' + waNumara();
+        a.setAttribute('aria-label', 'WhatsApp');
+        a.title = 'WhatsApp';
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', waKur); else waKur();
+    new MutationObserver(function () {
+        var a = document.querySelector('a.whatsapp-float-btn');
+        if (a && a.href !== 'https://wa.me/' + waNumara()) a.href = 'https://wa.me/' + waNumara();
+    }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+})();
