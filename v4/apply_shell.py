@@ -6,7 +6,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 HEAD, REST = open(os.path.join(HERE, "_shell.html"), encoding="utf-8").read().split("<!--MAIN-->", 1)
 REST = REST.split("</main>", 1)[1]
 built = {os.path.basename(p)[:-3] for p in glob.glob(os.path.join(HERE, "_kaynak", "*.md"))}
-DESIGNED = {"index", "sirius-talent", "denklik-basvurusu", "konaklama", "vize", "oryantasyon", "isveren-bulma"}
+DESIGNED = {"index", "isverenler-icin", "denklik-on-basvurusu", "konaklama", "vize-ve-aile-birlesimi", "oryantasyon-onboarding", "istihdam-destegi"}
 for p in sorted(glob.glob(os.path.join(HERE, "*.html"))):
     n = os.path.basename(p)[:-5]
     if n.startswith("_") or (n in built and n not in DESIGNED): continue
@@ -25,6 +25,6 @@ for p in sorted(glob.glob(os.path.join(HERE, "*.html"))):
         page = page.replace('    <section id="partner-ulkeler"', "    " + mq + '\n\n    <section id="partner-ulkeler"', 1)
     if n == "index":  # ana sayfada "Ana Sayfa" butonu gereksiz
         page = re.sub(r'\s*<a href="\./" class="hp-anasayfa">.*?</a>', "", page, count=1, flags=re.S)
-    if n == "sirius-talent":  # işveren sayfasında sağ üstteki Başvur butonu yok
+    if n == "isverenler-icin":  # işveren sayfasında sağ üstteki Başvur butonu yok
         page = re.sub(r'\s*<button type="button" class="btn btn-orange hp-cta"[^>]*>.*?</button>', "", page, count=1, flags=re.S)
     open(p, "w", encoding="utf-8").write(page); print("kabuk:", n)

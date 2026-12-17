@@ -885,12 +885,12 @@ function switchLanguage(lang, notify = true) {
         if ((href === 'index.html' || href === './') && isTranslatable('nav_home', text)) link.textContent = dict.nav_home;
         if (href === 'hakkimizda.html' && isTranslatable('nav_about', text)) link.textContent = dict.nav_about;
         if (href === 'sirius-medicare.html' && isTranslatable('nav_medicare', text)) link.textContent = dict.nav_medicare;
-        if (href === 'sirius-doktorluk.html' && isTranslatable('mega_t_col1_1', text)) link.textContent = dict.mega_t_col1_1;
+        if (href === 'hekim-ve-dis-hekimleri.html' && isTranslatable('mega_t_col1_1', text)) link.textContent = dict.mega_t_col1_1;
         if (href === 'saglik-personeli.html' && isTranslatable('mega_t_col1_2', text)) link.textContent = dict.mega_t_col1_2;
-        if (href === 'ausbildung.html' && isTranslatable('mega_t_col1_3', text)) link.textContent = dict.mega_t_col1_3;
-        if (href === 'tir-surucusu.html' && isTranslatable('mega_t_col1_4', text)) link.textContent = dict.mega_t_col1_4;
+        if (href === 'mesleki-egitim-ausbildung.html' && isTranslatable('mega_t_col1_3', text)) link.textContent = dict.mega_t_col1_3;
+        if (href === 'lojistik.html' && isTranslatable('mega_t_col1_4', text)) link.textContent = dict.mega_t_col1_4;
         if (href === 'sirius-akademi.html' && isTranslatable('nav_academy', text)) link.textContent = dict.nav_academy;
-        if (href === 'sirius-talent.html' && isTranslatable('nav_employers', text)) link.textContent = dict.nav_employers;
+        if (href === 'isverenler-icin.html' && isTranslatable('nav_employers', text)) link.textContent = dict.nav_employers;
         if (href === 'kariyer-firsatlari.html' && isTranslatable('nav_jobs', text)) link.textContent = dict.nav_jobs;
         if (href === 'iletisim.html' && isTranslatable('nav_contact', text)) link.textContent = dict.nav_contact;
     });
@@ -915,12 +915,12 @@ function switchLanguage(lang, notify = true) {
         if (links[0]) {
             // Bağlantıya göre çevir (2026-12-04: menü 6 kaleme çıktı, sıra yerine href kullanılıyor)
             const col1Keys = {
-                'sirius-doktorluk.html': 'mega_t_col1_1',
+                'hekim-ve-dis-hekimleri.html': 'mega_t_col1_1',
                 'saglik-personeli.html': 'mega_t_col1_2',
                 'sirius-saglik-meslekleri.html': 'mega_t_col1_5',
-                'ausbildung.html': 'mega_t_col1_3',
-                'tir-surucusu.html': 'mega_t_col1_4',
-                'almanca-kursu.html': 'mega_t_col1_6'
+                'mesleki-egitim-ausbildung.html': 'mega_t_col1_3',
+                'lojistik.html': 'mega_t_col1_4',
+                'dil-kurslari.html': 'mega_t_col1_6'
             };
             links[0].querySelectorAll('a').forEach(a => {
                 const key = col1Keys[a.getAttribute('href')];

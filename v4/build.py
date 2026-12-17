@@ -19,7 +19,7 @@ if os.path.exists(os.path.join(HERE, "_hero_img.txt")):
         if "\t" in l:
             k, v = l.rstrip("\n").split("\t", 1); HERO_IMG[k] = v
 
-EMPLOYER_PAGES = {"sirius-talent", "isveren-doktor", "isveren-saglik-personeli", "isveren-ausbildung", "isveren-tir-teknik", "sanayi"}
+EMPLOYER_PAGES = {"isverenler-icin", "isveren-doktor", "isveren-saglik-personeli", "isveren-ausbildung", "isveren-tir-teknik", "sanayi"}
 LEGAL = {"agb", "datenschutz", "impressum", "legal-notice"}
 
 ICONS = [
@@ -405,7 +405,7 @@ def build_page(name):
             parts.append("".join(h)); continue
         alt = len(parts) % 2 == 1
         # ek bölüm (_ek_<sayfa>.html): belirtilen başlıklı bölümden önce
-        EK_BEFORE = {"almanca-kursu": "Kurs programımız", "sirius-doktorluk": "Süreç Nasıl İşliyor?", "saglik-personeli": "Almanya’daki Kariyerinize Doğru Adımla Başlayın"}  # hemşirelik: 8 sağlık meslek kartı (07.12, işveren sayfasından taşındı)
+        EK_BEFORE = {"dil-kurslari": "Kurs programımız", "hekim-ve-dis-hekimleri": "Süreç Nasıl İşliyor?", "saglik-personeli": "Almanya’daki Kariyerinize Doğru Adımla Başlayın"}  # hemşirelik: 8 sağlık meslek kartı (07.12, işveren sayfasından taşındı)
         xp = os.path.join(HERE, "_ek_" + name + ".html")
         if os.path.exists(xp) and name in EK_BEFORE and any(EK_BEFORE[name] in l for l in ls):
             parts.append(open(xp, encoding="utf-8").read())
@@ -457,7 +457,7 @@ def desc_of(secs):
 
 if __name__ == "__main__":
     names = sorted(os.path.basename(p)[:-3] for p in glob.glob(os.path.join(SRC, "*.md")))
-    DESIGNED = {"index", "sirius-talent", "denklik-basvurusu", "konaklama", "vize", "oryantasyon", "isveren-bulma"}
+    DESIGNED = {"index", "isverenler-icin", "denklik-on-basvurusu", "konaklama", "vize-ve-aile-birlesimi", "oryantasyon-onboarding", "istihdam-destegi"}
     names = [n for n in names if n not in DESIGNED]
     for n in names: build_page(n)
     print(len(names), "sayfa üretildi")
