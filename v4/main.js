@@ -886,7 +886,7 @@ function switchLanguage(lang, notify = true) {
         if (href === 'hakkimizda.html' && isTranslatable('nav_about', text)) link.textContent = dict.nav_about;
         if (href === 'sirius-medicare.html' && isTranslatable('nav_medicare', text)) link.textContent = dict.nav_medicare;
         if (href === 'sirius-doktorluk.html' && isTranslatable('mega_t_col1_1', text)) link.textContent = dict.mega_t_col1_1;
-        if (href === 'sirius-hemsirelik.html' && isTranslatable('mega_t_col1_2', text)) link.textContent = dict.mega_t_col1_2;
+        if (href === 'saglik-personeli.html' && isTranslatable('mega_t_col1_2', text)) link.textContent = dict.mega_t_col1_2;
         if (href === 'ausbildung.html' && isTranslatable('mega_t_col1_3', text)) link.textContent = dict.mega_t_col1_3;
         if (href === 'tir-surucusu.html' && isTranslatable('mega_t_col1_4', text)) link.textContent = dict.mega_t_col1_4;
         if (href === 'sirius-akademi.html' && isTranslatable('nav_academy', text)) link.textContent = dict.nav_academy;
@@ -916,7 +916,7 @@ function switchLanguage(lang, notify = true) {
             // Bağlantıya göre çevir (2026-12-04: menü 6 kaleme çıktı, sıra yerine href kullanılıyor)
             const col1Keys = {
                 'sirius-doktorluk.html': 'mega_t_col1_1',
-                'sirius-hemsirelik.html': 'mega_t_col1_2',
+                'saglik-personeli.html': 'mega_t_col1_2',
                 'sirius-saglik-meslekleri.html': 'mega_t_col1_5',
                 'ausbildung.html': 'mega_t_col1_3',
                 'tir-surucusu.html': 'mega_t_col1_4',
@@ -1862,9 +1862,19 @@ document.addEventListener('click', (e) => {
         a.setAttribute('aria-label', 'WhatsApp');
         a.title = 'WhatsApp';
     }
-    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', waKur); else waKur();
+    /* TR telefon (17.12): iletişim sayfasındaki +90 numarası yalnız Türkçe sayfada görünür. */
+    function telKur() {
+        var tr = waNumara() === WA_TR;
+        document.querySelectorAll('a[href="tel:+905421333526"]').forEach(function (a) {
+            var p = a.closest('p') || a;
+            p.style.display = tr ? '' : 'none';
+        });
+    }
+    function kur() { waKur(); telKur(); }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', kur); else kur();
     new MutationObserver(function () {
         var a = document.querySelector('a.whatsapp-float-btn');
         if (a && a.href !== 'https://wa.me/' + waNumara()) a.href = 'https://wa.me/' + waNumara();
+        telKur();
     }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
 })();

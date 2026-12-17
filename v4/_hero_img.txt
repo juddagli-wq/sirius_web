@@ -17,7 +17,7 @@ sinava-yonlendirme	img/sinav.webp
 sirius-doktorluk	img/hekim-2.webp
 sirius-ergoterapi	img/ergoterapist.webp
 sirius-fizyoterapi	img/fizyoterapist.webp
-sirius-hemsirelik	img/bakim-hemsiresi.webp
+saglik-personeli	img/bakim-hemsiresi.webp
 sirius-home	img/konaklama.webp
 sirius-medicare	img/main_2.webp
 sirius-saglik-meslekleri	img/sirius_in_hospital.webp

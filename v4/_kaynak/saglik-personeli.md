@@ -1,8 +1,8 @@
-# Sirius Hemşirelik | Almanya Hemşirelik Kariyeri
+# Sağlık Personelleri | Almanya'da Sağlık Kariyeri
 
-Dosya: `sirius-hemsirelik.html`
+Dosya: `saglik-personeli.html`
 
-*Sirius Hemşirelik – Sağlık Kariyeri*
+*Sağlık Personelleri – Sağlık Kariyeri*
 
 ## Sağlık Alanındaki Uzmanlığınızı Almanya’da Geleceğe Taşıyın
 
