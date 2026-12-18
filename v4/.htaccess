@@ -76,10 +76,6 @@ RewriteRule ^kariyer-firsatlari\.html$ https://siriusglobal.de/ [R=301,L,NC]
 # /index.html -> / (tek ana sayfa adresi; sadece tarayicinin dogrudan istedigi adres, ic DirectoryIndex dongu yapmaz) 09.12
 RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
 RewriteRule ^(.*/)?index\.html$ https://siriusglobal.de/$1 [R=301,L,NC]
-# Kanonik host: https + www yok (karar sizin; tersi de olabilir)
-RewriteCond %{HTTPS} off [OR]
-RewriteCond %{HTTP_HOST} ^www\. [NC]
-RewriteRule ^(.*)$ https://siriusglobal.de/$1 [R=301,L]
 
 RewriteRule ^adaylar/?$ https://siriusglobal.de/ [R=301,L,NC]
 RewriteRule ^adaylar/sirius-dil-okullarimiz/?$ https://siriusglobal.de/dil-kurslari.html [R=301,L,NC]
@@ -244,3 +240,7 @@ RewriteRule ^de/[^/]+/[^/]+/?$ https://siriusglobal.de/de/ [R=301,L]
 RewriteRule ^en/[^/]+/[^/]+/?$ https://siriusglobal.de/en/ [R=301,L]
 # WordPress kalıntıları
 RewriteRule ^(wp-admin|wp-login\.php|wp-content|feed|w-panel)(/.*)?$ - [G,L]
+# Kanonik host (18.12: en sona alindi; eski adresler once kendi kurallariyla tek adimda yeni sayfaya gider)
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^(.*)$ https://siriusglobal.de/$1 [R=301,L]
