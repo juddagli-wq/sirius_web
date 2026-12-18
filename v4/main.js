@@ -1869,6 +1869,22 @@ document.addEventListener('click', (e) => {
             var p = a.closest('p') || a;
             p.style.display = tr ? '' : 'none';
         });
+        /* 18.12: üst bardaki (header) +49 2013 2076856 yerine Türkçe sayfada TR numarası */
+        document.querySelectorAll('a.top-contact-item[href="tel:+4920132076856"], a.top-contact-item[data-tel-tr]').forEach(function (a) {
+            var ic = '<i class="fa-solid fa-phone" aria-hidden="true"></i> ';
+            if (tr) {
+                if (a.getAttribute('href') === 'tel:+905421333526' && a.textContent.indexOf('+90 542') > -1) return;
+                a.setAttribute('data-tel-tr', '1');
+                a.href = 'tel:+905421333526';
+                a.setAttribute('aria-label', 'Telefon: +90 542 133 35 26');
+                a.innerHTML = ic + '+90 542 133 35 26';
+            } else if (a.hasAttribute('data-tel-tr') && a.textContent.indexOf('+49 2013') === -1) {
+                a.removeAttribute('data-tel-tr');
+                a.href = 'tel:+4920132076856';
+                a.setAttribute('aria-label', 'Telefon: +49 2013 2076856');
+                a.innerHTML = ic + '+49 2013 2076856';
+            }
+        });
     }
     function kur() { waKur(); telKur(); }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', kur); else kur();
@@ -1877,4 +1893,11 @@ document.addEventListener('click', (e) => {
         if (a && a.href !== 'https://wa.me/' + waNumara()) a.href = 'https://wa.me/' + waNumara();
         telKur();
     }).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+    /* çeviri katmanı üst bar yazısını sonradan geri yazabiliyor: üst barı izle (yalnız gerekirse değiştirir, döngü yapmaz) */
+    function ustBarIzle() {
+        var bar = document.querySelector('.top-contact-info');
+        if (bar) new MutationObserver(telKur).observe(bar, { childList: true, characterData: true, subtree: true, attributes: true, attributeFilter: ['href'] });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ustBarIzle); else ustBarIzle();
+    window.addEventListener('load', telKur);
 })();
